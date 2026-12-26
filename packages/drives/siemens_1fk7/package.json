@@ -4,7 +4,7 @@
  "category": "drives",
  "kind": "drives",
  "maker": "Siemens",
- "version": "1.0.0",
+ "version": "1.1.0",
  "summary": "16 synchronous servo motors 1FK7, 510 to 720 V, for SINAMICS S120: torques, speeds, inertia, mass and current",
  "facts": [
   {
@@ -29,5 +29,5 @@
  ],
  "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
  "source": "https://cache.industry.siemens.com/dl/files/520/55738520/att_30085/v1/techdaten_en.pdf",
- "note": "Rated values at 100 K, version 08/2011 of the maker's data. Check them against the maker's current data before ordering. SIMOTICS and SINAMICS are trademarks of Siemens AG."
+ "note": "Rated values at 100 K, version 08/2011 of the maker's data. Check them against the maker's current data before ordering. SIMOTICS and SINAMICS are trademarks of Siemens AG. Sizes of the motor without a brake, with a plain shaft and a DRIVE-CLiQ encoder; the connectors are not drawn."
 }

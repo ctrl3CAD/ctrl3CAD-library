@@ -15,7 +15,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 15,
-   "mass": 0.4
+   "mass": 0.4,
+   "size": {
+    "housing": 40,
+    "housing_length": 39,
+    "body_length": 62.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE040 i=4",
@@ -28,7 +49,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 15,
-   "mass": 0.4
+   "mass": 0.4,
+   "size": {
+    "housing": 40,
+    "housing_length": 39,
+    "body_length": 62.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE040 i=5",
@@ -41,7 +83,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 15,
-   "mass": 0.4
+   "mass": 0.4,
+   "size": {
+    "housing": 40,
+    "housing_length": 39,
+    "body_length": 62.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE040 i=7",
@@ -54,7 +117,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 15,
-   "mass": 0.4
+   "mass": 0.4,
+   "size": {
+    "housing": 40,
+    "housing_length": 39,
+    "body_length": 62.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE040 i=8",
@@ -67,7 +151,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 15,
-   "mass": 0.4
+   "mass": 0.4,
+   "size": {
+    "housing": 40,
+    "housing_length": 39,
+    "body_length": 62.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE040 i=10",
@@ -80,7 +185,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 15,
-   "mass": 0.4
+   "mass": 0.4,
+   "size": {
+    "housing": 40,
+    "housing_length": 39,
+    "body_length": 62.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE040 i=9",
@@ -93,7 +219,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 19,
-   "mass": 0.5
+   "mass": 0.5,
+   "size": {
+    "housing": 40,
+    "housing_length": 51.5,
+    "body_length": 80.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE040 i=12",
@@ -106,7 +253,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 19,
-   "mass": 0.5
+   "mass": 0.5,
+   "size": {
+    "housing": 40,
+    "housing_length": 51.5,
+    "body_length": 80.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE040 i=15",
@@ -119,7 +287,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 19,
-   "mass": 0.5
+   "mass": 0.5,
+   "size": {
+    "housing": 40,
+    "housing_length": 51.5,
+    "body_length": 80.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE040 i=16",
@@ -132,7 +321,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 19,
-   "mass": 0.5
+   "mass": 0.5,
+   "size": {
+    "housing": 40,
+    "housing_length": 51.5,
+    "body_length": 80.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE040 i=20",
@@ -145,7 +355,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 19,
-   "mass": 0.5
+   "mass": 0.5,
+   "size": {
+    "housing": 40,
+    "housing_length": 51.5,
+    "body_length": 80.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE040 i=25",
@@ -158,7 +389,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 19,
-   "mass": 0.5
+   "mass": 0.5,
+   "size": {
+    "housing": 40,
+    "housing_length": 51.5,
+    "body_length": 80.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE040 i=32",
@@ -171,7 +423,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 19,
-   "mass": 0.5
+   "mass": 0.5,
+   "size": {
+    "housing": 40,
+    "housing_length": 51.5,
+    "body_length": 80.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE040 i=40",
@@ -184,7 +457,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 19,
-   "mass": 0.5
+   "mass": 0.5,
+   "size": {
+    "housing": 40,
+    "housing_length": 51.5,
+    "body_length": 80.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE040 i=64",
@@ -197,7 +491,28 @@
    "input_speed": 5000.0,
    "max_input_speed": 18000,
    "backlash": 19,
-   "mass": 0.5
+   "mass": 0.5,
+   "size": {
+    "housing": 40,
+    "housing_length": 51.5,
+    "body_length": 80.5,
+    "pilot": 26,
+    "pilot_height": 2,
+    "bolt_circle": 34,
+    "thread": 4,
+    "thread_depth": 6,
+    "shaft": 10,
+    "shaft_length": 26,
+    "collar": 12,
+    "collar_length": 3,
+    "shaft_thread": 3,
+    "shaft_thread_depth": 9,
+    "key_width": 3,
+    "key_height": 3,
+    "key_length": 18,
+    "key_end": 2.5,
+    "key_over": 11.2
+   }
   },
   {
    "name": "PLE060 i=3",
@@ -210,7 +525,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 10,
-   "mass": 0.9
+   "mass": 0.9,
+   "size": {
+    "housing": 60,
+    "housing_length": 47,
+    "body_length": 71,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE060 i=4",
@@ -223,7 +559,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 10,
-   "mass": 0.9
+   "mass": 0.9,
+   "size": {
+    "housing": 60,
+    "housing_length": 47,
+    "body_length": 71,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE060 i=5",
@@ -236,7 +593,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 10,
-   "mass": 0.9
+   "mass": 0.9,
+   "size": {
+    "housing": 60,
+    "housing_length": 47,
+    "body_length": 71,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE060 i=7",
@@ -249,7 +627,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 10,
-   "mass": 0.9
+   "mass": 0.9,
+   "size": {
+    "housing": 60,
+    "housing_length": 47,
+    "body_length": 71,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE060 i=8",
@@ -262,7 +661,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 10,
-   "mass": 0.9
+   "mass": 0.9,
+   "size": {
+    "housing": 60,
+    "housing_length": 47,
+    "body_length": 71,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE060 i=10",
@@ -275,7 +695,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 10,
-   "mass": 0.9
+   "mass": 0.9,
+   "size": {
+    "housing": 60,
+    "housing_length": 47,
+    "body_length": 71,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE060 i=9",
@@ -288,7 +729,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 12,
-   "mass": 1.1
+   "mass": 1.1,
+   "size": {
+    "housing": 60,
+    "housing_length": 59.5,
+    "body_length": 83.5,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE060 i=12",
@@ -301,7 +763,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 12,
-   "mass": 1.1
+   "mass": 1.1,
+   "size": {
+    "housing": 60,
+    "housing_length": 59.5,
+    "body_length": 83.5,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE060 i=15",
@@ -314,7 +797,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 12,
-   "mass": 1.1
+   "mass": 1.1,
+   "size": {
+    "housing": 60,
+    "housing_length": 59.5,
+    "body_length": 83.5,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE060 i=16",
@@ -327,7 +831,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 12,
-   "mass": 1.1
+   "mass": 1.1,
+   "size": {
+    "housing": 60,
+    "housing_length": 59.5,
+    "body_length": 83.5,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE060 i=20",
@@ -340,7 +865,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 12,
-   "mass": 1.1
+   "mass": 1.1,
+   "size": {
+    "housing": 60,
+    "housing_length": 59.5,
+    "body_length": 83.5,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE060 i=25",
@@ -353,7 +899,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 12,
-   "mass": 1.1
+   "mass": 1.1,
+   "size": {
+    "housing": 60,
+    "housing_length": 59.5,
+    "body_length": 83.5,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE060 i=32",
@@ -366,7 +933,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 12,
-   "mass": 1.1
+   "mass": 1.1,
+   "size": {
+    "housing": 60,
+    "housing_length": 59.5,
+    "body_length": 83.5,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE060 i=40",
@@ -379,7 +967,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 12,
-   "mass": 1.1
+   "mass": 1.1,
+   "size": {
+    "housing": 60,
+    "housing_length": 59.5,
+    "body_length": 83.5,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE060 i=64",
@@ -392,7 +1001,28 @@
    "input_speed": 4500.0,
    "max_input_speed": 13000,
    "backlash": 12,
-   "mass": 1.1
+   "mass": 1.1,
+   "size": {
+    "housing": 60,
+    "housing_length": 59.5,
+    "body_length": 83.5,
+    "pilot": 40,
+    "pilot_height": 3,
+    "bolt_circle": 52,
+    "thread": 5,
+    "thread_depth": 8,
+    "shaft": 14,
+    "shaft_length": 35,
+    "collar": 17,
+    "collar_length": 5,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "key_width": 5,
+    "key_height": 5,
+    "key_length": 25,
+    "key_end": 2.5,
+    "key_over": 16
+   }
   },
   {
    "name": "PLE080 i=3",
@@ -405,7 +1035,28 @@
    "input_speed": 4000.0,
    "max_input_speed": 7000,
    "backlash": 7,
-   "mass": 2.2
+   "mass": 2.2,
+   "size": {
+    "housing": 80,
+    "housing_length": 60,
+    "body_length": 93.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE080 i=4",
@@ -418,7 +1069,28 @@
    "input_speed": 3750.0,
    "max_input_speed": 7000,
    "backlash": 7,
-   "mass": 2.2
+   "mass": 2.2,
+   "size": {
+    "housing": 80,
+    "housing_length": 60,
+    "body_length": 93.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE080 i=5",
@@ -431,7 +1103,28 @@
    "input_speed": 4000.0,
    "max_input_speed": 7000,
    "backlash": 7,
-   "mass": 2.2
+   "mass": 2.2,
+   "size": {
+    "housing": 80,
+    "housing_length": 60,
+    "body_length": 93.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE080 i=7",
@@ -444,7 +1137,28 @@
    "input_speed": 4000.0,
    "max_input_speed": 7000,
    "backlash": 7,
-   "mass": 2.2
+   "mass": 2.2,
+   "size": {
+    "housing": 80,
+    "housing_length": 60,
+    "body_length": 93.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE080 i=8",
@@ -457,7 +1171,28 @@
    "input_speed": 4000.0,
    "max_input_speed": 7000,
    "backlash": 7,
-   "mass": 2.2
+   "mass": 2.2,
+   "size": {
+    "housing": 80,
+    "housing_length": 60,
+    "body_length": 93.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE080 i=10",
@@ -470,7 +1205,28 @@
    "input_speed": 4000.0,
    "max_input_speed": 7000,
    "backlash": 7,
-   "mass": 2.2
+   "mass": 2.2,
+   "size": {
+    "housing": 80,
+    "housing_length": 60,
+    "body_length": 93.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE080 i=9",
@@ -483,7 +1239,28 @@
    "input_speed": 4000.0,
    "max_input_speed": 7000,
    "backlash": 9,
-   "mass": 2.7
+   "mass": 2.7,
+   "size": {
+    "housing": 80,
+    "housing_length": 78,
+    "body_length": 110.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE080 i=12",
@@ -496,7 +1273,28 @@
    "input_speed": 4000.0,
    "max_input_speed": 7000,
    "backlash": 9,
-   "mass": 2.7
+   "mass": 2.7,
+   "size": {
+    "housing": 80,
+    "housing_length": 78,
+    "body_length": 110.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE080 i=15",
@@ -509,7 +1307,28 @@
    "input_speed": 4000.0,
    "max_input_speed": 7000,
    "backlash": 9,
-   "mass": 2.7
+   "mass": 2.7,
+   "size": {
+    "housing": 80,
+    "housing_length": 78,
+    "body_length": 110.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE080 i=16",
@@ -522,7 +1341,28 @@
    "input_speed": 4000.0,
    "max_input_speed": 7000,
    "backlash": 9,
-   "mass": 2.7
+   "mass": 2.7,
+   "size": {
+    "housing": 80,
+    "housing_length": 78,
+    "body_length": 110.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE080 i=20",
@@ -535,7 +1375,28 @@
    "input_speed": 4000.0,
    "max_input_speed": 7000,
    "backlash": 9,
-   "mass": 2.7
+   "mass": 2.7,
+   "size": {
+    "housing": 80,
+    "housing_length": 78,
+    "body_length": 110.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE080 i=25",
@@ -548,7 +1409,28 @@
    "input_speed": 4000.0,
    "max_input_speed": 7000,
    "backlash": 9,
-   "mass": 2.7
+   "mass": 2.7,
+   "size": {
+    "housing": 80,
+    "housing_length": 78,
+    "body_length": 110.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE080 i=32",
@@ -561,7 +1443,28 @@
    "input_speed": 4000.0,
    "max_input_speed": 7000,
    "backlash": 9,
-   "mass": 2.7
+   "mass": 2.7,
+   "size": {
+    "housing": 80,
+    "housing_length": 78,
+    "body_length": 110.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE080 i=40",
@@ -574,7 +1477,28 @@
    "input_speed": 4000.0,
    "max_input_speed": 7000,
    "backlash": 9,
-   "mass": 2.7
+   "mass": 2.7,
+   "size": {
+    "housing": 80,
+    "housing_length": 78,
+    "body_length": 110.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE080 i=64",
@@ -587,7 +1511,28 @@
    "input_speed": 4000.0,
    "max_input_speed": 7000,
    "backlash": 9,
-   "mass": 2.7
+   "mass": 2.7,
+   "size": {
+    "housing": 80,
+    "housing_length": 78,
+    "body_length": 110.5,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 70,
+    "thread": 6,
+    "thread_depth": 10,
+    "shaft": 20,
+    "shaft_length": 40,
+    "collar": 25,
+    "collar_length": 4,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "key_width": 6,
+    "key_height": 6,
+    "key_length": 28,
+    "key_end": 4,
+    "key_over": 22.5
+   }
   },
   {
    "name": "PLE120 i=3",
@@ -600,7 +1545,28 @@
    "input_speed": 2150.0,
    "max_input_speed": 6500,
    "backlash": 7,
-   "mass": 5.9
+   "mass": 5.9,
+   "size": {
+    "housing": 115,
+    "housing_length": 74,
+    "body_length": 121.5,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE120 i=4",
@@ -613,7 +1579,28 @@
    "input_speed": 2300.0,
    "max_input_speed": 6500,
    "backlash": 7,
-   "mass": 5.9
+   "mass": 5.9,
+   "size": {
+    "housing": 115,
+    "housing_length": 74,
+    "body_length": 121.5,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE120 i=5",
@@ -626,7 +1613,28 @@
    "input_speed": 2500.0,
    "max_input_speed": 6500,
    "backlash": 7,
-   "mass": 5.9
+   "mass": 5.9,
+   "size": {
+    "housing": 115,
+    "housing_length": 74,
+    "body_length": 121.5,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE120 i=7",
@@ -639,7 +1647,28 @@
    "input_speed": 3500.0,
    "max_input_speed": 6500,
    "backlash": 7,
-   "mass": 5.9
+   "mass": 5.9,
+   "size": {
+    "housing": 115,
+    "housing_length": 74,
+    "body_length": 121.5,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE120 i=8",
@@ -652,7 +1681,28 @@
    "input_speed": 3500.0,
    "max_input_speed": 6500,
    "backlash": 7,
-   "mass": 5.9
+   "mass": 5.9,
+   "size": {
+    "housing": 115,
+    "housing_length": 74,
+    "body_length": 121.5,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE120 i=10",
@@ -665,7 +1715,28 @@
    "input_speed": 3500.0,
    "max_input_speed": 6500,
    "backlash": 7,
-   "mass": 5.9
+   "mass": 5.9,
+   "size": {
+    "housing": 115,
+    "housing_length": 74,
+    "body_length": 121.5,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE120 i=9",
@@ -678,7 +1749,28 @@
    "input_speed": 2100.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 7.7
+   "mass": 7.7,
+   "size": {
+    "housing": 115,
+    "housing_length": 102,
+    "body_length": 149,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE120 i=12",
@@ -691,7 +1783,28 @@
    "input_speed": 2450.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 7.7
+   "mass": 7.7,
+   "size": {
+    "housing": 115,
+    "housing_length": 102,
+    "body_length": 149,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE120 i=15",
@@ -704,7 +1817,28 @@
    "input_speed": 3000.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 7.7
+   "mass": 7.7,
+   "size": {
+    "housing": 115,
+    "housing_length": 102,
+    "body_length": 149,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE120 i=16",
@@ -717,7 +1851,28 @@
    "input_speed": 2850.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 7.7
+   "mass": 7.7,
+   "size": {
+    "housing": 115,
+    "housing_length": 102,
+    "body_length": 149,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE120 i=20",
@@ -730,7 +1885,28 @@
    "input_speed": 3350.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 7.7
+   "mass": 7.7,
+   "size": {
+    "housing": 115,
+    "housing_length": 102,
+    "body_length": 149,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE120 i=25",
@@ -743,7 +1919,28 @@
    "input_speed": 3500.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 7.7
+   "mass": 7.7,
+   "size": {
+    "housing": 115,
+    "housing_length": 102,
+    "body_length": 149,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE120 i=32",
@@ -756,7 +1953,28 @@
    "input_speed": 3500.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 7.7
+   "mass": 7.7,
+   "size": {
+    "housing": 115,
+    "housing_length": 102,
+    "body_length": 149,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE120 i=40",
@@ -769,7 +1987,28 @@
    "input_speed": 3500.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 7.7
+   "mass": 7.7,
+   "size": {
+    "housing": 115,
+    "housing_length": 102,
+    "body_length": 149,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE120 i=64",
@@ -782,7 +2021,28 @@
    "input_speed": 3500.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 7.7
+   "mass": 7.7,
+   "size": {
+    "housing": 115,
+    "housing_length": 102,
+    "body_length": 149,
+    "pilot": 80,
+    "pilot_height": 4,
+    "bolt_circle": 100,
+    "thread": 10,
+    "thread_depth": 16,
+    "shaft": 25,
+    "shaft_length": 55,
+    "collar": 35,
+    "collar_length": 5,
+    "shaft_thread": 10,
+    "shaft_thread_depth": 22,
+    "key_width": 8,
+    "key_height": 7,
+    "key_length": 40,
+    "key_end": 5,
+    "key_over": 28
+   }
   },
   {
    "name": "PLE160 i=3",
@@ -795,7 +2055,28 @@
    "input_speed": 1150.0,
    "max_input_speed": 6500,
    "backlash": 6,
-   "mass": 17.5
+   "mass": 17.5,
+   "size": {
+    "housing": 160,
+    "housing_length": 104,
+    "body_length": 168.5,
+    "pilot": 130,
+    "pilot_height": 5,
+    "bolt_circle": 145,
+    "thread": 12,
+    "thread_depth": 20,
+    "shaft": 40,
+    "shaft_length": 87,
+    "collar": 55,
+    "collar_length": 7,
+    "shaft_thread": 16,
+    "shaft_thread_depth": 36,
+    "key_width": 12,
+    "key_height": 8,
+    "key_length": 65,
+    "key_end": 8,
+    "key_over": 43
+   }
   },
   {
    "name": "PLE160 i=4",
@@ -808,7 +2089,28 @@
    "input_speed": 1300.0,
    "max_input_speed": 6500,
    "backlash": 6,
-   "mass": 17.5
+   "mass": 17.5,
+   "size": {
+    "housing": 160,
+    "housing_length": 104,
+    "body_length": 168.5,
+    "pilot": 130,
+    "pilot_height": 5,
+    "bolt_circle": 145,
+    "thread": 12,
+    "thread_depth": 20,
+    "shaft": 40,
+    "shaft_length": 87,
+    "collar": 55,
+    "collar_length": 7,
+    "shaft_thread": 16,
+    "shaft_thread_depth": 36,
+    "key_width": 12,
+    "key_height": 8,
+    "key_length": 65,
+    "key_end": 8,
+    "key_over": 43
+   }
   },
   {
    "name": "PLE160 i=5",
@@ -821,7 +2123,28 @@
    "input_speed": 1550.0,
    "max_input_speed": 6500,
    "backlash": 6,
-   "mass": 17.5
+   "mass": 17.5,
+   "size": {
+    "housing": 160,
+    "housing_length": 104,
+    "body_length": 168.5,
+    "pilot": 130,
+    "pilot_height": 5,
+    "bolt_circle": 145,
+    "thread": 12,
+    "thread_depth": 20,
+    "shaft": 40,
+    "shaft_length": 87,
+    "collar": 55,
+    "collar_length": 7,
+    "shaft_thread": 16,
+    "shaft_thread_depth": 36,
+    "key_width": 12,
+    "key_height": 8,
+    "key_length": 65,
+    "key_end": 8,
+    "key_over": 43
+   }
   },
   {
    "name": "PLE160 i=8",
@@ -834,7 +2157,28 @@
    "input_speed": 1700.0,
    "max_input_speed": 6500,
    "backlash": 6,
-   "mass": 17.5
+   "mass": 17.5,
+   "size": {
+    "housing": 160,
+    "housing_length": 104,
+    "body_length": 168.5,
+    "pilot": 130,
+    "pilot_height": 5,
+    "bolt_circle": 145,
+    "thread": 12,
+    "thread_depth": 20,
+    "shaft": 40,
+    "shaft_length": 87,
+    "collar": 55,
+    "collar_length": 7,
+    "shaft_thread": 16,
+    "shaft_thread_depth": 36,
+    "key_width": 12,
+    "key_height": 8,
+    "key_length": 65,
+    "key_end": 8,
+    "key_over": 43
+   }
   },
   {
    "name": "PLE160 i=12",
@@ -847,7 +2191,28 @@
    "input_speed": 1150.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 23.5
+   "mass": 23.5,
+   "size": {
+    "housing": 160,
+    "housing_length": 153.5,
+    "body_length": 218,
+    "pilot": 130,
+    "pilot_height": 5,
+    "bolt_circle": 145,
+    "thread": 12,
+    "thread_depth": 20,
+    "shaft": 40,
+    "shaft_length": 87,
+    "collar": 55,
+    "collar_length": 7,
+    "shaft_thread": 16,
+    "shaft_thread_depth": 36,
+    "key_width": 12,
+    "key_height": 8,
+    "key_length": 65,
+    "key_end": 8,
+    "key_over": 43
+   }
   },
   {
    "name": "PLE160 i=15",
@@ -860,7 +2225,28 @@
    "input_speed": 1650.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 23.5
+   "mass": 23.5,
+   "size": {
+    "housing": 160,
+    "housing_length": 153.5,
+    "body_length": 218,
+    "pilot": 130,
+    "pilot_height": 5,
+    "bolt_circle": 145,
+    "thread": 12,
+    "thread_depth": 20,
+    "shaft": 40,
+    "shaft_length": 87,
+    "collar": 55,
+    "collar_length": 7,
+    "shaft_thread": 16,
+    "shaft_thread_depth": 36,
+    "key_width": 12,
+    "key_height": 8,
+    "key_length": 65,
+    "key_end": 8,
+    "key_over": 43
+   }
   },
   {
    "name": "PLE160 i=16",
@@ -873,7 +2259,28 @@
    "input_speed": 1500.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 23.5
+   "mass": 23.5,
+   "size": {
+    "housing": 160,
+    "housing_length": 153.5,
+    "body_length": 218,
+    "pilot": 130,
+    "pilot_height": 5,
+    "bolt_circle": 145,
+    "thread": 12,
+    "thread_depth": 20,
+    "shaft": 40,
+    "shaft_length": 87,
+    "collar": 55,
+    "collar_length": 7,
+    "shaft_thread": 16,
+    "shaft_thread_depth": 36,
+    "key_width": 12,
+    "key_height": 8,
+    "key_length": 65,
+    "key_end": 8,
+    "key_over": 43
+   }
   },
   {
    "name": "PLE160 i=20",
@@ -886,7 +2293,28 @@
    "input_speed": 1800.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 23.5
+   "mass": 23.5,
+   "size": {
+    "housing": 160,
+    "housing_length": 153.5,
+    "body_length": 218,
+    "pilot": 130,
+    "pilot_height": 5,
+    "bolt_circle": 145,
+    "thread": 12,
+    "thread_depth": 20,
+    "shaft": 40,
+    "shaft_length": 87,
+    "collar": 55,
+    "collar_length": 7,
+    "shaft_thread": 16,
+    "shaft_thread_depth": 36,
+    "key_width": 12,
+    "key_height": 8,
+    "key_length": 65,
+    "key_end": 8,
+    "key_over": 43
+   }
   },
   {
    "name": "PLE160 i=25",
@@ -899,7 +2327,28 @@
    "input_speed": 2450.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 23.5
+   "mass": 23.5,
+   "size": {
+    "housing": 160,
+    "housing_length": 153.5,
+    "body_length": 218,
+    "pilot": 130,
+    "pilot_height": 5,
+    "bolt_circle": 145,
+    "thread": 12,
+    "thread_depth": 20,
+    "shaft": 40,
+    "shaft_length": 87,
+    "collar": 55,
+    "collar_length": 7,
+    "shaft_thread": 16,
+    "shaft_thread_depth": 36,
+    "key_width": 12,
+    "key_height": 8,
+    "key_length": 65,
+    "key_end": 8,
+    "key_over": 43
+   }
   },
   {
    "name": "PLE160 i=32",
@@ -912,7 +2361,28 @@
    "input_speed": 2300.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 23.5
+   "mass": 23.5,
+   "size": {
+    "housing": 160,
+    "housing_length": 153.5,
+    "body_length": 218,
+    "pilot": 130,
+    "pilot_height": 5,
+    "bolt_circle": 145,
+    "thread": 12,
+    "thread_depth": 20,
+    "shaft": 40,
+    "shaft_length": 87,
+    "collar": 55,
+    "collar_length": 7,
+    "shaft_thread": 16,
+    "shaft_thread_depth": 36,
+    "key_width": 12,
+    "key_height": 8,
+    "key_length": 65,
+    "key_end": 8,
+    "key_over": 43
+   }
   },
   {
    "name": "PLE160 i=40",
@@ -925,7 +2395,28 @@
    "input_speed": 3000.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 23.5
+   "mass": 23.5,
+   "size": {
+    "housing": 160,
+    "housing_length": 153.5,
+    "body_length": 218,
+    "pilot": 130,
+    "pilot_height": 5,
+    "bolt_circle": 145,
+    "thread": 12,
+    "thread_depth": 20,
+    "shaft": 40,
+    "shaft_length": 87,
+    "collar": 55,
+    "collar_length": 7,
+    "shaft_thread": 16,
+    "shaft_thread_depth": 36,
+    "key_width": 12,
+    "key_height": 8,
+    "key_length": 65,
+    "key_end": 8,
+    "key_over": 43
+   }
   },
   {
    "name": "PLE160 i=64",
@@ -938,7 +2429,30 @@
    "input_speed": 3000.0,
    "max_input_speed": 6500,
    "backlash": 9,
-   "mass": 23.5
+   "mass": 23.5,
+   "size": {
+    "housing": 160,
+    "housing_length": 153.5,
+    "body_length": 218,
+    "pilot": 130,
+    "pilot_height": 5,
+    "bolt_circle": 145,
+    "thread": 12,
+    "thread_depth": 20,
+    "shaft": 40,
+    "shaft_length": 87,
+    "collar": 55,
+    "collar_length": 7,
+    "shaft_thread": 16,
+    "shaft_thread_depth": 36,
+    "key_width": 12,
+    "key_height": 8,
+    "key_length": 65,
+    "key_end": 8,
+    "key_over": 43
+   }
   }
- ]
+ ],
+ "size_source": "https://www.neugart.com/fileadmin/user_upload/Downloads/Catalog_Chapters/05_2026/PLE/PLE_2026_05_ZH.pdf",
+ "size_note": "The length is the least; the motor side is drawn plain, for its flange depends on the motor."
 }

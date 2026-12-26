@@ -13,7 +13,21 @@
    "max_speed": 10000.0,
    "inertia": 6.5e-05,
    "mass": 2.7,
-   "stall_current": 1.7
+   "stall_current": 1.7,
+   "size": {
+    "flange_square": 72,
+    "flange_corners": 90,
+    "flange_thickness": 8,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 75,
+    "hole": 6.5,
+    "shaft": 14,
+    "shaft_length": 30,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "body_length": 173
+   }
   },
   {
    "name": "1FK7034-2AK71",
@@ -25,7 +39,21 @@
    "max_speed": 10000.0,
    "inertia": 9e-05,
    "mass": 3.5,
-   "stall_current": 1.9
+   "stall_current": 1.9,
+   "size": {
+    "flange_square": 72,
+    "flange_corners": 90,
+    "flange_thickness": 8,
+    "pilot": 60,
+    "pilot_height": 3,
+    "bolt_circle": 75,
+    "hole": 6.5,
+    "shaft": 14,
+    "shaft_length": 30,
+    "shaft_thread": 5,
+    "shaft_thread_depth": 12.5,
+    "body_length": 198
+   }
   },
   {
    "name": "1FK7040-2AK71",
@@ -37,7 +65,21 @@
    "max_speed": 9000.0,
    "inertia": 0.00016,
    "mass": 3.2,
-   "stall_current": 2.35
+   "stall_current": 2.35,
+   "size": {
+    "flange_square": 96,
+    "flange_corners": 120,
+    "flange_thickness": 10,
+    "pilot": 80,
+    "pilot_height": 3,
+    "bolt_circle": 100,
+    "hole": 7,
+    "shaft": 19,
+    "shaft_length": 40,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "body_length": 147
+   }
   },
   {
    "name": "1FK7042-2AC71",
@@ -49,7 +91,21 @@
    "max_speed": 9000.0,
    "inertia": 0.00029,
    "mass": 4.6,
-   "stall_current": 1.6
+   "stall_current": 1.6,
+   "size": {
+    "flange_square": 96,
+    "flange_corners": 120,
+    "flange_thickness": 10,
+    "pilot": 80,
+    "pilot_height": 3,
+    "bolt_circle": 100,
+    "hole": 7,
+    "shaft": 19,
+    "shaft_length": 40,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "body_length": 174
+   }
   },
   {
    "name": "1FK7042-2AF71",
@@ -61,7 +117,21 @@
    "max_speed": 9000.0,
    "inertia": 0.00029,
    "mass": 4.6,
-   "stall_current": 2.2
+   "stall_current": 2.2,
+   "size": {
+    "flange_square": 96,
+    "flange_corners": 120,
+    "flange_thickness": 10,
+    "pilot": 80,
+    "pilot_height": 3,
+    "bolt_circle": 100,
+    "hole": 7,
+    "shaft": 19,
+    "shaft_length": 40,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "body_length": 174
+   }
   },
   {
    "name": "1FK7042-2AK71",
@@ -73,7 +143,21 @@
    "max_speed": 9000.0,
    "inertia": 0.00029,
    "mass": 4.6,
-   "stall_current": 4.4
+   "stall_current": 4.4,
+   "size": {
+    "flange_square": 96,
+    "flange_corners": 120,
+    "flange_thickness": 10,
+    "pilot": 80,
+    "pilot_height": 3,
+    "bolt_circle": 100,
+    "hole": 7,
+    "shaft": 19,
+    "shaft_length": 40,
+    "shaft_thread": 6,
+    "shaft_thread_depth": 16,
+    "body_length": 174
+   }
   },
   {
    "name": "1FK7060-2AC71",
@@ -85,7 +169,21 @@
    "max_speed": 7200.0,
    "inertia": 0.00077,
    "mass": 7.1,
-   "stall_current": 3.15
+   "stall_current": 3.15,
+   "size": {
+    "flange_square": 126,
+    "flange_corners": 155,
+    "flange_thickness": 10,
+    "pilot": 110,
+    "pilot_height": 3.5,
+    "bolt_circle": 130,
+    "hole": 9,
+    "shaft": 24,
+    "shaft_length": 50,
+    "shaft_thread": 8,
+    "shaft_thread_depth": 19,
+    "body_length": 168
+   }
   },
   {
    "name": "1FK7060-2AF71",
@@ -97,7 +195,21 @@
    "max_speed": 7200.0,
    "inertia": 0.00077,
    "mass": 7.1,
-   "stall_current": 4.45
+   "stall_current": 4.45,
+   "size": {
+    "flange_square": 126,
+    "flange_corners": 155,
+    "flange_thickness": 10,
+    "pilot": 110,
+    "pilot_height": 3.5,
+    "bolt_circle": 130,
+    "hole": 9,
+    "shaft": 24,
+    "shaft_length": 50,
+    "shaft_thread": 8,
+    "shaft_thread_depth": 19,
+    "body_length": 168
+   }
   },
   {
    "name": "1FK7060-2AH71",
@@ -109,7 +221,21 @@
    "max_speed": 7200.0,
    "inertia": 0.00077,
    "mass": 7.1,
-   "stall_current": 6.3
+   "stall_current": 6.3,
+   "size": {
+    "flange_square": 126,
+    "flange_corners": 155,
+    "flange_thickness": 10,
+    "pilot": 110,
+    "pilot_height": 3.5,
+    "bolt_circle": 130,
+    "hole": 9,
+    "shaft": 24,
+    "shaft_length": 50,
+    "shaft_thread": 8,
+    "shaft_thread_depth": 19,
+    "body_length": 168
+   }
   },
   {
    "name": "1FK7062-2AC71",
@@ -121,7 +247,21 @@
    "max_speed": 7200.0,
    "inertia": 0.00112,
    "mass": 9.1,
-   "stall_current": 3.0
+   "stall_current": 3.0,
+   "size": {
+    "flange_square": 126,
+    "flange_corners": 155,
+    "flange_thickness": 10,
+    "pilot": 110,
+    "pilot_height": 3.5,
+    "bolt_circle": 130,
+    "hole": 9,
+    "shaft": 24,
+    "shaft_length": 50,
+    "shaft_thread": 8,
+    "shaft_thread_depth": 19,
+    "body_length": 190
+   }
   },
   {
    "name": "1FK7062-2AF71",
@@ -133,7 +273,21 @@
    "max_speed": 7200.0,
    "inertia": 0.00112,
    "mass": 9.1,
-   "stall_current": 5.3
+   "stall_current": 5.3,
+   "size": {
+    "flange_square": 126,
+    "flange_corners": 155,
+    "flange_thickness": 10,
+    "pilot": 110,
+    "pilot_height": 3.5,
+    "bolt_circle": 130,
+    "hole": 9,
+    "shaft": 24,
+    "shaft_length": 50,
+    "shaft_thread": 8,
+    "shaft_thread_depth": 19,
+    "body_length": 190
+   }
   },
   {
    "name": "1FK7062-2AH71",
@@ -145,7 +299,21 @@
    "max_speed": 7200.0,
    "inertia": 0.00112,
    "mass": 9.1,
-   "stall_current": 8.0
+   "stall_current": 8.0,
+   "size": {
+    "flange_square": 126,
+    "flange_corners": 155,
+    "flange_thickness": 10,
+    "pilot": 110,
+    "pilot_height": 3.5,
+    "bolt_circle": 130,
+    "hole": 9,
+    "shaft": 24,
+    "shaft_length": 50,
+    "shaft_thread": 8,
+    "shaft_thread_depth": 19,
+    "body_length": 190
+   }
   },
   {
    "name": "1FK7063-2AC71",
@@ -157,7 +325,21 @@
    "max_speed": 7200.0,
    "inertia": 0.00147,
    "mass": 11.1,
-   "stall_current": 5.3
+   "stall_current": 5.3,
+   "size": {
+    "flange_square": 126,
+    "flange_corners": 155,
+    "flange_thickness": 10,
+    "pilot": 110,
+    "pilot_height": 3.5,
+    "bolt_circle": 130,
+    "hole": 9,
+    "shaft": 24,
+    "shaft_length": 50,
+    "shaft_thread": 8,
+    "shaft_thread_depth": 19,
+    "body_length": 213
+   }
   },
   {
    "name": "1FK7063-2AF71",
@@ -169,7 +351,21 @@
    "max_speed": 7200.0,
    "inertia": 0.00147,
    "mass": 11.1,
-   "stall_current": 8.0
+   "stall_current": 8.0,
+   "size": {
+    "flange_square": 126,
+    "flange_corners": 155,
+    "flange_thickness": 10,
+    "pilot": 110,
+    "pilot_height": 3.5,
+    "bolt_circle": 130,
+    "hole": 9,
+    "shaft": 24,
+    "shaft_length": 50,
+    "shaft_thread": 8,
+    "shaft_thread_depth": 19,
+    "body_length": 213
+   }
   },
   {
    "name": "1FK7063-2AH71",
@@ -181,7 +377,21 @@
    "max_speed": 7200.0,
    "inertia": 0.00147,
    "mass": 11.1,
-   "stall_current": 12.0
+   "stall_current": 12.0,
+   "size": {
+    "flange_square": 126,
+    "flange_corners": 155,
+    "flange_thickness": 10,
+    "pilot": 110,
+    "pilot_height": 3.5,
+    "bolt_circle": 130,
+    "hole": 9,
+    "shaft": 24,
+    "shaft_length": 50,
+    "shaft_thread": 8,
+    "shaft_thread_depth": 19,
+    "body_length": 213
+   }
   },
   {
    "name": "1FK7080-2AF71",
@@ -193,7 +403,23 @@
    "max_speed": 6000.0,
    "inertia": 0.00142,
    "mass": 10.3,
-   "stall_current": 4.9
+   "stall_current": 4.9,
+   "size": {
+    "flange_square": 155,
+    "flange_corners": 194,
+    "flange_thickness": 11.5,
+    "pilot": 130,
+    "pilot_height": 3.5,
+    "bolt_circle": 165,
+    "hole": 11,
+    "shaft": 32,
+    "shaft_length": 58,
+    "shaft_thread": 12,
+    "shaft_thread_depth": 28,
+    "body_length": 171
+   }
   }
- ]
+ ],
+ "size_source": "https://mall.industry.siemens.com/mall/collaterals/files/206/pdf/ENG_815495.pdf",
+ "size_note": "Sizes of the motor without a brake, with a plain shaft and a DRIVE-CLiQ encoder; the connectors are not drawn."
 }

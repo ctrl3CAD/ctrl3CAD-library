@@ -1,6 +1,6 @@
 # ctrl3CAD library
 
-Robots, motors and gearboxes for [ctrl3CAD](https://github.com/ctrl3CAD/ctrl3CAD). The program lists what is here in **Tools > Library to Download**, downloads what you choose and offers newer versions. What was downloaded works without a network.
+Robots, motors and gearboxes for [ctrl3CAD](https://github.com/ctrl3CAD/ctrl3CAD). The program shows what is here in **Tools > Library to Download**: every product with a 3D model you can turn and a 2D drawing with its main dimensions. It downloads what you choose and offers newer versions. What was downloaded works without a network.
 
 | Category | What it holds |
 | --- | --- |
@@ -39,6 +39,22 @@ Values in `drives.json` are in SI units, with speeds in rpm:
 
 - **Motors:** `name`, `type` (`servo` or `stepper`), `rated_torque`, `stall_torque`, `peak_torque` (N·m), `rated_speed`, `max_speed` (rpm), `inertia` (kg·m²), `mass` (kg), `stall_current` (A). A stepper motor has `holding_torque`.
 - **Gearboxes:** `name`, `ratio`, `stages`, `torque` and `peak_torque` at the output (N·m), `efficiency`, `inertia` at the input (kg·m²), `input_speed`, `max_input_speed` (rpm), `backlash` (arcmin), `mass` (kg).
+
+### Sizes of drives
+
+The program makes the model and the drawing of a motor or gearbox itself, from the main dimensions in its `size`. All are in mm, and only what the maker's dimension sheet says is written. `size_source` and `size_note` beside the lists say where they come from.
+
+| Key | Dimension |
+| --- | --- |
+| `flange_square`, `flange_corners`, `flange_thickness` | square flange: across its sides, across its corners, thickness |
+| `housing`, `housing_length`, `body_length` | round housing of a gearbox: diameter and length; length without the shaft |
+| `pilot`, `pilot_height`, `bolt_circle` | centring diameter and height, circle of the holes |
+| `hole`, or `thread` and `thread_depth` | through holes of the flange, or threads in it |
+| `shaft`, `shaft_length`, `shaft_thread`, `shaft_thread_depth` | the shaft and the thread in its end |
+| `collar`, `collar_length` | the thicker part of the shaft at the flange |
+| `key_width`, `key_height`, `key_length`, `key_end`, `key_over` | parallel key: section, length, distance from the shaft's end, height over the shaft |
+
+`pilot`, `shaft`, `shaft_length` and `body_length` are needed; without them the product is listed with its values alone. `tools/add_sizes.py` writes the sizes of the drives that are here now.
 
 ## Adding one
 
