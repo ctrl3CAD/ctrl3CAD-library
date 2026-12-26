@@ -1,0 +1,29 @@
+{
+ "id": "abb_irb52_7_120",
+ "name": "IRB 52-7/1.2",
+ "category": "robots",
+ "kind": "robot",
+ "maker": "ABB",
+ "version": "1.0.0",
+ "summary": "ABB IRB 52-7/1.2: 7 kg, 1200 mm",
+ "facts": [
+  {
+   "name": "Payload",
+   "value": 7,
+   "unit": "kg"
+  },
+  {
+   "name": "Reach",
+   "value": 1200,
+   "unit": "mm"
+  },
+  {
+   "name": "Axes",
+   "value": 6
+  }
+ ],
+ "licence": "Apache-2.0",
+ "source": "https://github.com/ros-industrial/abb (abb_irb52_support/irb52_7_120)",
+ "note": "Model data from the ROS-Industrial project; check it against the maker's data sheet before relying on it.",
+ "preview": "preview.png"
+}

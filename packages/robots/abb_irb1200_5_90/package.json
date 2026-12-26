@@ -1,0 +1,29 @@
+{
+ "id": "abb_irb1200_5_90",
+ "name": "IRB 1200-5/0.9",
+ "category": "robots",
+ "kind": "robot",
+ "maker": "ABB",
+ "version": "1.0.0",
+ "summary": "ABB IRB 1200-5/0.9: 5 kg, 901 mm",
+ "facts": [
+  {
+   "name": "Payload",
+   "value": 5,
+   "unit": "kg"
+  },
+  {
+   "name": "Reach",
+   "value": 901,
+   "unit": "mm"
+  },
+  {
+   "name": "Axes",
+   "value": 6
+  }
+ ],
+ "licence": "Apache-2.0",
+ "source": "https://github.com/ros-industrial/abb (abb_irb1200_support/irb1200_5_90)",
+ "note": "Model data from the ROS-Industrial project; check it against the maker's data sheet before relying on it.",
+ "preview": "preview.png"
+}

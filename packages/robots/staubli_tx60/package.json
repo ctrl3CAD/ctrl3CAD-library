@@ -1,0 +1,29 @@
+{
+ "id": "staubli_tx60",
+ "name": "TX60",
+ "category": "robots",
+ "kind": "robot",
+ "maker": "Staubli",
+ "version": "1.0.0",
+ "summary": "Staubli TX60: 3.5 kg, 670 mm",
+ "facts": [
+  {
+   "name": "Payload",
+   "value": 3.5,
+   "unit": "kg"
+  },
+  {
+   "name": "Reach",
+   "value": 670,
+   "unit": "mm"
+  },
+  {
+   "name": "Axes",
+   "value": 6
+  }
+ ],
+ "licence": "Apache-2.0",
+ "source": "https://github.com/ros-industrial/staubli_experimental (staubli_tx60_support/urdf/tx60.xacro)",
+ "note": "Model data from its ROS description; check it against the maker's data sheet before relying on it.",
+ "preview": "preview.png"
+}

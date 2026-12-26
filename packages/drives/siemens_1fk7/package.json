@@ -1,0 +1,33 @@
+{
+ "id": "siemens_1fk7",
+ "name": "1FK7 servo motors",
+ "category": "drives",
+ "kind": "drives",
+ "maker": "Siemens",
+ "version": "1.0.0",
+ "summary": "16 synchronous servo motors 1FK7, 510 to 720 V, for SINAMICS S120: torques, speeds, inertia, mass and current",
+ "facts": [
+  {
+   "name": "Motors",
+   "value": 16
+  },
+  {
+   "name": "Rated torque",
+   "value": "0.8 to 8.9",
+   "unit": "N·m"
+  },
+  {
+   "name": "Peak torque",
+   "value": "4.5 to 35",
+   "unit": "N·m"
+  },
+  {
+   "name": "Speed",
+   "value": "2000 to 6000",
+   "unit": "rpm"
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://cache.industry.siemens.com/dl/files/520/55738520/att_30085/v1/techdaten_en.pdf",
+ "note": "Rated values at 100 K, version 08/2011 of the maker's data. Check them against the maker's current data before ordering. SIMOTICS and SINAMICS are trademarks of Siemens AG."
+}

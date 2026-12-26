@@ -1,0 +1,29 @@
+{
+ "id": "fanuc_m20ib25",
+ "name": "M-20iB/25",
+ "category": "robots",
+ "kind": "robot",
+ "maker": "FANUC",
+ "version": "1.0.0",
+ "summary": "FANUC M-20iB/25: 25 kg, 1853 mm",
+ "facts": [
+  {
+   "name": "Payload",
+   "value": 25,
+   "unit": "kg"
+  },
+  {
+   "name": "Reach",
+   "value": 1853,
+   "unit": "mm"
+  },
+  {
+   "name": "Axes",
+   "value": 6
+  }
+ ],
+ "licence": "BSD-3-Clause",
+ "source": "https://github.com/ros-industrial/fanuc (fanuc_m20ib_support/m20ib25)",
+ "note": "Model data from the ROS-Industrial project; check it against the maker's data sheet before relying on it.",
+ "preview": "preview.png"
+}

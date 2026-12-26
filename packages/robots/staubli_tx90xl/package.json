@@ -1,0 +1,29 @@
+{
+ "id": "staubli_tx90xl",
+ "name": "TX90XL",
+ "category": "robots",
+ "kind": "robot",
+ "maker": "Staubli",
+ "version": "1.0.0",
+ "summary": "Staubli TX90XL: 5 kg, 1450 mm",
+ "facts": [
+  {
+   "name": "Payload",
+   "value": 5,
+   "unit": "kg"
+  },
+  {
+   "name": "Reach",
+   "value": 1450,
+   "unit": "mm"
+  },
+  {
+   "name": "Axes",
+   "value": 6
+  }
+ ],
+ "licence": "Apache-2.0",
+ "source": "https://github.com/ros-industrial/staubli_experimental (staubli_tx90_support/urdf/tx90xl.xacro)",
+ "note": "Model data from its ROS description; check it against the maker's data sheet before relying on it.",
+ "preview": "preview.png"
+}

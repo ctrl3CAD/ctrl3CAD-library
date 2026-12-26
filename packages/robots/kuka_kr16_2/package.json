@@ -1,0 +1,29 @@
+{
+ "id": "kuka_kr16_2",
+ "name": "KR 16-2",
+ "category": "robots",
+ "kind": "robot",
+ "maker": "KUKA",
+ "version": "1.0.0",
+ "summary": "KUKA KR 16-2: 16 kg, 1611 mm",
+ "facts": [
+  {
+   "name": "Payload",
+   "value": 16,
+   "unit": "kg"
+  },
+  {
+   "name": "Reach",
+   "value": 1611,
+   "unit": "mm"
+  },
+  {
+   "name": "Axes",
+   "value": 6
+  }
+ ],
+ "licence": "Apache-2.0",
+ "source": "https://github.com/ros-industrial/kuka_experimental (kuka_kr16_support/kr16_2)",
+ "note": "Model data from the ROS-Industrial project; check it against the maker's data sheet before relying on it.",
+ "preview": "preview.png"
+}

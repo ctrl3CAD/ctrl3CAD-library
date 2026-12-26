@@ -1,0 +1,29 @@
+{
+ "id": "fanuc_m710ic50",
+ "name": "M-710iC/50",
+ "category": "robots",
+ "kind": "robot",
+ "maker": "FANUC",
+ "version": "1.0.0",
+ "summary": "FANUC M-710iC/50: 50 kg, 2050 mm",
+ "facts": [
+  {
+   "name": "Payload",
+   "value": 50,
+   "unit": "kg"
+  },
+  {
+   "name": "Reach",
+   "value": 2050,
+   "unit": "mm"
+  },
+  {
+   "name": "Axes",
+   "value": 6
+  }
+ ],
+ "licence": "BSD-3-Clause",
+ "source": "https://github.com/ros-industrial/fanuc (fanuc_m710ic_support/m710ic50)",
+ "note": "Model data from the ROS-Industrial project; check it against the maker's data sheet before relying on it.",
+ "preview": "preview.png"
+}

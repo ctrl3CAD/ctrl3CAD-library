@@ -1,0 +1,29 @@
+{
+ "id": "yaskawa_gp8",
+ "name": "GP8",
+ "category": "robots",
+ "kind": "robot",
+ "maker": "Yaskawa",
+ "version": "1.0.0",
+ "summary": "Yaskawa GP8: 8 kg, 727 mm",
+ "facts": [
+  {
+   "name": "Payload",
+   "value": 8,
+   "unit": "kg"
+  },
+  {
+   "name": "Reach",
+   "value": 727,
+   "unit": "mm"
+  },
+  {
+   "name": "Axes",
+   "value": 6
+  }
+ ],
+ "licence": "BSD-3-Clause",
+ "source": "https://github.com/ros-industrial/motoman (motoman_gp8_support/urdf/gp8.xacro)",
+ "note": "Model data from its ROS description; check it against the maker's data sheet before relying on it.",
+ "preview": "preview.png"
+}

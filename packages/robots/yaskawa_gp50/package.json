@@ -1,0 +1,29 @@
+{
+ "id": "yaskawa_gp50",
+ "name": "GP50",
+ "category": "robots",
+ "kind": "robot",
+ "maker": "Yaskawa",
+ "version": "1.0.0",
+ "summary": "Yaskawa GP50: 50 kg, 2061 mm",
+ "facts": [
+  {
+   "name": "Payload",
+   "value": 50,
+   "unit": "kg"
+  },
+  {
+   "name": "Reach",
+   "value": 2061,
+   "unit": "mm"
+  },
+  {
+   "name": "Axes",
+   "value": 6
+  }
+ ],
+ "licence": "BSD-3-Clause",
+ "source": "https://github.com/ros-industrial/motoman (motoman_gp50_support/urdf/gp50.xacro)",
+ "note": "Model data from its ROS description; check it against the maker's data sheet before relying on it.",
+ "preview": "preview.png"
+}

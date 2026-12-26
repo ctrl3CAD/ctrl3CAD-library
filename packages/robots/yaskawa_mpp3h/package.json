@@ -1,0 +1,29 @@
+{
+ "id": "yaskawa_mpp3h",
+ "name": "MPP3H",
+ "category": "robots",
+ "kind": "robot",
+ "maker": "Yaskawa",
+ "version": "1.0.0",
+ "summary": "Yaskawa MPP3H: 3 kg, 650 mm",
+ "facts": [
+  {
+   "name": "Payload",
+   "value": 3,
+   "unit": "kg"
+  },
+  {
+   "name": "Reach",
+   "value": 650.0,
+   "unit": "mm"
+  },
+  {
+   "name": "Axes",
+   "value": 4
+  }
+ ],
+ "licence": "ctrl3CAD (LGPL-2.1-or-later)",
+ "source": "drawn by ctrl3CAD from the maker's published working range and sizes",
+ "note": "A delta robot drawn by ctrl3CAD: its sizes are close to the maker's data sheet, not its CAD; check them before relying on them.",
+ "preview": "preview.png"
+}

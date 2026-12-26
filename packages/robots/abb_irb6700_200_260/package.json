@@ -1,0 +1,29 @@
+{
+ "id": "abb_irb6700_200_260",
+ "name": "IRB 6700-200/2.6",
+ "category": "robots",
+ "kind": "robot",
+ "maker": "ABB",
+ "version": "1.0.0",
+ "summary": "ABB IRB 6700-200/2.6: 200 kg, 2600 mm",
+ "facts": [
+  {
+   "name": "Payload",
+   "value": 200,
+   "unit": "kg"
+  },
+  {
+   "name": "Reach",
+   "value": 2600,
+   "unit": "mm"
+  },
+  {
+   "name": "Axes",
+   "value": 6
+  }
+ ],
+ "licence": "Apache-2.0",
+ "source": "https://github.com/ros-industrial/abb (abb_irb6700_support/irb6700_200_260)",
+ "note": "Model data from the ROS-Industrial project; check it against the maker's data sheet before relying on it.",
+ "preview": "preview.png"
+}

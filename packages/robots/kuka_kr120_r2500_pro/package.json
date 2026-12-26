@@ -1,0 +1,29 @@
+{
+ "id": "kuka_kr120_r2500_pro",
+ "name": "KR 120 R2500 pro",
+ "category": "robots",
+ "kind": "robot",
+ "maker": "KUKA",
+ "version": "1.0.0",
+ "summary": "KUKA KR 120 R2500 pro: 120 kg, 2496 mm",
+ "facts": [
+  {
+   "name": "Payload",
+   "value": 120,
+   "unit": "kg"
+  },
+  {
+   "name": "Reach",
+   "value": 2496,
+   "unit": "mm"
+  },
+  {
+   "name": "Axes",
+   "value": 6
+  }
+ ],
+ "licence": "Apache-2.0",
+ "source": "https://github.com/ros-industrial/kuka_experimental (kuka_kr120_support/kr120r2500pro)",
+ "note": "Model data from the ROS-Industrial project; check it against the maker's data sheet before relying on it.",
+ "preview": "preview.png"
+}

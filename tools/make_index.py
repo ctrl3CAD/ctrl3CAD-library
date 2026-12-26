@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""Checks every package and writes index.json, the list the program downloads.
+
+    tools/make_index.py            write it
+    tools/make_index.py --check    only say whether it is up to date and everything is right
+
+A package is a folder packages/<category>/<id>/ with a package.json. A package whose files have
+changed needs a higher version: the program offers an update by the version alone.
+"""
+import datetime
+import hashlib
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+FORMAT = 1
+NEEDED = ("id", "name", "category", "kind", "maker", "version", "summary", "licence", "source")
+KINDS = {"robot": "robot.json", "drives": "drives.json", "parts": None}
+NAME = re.compile(r"[a-z0-9_-]{1,80}")
+PATH = re.compile(r"[A-Za-z0-9_-][A-Za-z0-9._ -]*(/[A-Za-z0-9_-][A-Za-z0-9._ -]*)*")
+
+
+def package(folder, problems):
+    where = folder.relative_to(ROOT).as_posix()
+
+    def wrong(what):
+        problems.append(f"{where}: {what}")
+
+    try:
+        words = json.loads((folder / "package.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        wrong(f"package.json cannot be read: {e}")
+        return None
+    for key in NEEDED:
+        if not isinstance(words.get(key), str) or not words[key].strip():
+            wrong(f"'{key}' is missing")
+            return None
+    if words["id"] != folder.name or words["category"] != folder.parent.name:
+        wrong("'id' and 'category' are the names of its folders")
+    if not NAME.fullmatch(folder.name) or not NAME.fullmatch(folder.parent.name):
+        wrong("a folder's name has small letters, digits, - and _ only")
+    if not re.fullmatch(r"\d+\.\d+\.\d+", words["version"]):
+        wrong("a version is three numbers: 1.0.0")
+    if words["kind"] not in KINDS:
+        wrong(f"'kind' is one of {', '.join(KINDS)}")
+    elif KINDS[words["kind"]] and not (folder / KINDS[words["kind"]]).is_file():
+        wrong(f"{KINDS[words['kind']]} is missing")
+    files = []
+    for path in sorted(p for p in folder.rglob("*") if p.is_file()):
+        name = path.relative_to(folder).as_posix()
+        if not PATH.fullmatch(name) or name.endswith((".", " ")):
+            wrong(f"the name of {name} does not suit every system")
+        data = path.read_bytes()
+        files.append({"path": name, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()})
+    names = {f["path"] for f in files}
+    if words.get("preview") and words["preview"] not in names:
+        wrong("its preview is not there")
+    if words["kind"] == "robot":
+        robot = json.loads((folder / "robot.json").read_text(encoding="utf-8"))
+        if robot["id"] != words["id"]:
+            wrong("robot.json has another id")
+        for link in robot["links"]:
+            if link.get("mesh") and link["mesh"] not in names:
+                wrong(f"the mesh {link['mesh']} is not there")
+    if words["kind"] == "drives":
+        drives(json.loads((folder / "drives.json").read_text(encoding="utf-8")), wrong)
+    return {**words, "files": files}
+
+
+def drives(data, wrong):
+    if not data.get("source"):
+        wrong("drives.json says no source")
+    seen = set()
+    for one in data.get("motors", []) + data.get("gearboxes", []):
+        name = one.get("name", "?")
+        if name in seen:
+            wrong(f"{name} is there twice")
+        seen.add(name)
+        for key, value in one.items():
+            if key not in ("name", "type") and not (isinstance(value, (int, float)) and value > 0):
+                wrong(f"{name}: '{key}' is not a number over 0")
+        needed = ("ratio", "torque", "efficiency") if "ratio" in one else ("holding_torque",) if one.get("type") == "stepper" else ("rated_torque", "rated_speed", "inertia")
+        for key in needed:
+            if key not in one:
+                wrong(f"{name}: '{key}' is missing")
+        if one.get("peak_torque", 1e9) < one.get("rated_torque", one.get("torque", 0)):
+            wrong(f"{name}: its peak torque is under the one it gives always")
+
+
+def main():
+    check = "--check" in sys.argv[1:]
+    problems, packages = [], []
+    for folder in sorted(p for p in (ROOT / "packages").glob("*/*") if p.is_dir()):
+        one = package(folder, problems)
+        if one:
+            packages.append(one)
+    ids = [p["id"] for p in packages]
+    problems += [f"{i} is there twice" for i in sorted({i for i in ids if ids.count(i) > 1})]
+    target = ROOT / "index.json"
+    old = json.loads(target.read_text(encoding="utf-8")) if target.is_file() else {"packages": []}
+    before = {p["id"]: p for p in old["packages"]}
+    for p in packages:
+        was = before.get(p["id"])
+        if was and was["files"] != p["files"] and was["version"] == p["version"]:
+            problems.append(f"packages/{p['category']}/{p['id']}: its files have changed, its version has not")
+    for each in problems:
+        print(each, file=sys.stderr)
+    if problems:
+        return 1
+    if old["packages"] == packages and old.get("format") == FORMAT:
+        print(f"{len(packages)} packages, the index is up to date")
+        return 0
+    if check:
+        print("index.json is out of date: run tools/make_index.py", file=sys.stderr)
+        return 1
+    words = {"format": FORMAT, "updated": datetime.date.today().isoformat(), "packages": packages}
+    target.write_text(json.dumps(words, ensure_ascii=False, separators=(",", ":")).replace('{"id"', '\n{"id"') + "\n", encoding="utf-8")
+    size = sum(f["size"] for p in packages for f in p["files"])
+    print(f"{len(packages)} packages, {size / 1e6:.1f} MB")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

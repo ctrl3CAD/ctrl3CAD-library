@@ -1,0 +1,29 @@
+{
+ "id": "abb_irb360_1_800",
+ "name": "IRB 360-1/800 FlexPicker",
+ "category": "robots",
+ "kind": "robot",
+ "maker": "ABB",
+ "version": "1.0.0",
+ "summary": "ABB IRB 360-1/800 FlexPicker: 1 kg, 400 mm",
+ "facts": [
+  {
+   "name": "Payload",
+   "value": 1,
+   "unit": "kg"
+  },
+  {
+   "name": "Reach",
+   "value": 400.0,
+   "unit": "mm"
+  },
+  {
+   "name": "Axes",
+   "value": 4
+  }
+ ],
+ "licence": "ctrl3CAD (LGPL-2.1-or-later)",
+ "source": "drawn by ctrl3CAD from the maker's published working range and sizes",
+ "note": "A delta robot drawn by ctrl3CAD: its sizes are close to the maker's data sheet, not its CAD; check them before relying on them.",
+ "preview": "preview.png"
+}

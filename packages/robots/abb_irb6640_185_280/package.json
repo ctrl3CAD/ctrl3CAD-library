@@ -1,0 +1,29 @@
+{
+ "id": "abb_irb6640_185_280",
+ "name": "IRB 6640-185/2.8",
+ "category": "robots",
+ "kind": "robot",
+ "maker": "ABB",
+ "version": "1.0.0",
+ "summary": "ABB IRB 6640-185/2.8: 185 kg, 2800 mm",
+ "facts": [
+  {
+   "name": "Payload",
+   "value": 185,
+   "unit": "kg"
+  },
+  {
+   "name": "Reach",
+   "value": 2800,
+   "unit": "mm"
+  },
+  {
+   "name": "Axes",
+   "value": 6
+  }
+ ],
+ "licence": "Apache-2.0",
+ "source": "https://github.com/ros-industrial/abb (abb_irb6640_support/irb6640_185_280)",
+ "note": "Model data from the ROS-Industrial project; check it against the maker's data sheet before relying on it.",
+ "preview": "preview.png"
+}

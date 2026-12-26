@@ -1,0 +1,32 @@
+{
+ "id": "neugart_ple",
+ "name": "PLE planetary gearboxes",
+ "category": "drives",
+ "kind": "drives",
+ "maker": "Neugart",
+ "version": "1.0.0",
+ "summary": "72 planetary gearboxes PLE 40 to 160, ratios 3 to 64: continuous and maximum torque, speeds, efficiency, inertia, backlash",
+ "facts": [
+  {
+   "name": "Gearboxes",
+   "value": 72
+  },
+  {
+   "name": "Ratio",
+   "value": "3 to 64"
+  },
+  {
+   "name": "Torque",
+   "value": "3.5 to 680",
+   "unit": "N·m"
+  },
+  {
+   "name": "Backlash",
+   "value": "6 to 19",
+   "unit": "arcmin"
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://www.neugart.com/fileadmin/user_upload/Downloads/Catalog_Chapters/05_2026/PLE/PLE_2026_05_ZH.pdf",
+ "note": "The inertia, backlash and mass are the largest of the range the catalogue gives for the size and its stages. From the catalogue of May 2026. Which motor fits which adapter is the maker's to say."
+}
