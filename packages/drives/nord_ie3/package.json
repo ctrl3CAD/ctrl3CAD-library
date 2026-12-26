@@ -1,0 +1,28 @@
+{
+ "id": "nord_ie3",
+ "name": "IE3 motors, 4 poles",
+ "category": "drives",
+ "kind": "drives",
+ "maker": "NORD",
+ "version": "1.0.0",
+ "summary": "12 three-phase motors IE3, 4 poles, 400 V 50 Hz, with feet (B3) or a flange (B5): power, torque, speed, inertia, mass and current",
+ "facts": [
+  {
+   "name": "Motors",
+   "value": 12
+  },
+  {
+   "name": "Rated torque",
+   "value": "5.06 to 143",
+   "unit": "N·m"
+  },
+  {
+   "name": "Speed",
+   "value": "1415 to 1480",
+   "unit": "rpm"
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://galp.com.ua/supload/cms/Catalogs/DriveSystems/ElectricMotors/ElectricMotors-Catalog-Nord-EN.pdf",
+ "note": "From catalogue M7000. Shaft ends, and the feet's holes where the catalogue could not be read, are those of IEC 60072-1. The peak torque is the one at standstill (MA). No brake. Check the values against the maker's current data before ordering."
+}

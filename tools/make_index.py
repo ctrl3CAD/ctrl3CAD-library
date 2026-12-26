@@ -22,7 +22,9 @@ NAME = re.compile(r"[a-z0-9_-]{1,80}")
 PATH = re.compile(r"[A-Za-z0-9_-][A-Za-z0-9._ -]*(/[A-Za-z0-9_-][A-Za-z0-9._ -]*)*")
 
 SIZES = ("flange_square", "flange_corners", "flange_thickness", "pilot", "pilot_height", "bolt_circle", "hole", "thread", "thread_depth", "shaft", "shaft_length", "collar", "collar_length",
-         "shaft_thread", "shaft_thread_depth", "key_width", "key_height", "key_length", "key_end", "key_over", "housing", "housing_length", "body_length")
+         "shaft_thread", "shaft_thread_depth", "key_width", "key_height", "key_length", "key_end", "key_over", "housing", "housing_length", "body_length", "frame", "flange_round", "shaft_height", "foot_across", "foot_along", "foot_from_shaft", "foot_hole", "foot_width", "foot_length", "foot_pad",
+         "foot_thickness", "box_height", "box_width", "box_length")
+FOOT = ("frame", "shaft_height", "foot_across", "foot_along", "foot_from_shaft", "foot_hole", "shaft", "shaft_length", "body_length")
 
 
 def package(folder, problems):
@@ -71,7 +73,7 @@ def package(folder, problems):
         data = json.loads((folder / "drives.json").read_text(encoding="utf-8"))
         drives(data, wrong)
         # So that a search for one of them finds the package.
-        words["products"] = [one["name"] for one in data.get("motors", []) + data.get("gearboxes", []) if "name" in one]
+        words["products"] = [" ".join(filter(None, (one["name"], form.get("name")))) for one in data.get("motors", []) + data.get("gearboxes", []) if "name" in one for form in one.get("forms") or [{}]]
     return {**words, "files": files}
 
 
@@ -84,14 +86,18 @@ def drives(data, wrong):
         if name in seen:
             wrong(f"{name} is there twice")
         seen.add(name)
-        size = one.get("size", {})
-        for key, value in size.items():
-            if key not in SIZES or not isinstance(value, (int, float)) or value <= 0:
-                wrong(f"{name}: size '{key}' is not known or not a number over 0")
-        if size and any(key not in size for key in ("pilot", "shaft", "shaft_length", "body_length")):
-            wrong(f"{name}: its size lacks the pilot, the shaft or the length of the body")
+        forms = one.get("forms", [])
+        if len({form.get("name") for form in forms}) != len(forms) or any(not form.get("name") or not form.get("size") for form in forms):
+            wrong(f"{name}: each of its forms needs a name of its own and a size")
+        for size in [form.get("size", {}) for form in forms] or [one.get("size", {})]:
+            for key, value in size.items():
+                if key not in SIZES or not isinstance(value, (int, float)) or value <= 0:
+                    wrong(f"{name}: size '{key}' is not known or not a number over 0")
+            needed = FOOT if "shaft_height" in size else ("pilot", "shaft", "shaft_length", "body_length")
+            if size and any(key not in size for key in needed):
+                wrong(f"{name}: its size lacks one of {', '.join(needed)}")
         for key, value in one.items():
-            if key not in ("name", "type", "size") and not (isinstance(value, (int, float)) and value > 0):
+            if key not in ("name", "type", "size", "forms") and not (isinstance(value, (int, float)) and value > 0):
                 wrong(f"{name}: '{key}' is not a number over 0")
         needed = ("ratio", "torque", "efficiency") if "ratio" in one else ("holding_torque",) if one.get("type") == "stepper" else ("rated_torque", "rated_speed", "inertia")
         for key in needed:

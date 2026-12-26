@@ -1,0 +1,1143 @@
+{
+ "format": 1,
+ "maker": "Parker",
+ "source": "https://www.parker.com/content/dam/Parker-com/Literature/Electromechanical-Europe/Literature/192_061013_SMB_SMH_Motoren.pdf",
+ "size_source": "https://www.parker.com/content/dam/Parker-com/Literature/Electromechanical-Europe/Literature/192_061013_SMB_SMH_Motoren.pdf",
+ "size_note": "The type ends with the code of its flange and its shaft, as in Parker's order code: SMH60 60 1,4 5 11. The length is taken from the mounting face to the back, the maker's LM. Connectors are not drawn.",
+ "motors": [
+  {
+   "name": "SMH60 30 1,4",
+   "type": "servo",
+   "rated_torque": 1.2,
+   "rated_speed": 3000,
+   "stall_torque": 1.4,
+   "peak_torque": 4.4,
+   "inertia": 3e-05,
+   "mass": 1.5,
+   "stall_current": 0.95,
+   "rated_current": 0.81,
+   "forms": [
+    {
+     "name": "5 11",
+     "size": {
+      "flange_square": 70,
+      "flange_thickness": 7,
+      "pilot": 60,
+      "pilot_height": 2.5,
+      "bolt_circle": 75,
+      "hole": 6,
+      "frame": 60,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10,
+      "body_length": 129.5
+     }
+    },
+    {
+     "name": "8 11",
+     "size": {
+      "flange_square": 60,
+      "pilot": 40,
+      "pilot_height": 2.5,
+      "bolt_circle": 63,
+      "hole": 5.5,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10,
+      "body_length": 129.5
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH60 45 1,4",
+   "type": "servo",
+   "rated_torque": 1.0,
+   "rated_speed": 4500,
+   "stall_torque": 1.4,
+   "peak_torque": 4.4,
+   "inertia": 3e-05,
+   "mass": 1.5,
+   "stall_current": 1.37,
+   "rated_current": 0.98,
+   "forms": [
+    {
+     "name": "5 11",
+     "size": {
+      "flange_square": 70,
+      "flange_thickness": 7,
+      "pilot": 60,
+      "pilot_height": 2.5,
+      "bolt_circle": 75,
+      "hole": 6,
+      "frame": 60,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10,
+      "body_length": 129.5
+     }
+    },
+    {
+     "name": "8 11",
+     "size": {
+      "flange_square": 60,
+      "pilot": 40,
+      "pilot_height": 2.5,
+      "bolt_circle": 63,
+      "hole": 5.5,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10,
+      "body_length": 129.5
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH60 60 1,4",
+   "type": "servo",
+   "rated_torque": 0.8,
+   "rated_speed": 6000,
+   "stall_torque": 1.4,
+   "peak_torque": 4.4,
+   "inertia": 3e-05,
+   "mass": 1.5,
+   "stall_current": 1.73,
+   "rated_current": 0.99,
+   "forms": [
+    {
+     "name": "5 11",
+     "size": {
+      "flange_square": 70,
+      "flange_thickness": 7,
+      "pilot": 60,
+      "pilot_height": 2.5,
+      "bolt_circle": 75,
+      "hole": 6,
+      "frame": 60,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10,
+      "body_length": 129.5
+     }
+    },
+    {
+     "name": "8 11",
+     "size": {
+      "flange_square": 60,
+      "pilot": 40,
+      "pilot_height": 2.5,
+      "bolt_circle": 63,
+      "hole": 5.5,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10,
+      "body_length": 129.5
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH60 75 1,4",
+   "type": "servo",
+   "rated_torque": 0.15,
+   "rated_speed": 7500,
+   "stall_torque": 1.4,
+   "peak_torque": 4.4,
+   "inertia": 3e-05,
+   "mass": 1.5,
+   "stall_current": 2.15,
+   "rated_current": 0.23,
+   "forms": [
+    {
+     "name": "5 11",
+     "size": {
+      "flange_square": 70,
+      "flange_thickness": 7,
+      "pilot": 60,
+      "pilot_height": 2.5,
+      "bolt_circle": 75,
+      "hole": 6,
+      "frame": 60,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10,
+      "body_length": 129.5
+     }
+    },
+    {
+     "name": "8 11",
+     "size": {
+      "flange_square": 60,
+      "pilot": 40,
+      "pilot_height": 2.5,
+      "bolt_circle": 63,
+      "hole": 5.5,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10,
+      "body_length": 129.5
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH82 30 03",
+   "type": "servo",
+   "rated_torque": 2.7,
+   "rated_speed": 3000,
+   "stall_torque": 3,
+   "peak_torque": 9,
+   "inertia": 0.00014,
+   "mass": 3.6,
+   "stall_current": 1.8,
+   "rated_current": 1.6,
+   "forms": [
+    {
+     "name": "8 14",
+     "size": {
+      "flange_square": 82,
+      "pilot": 80,
+      "pilot_height": 3.5,
+      "bolt_circle": 100,
+      "hole": 6.5,
+      "shaft": 14,
+      "shaft_length": 30,
+      "key_width": 5,
+      "key_height": 5,
+      "key_over": 16,
+      "shaft_thread": 5,
+      "shaft_thread_depth": 12.5,
+      "body_length": 159
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH82 45 03",
+   "type": "servo",
+   "rated_torque": 2.2,
+   "rated_speed": 4500,
+   "stall_torque": 3,
+   "peak_torque": 9,
+   "inertia": 0.00014,
+   "mass": 3.6,
+   "stall_current": 2.7,
+   "rated_current": 2.0,
+   "forms": [
+    {
+     "name": "8 14",
+     "size": {
+      "flange_square": 82,
+      "pilot": 80,
+      "pilot_height": 3.5,
+      "bolt_circle": 100,
+      "hole": 6.5,
+      "shaft": 14,
+      "shaft_length": 30,
+      "key_width": 5,
+      "key_height": 5,
+      "key_over": 16,
+      "shaft_thread": 5,
+      "shaft_thread_depth": 12.5,
+      "body_length": 159
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH82 56 03",
+   "type": "servo",
+   "rated_torque": 1.6,
+   "rated_speed": 5600,
+   "stall_torque": 3,
+   "peak_torque": 9,
+   "inertia": 0.00014,
+   "mass": 3.6,
+   "stall_current": 3.1,
+   "rated_current": 1.7,
+   "forms": [
+    {
+     "name": "8 14",
+     "size": {
+      "flange_square": 82,
+      "pilot": 80,
+      "pilot_height": 3.5,
+      "bolt_circle": 100,
+      "hole": 6.5,
+      "shaft": 14,
+      "shaft_length": 30,
+      "key_width": 5,
+      "key_height": 5,
+      "key_over": 16,
+      "shaft_thread": 5,
+      "shaft_thread_depth": 12.5,
+      "body_length": 159
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH82 60 03",
+   "type": "servo",
+   "rated_torque": 1.7,
+   "rated_speed": 6000,
+   "stall_torque": 3,
+   "peak_torque": 9,
+   "inertia": 0.00014,
+   "mass": 3.6,
+   "stall_current": 3.5,
+   "rated_current": 2.0,
+   "forms": [
+    {
+     "name": "8 14",
+     "size": {
+      "flange_square": 82,
+      "pilot": 80,
+      "pilot_height": 3.5,
+      "bolt_circle": 100,
+      "hole": 6.5,
+      "shaft": 14,
+      "shaft_length": 30,
+      "key_width": 5,
+      "key_height": 5,
+      "key_over": 16,
+      "shaft_thread": 5,
+      "shaft_thread_depth": 12.5,
+      "body_length": 159
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH82 75 03",
+   "type": "servo",
+   "rated_torque": 0.6,
+   "rated_speed": 7500,
+   "stall_torque": 3,
+   "peak_torque": 9,
+   "inertia": 0.00014,
+   "mass": 3.6,
+   "stall_current": 4.4,
+   "rated_current": 0.9,
+   "forms": [
+    {
+     "name": "8 14",
+     "size": {
+      "flange_square": 82,
+      "pilot": 80,
+      "pilot_height": 3.5,
+      "bolt_circle": 100,
+      "hole": 6.5,
+      "shaft": 14,
+      "shaft_length": 30,
+      "key_width": 5,
+      "key_height": 5,
+      "key_over": 16,
+      "shaft_thread": 5,
+      "shaft_thread_depth": 12.5,
+      "body_length": 159
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH100 30 06",
+   "type": "servo",
+   "rated_torque": 5.0,
+   "rated_speed": 3000,
+   "stall_torque": 6,
+   "peak_torque": 18,
+   "inertia": 0.000336,
+   "mass": 4.7,
+   "stall_current": 3.7,
+   "rated_current": 3.1,
+   "forms": [
+    {
+     "name": "5 19",
+     "size": {
+      "flange_square": 100,
+      "flange_thickness": 10,
+      "pilot": 95,
+      "pilot_height": 3.5,
+      "bolt_circle": 115,
+      "hole": 9,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16,
+      "body_length": 191.5
+     }
+    },
+    {
+     "name": "8 19",
+     "size": {
+      "flange_square": 100,
+      "pilot": 80,
+      "pilot_height": 3.5,
+      "bolt_circle": 100,
+      "hole": 7,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16,
+      "body_length": 191.5
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH100 45 06",
+   "type": "servo",
+   "rated_torque": 3.5,
+   "rated_speed": 4500,
+   "stall_torque": 6,
+   "peak_torque": 18,
+   "inertia": 0.000336,
+   "mass": 4.7,
+   "stall_current": 5.6,
+   "rated_current": 3.3,
+   "forms": [
+    {
+     "name": "5 19",
+     "size": {
+      "flange_square": 100,
+      "flange_thickness": 10,
+      "pilot": 95,
+      "pilot_height": 3.5,
+      "bolt_circle": 115,
+      "hole": 9,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16,
+      "body_length": 191.5
+     }
+    },
+    {
+     "name": "8 19",
+     "size": {
+      "flange_square": 100,
+      "pilot": 80,
+      "pilot_height": 3.5,
+      "bolt_circle": 100,
+      "hole": 7,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16,
+      "body_length": 191.5
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH100 56 06",
+   "type": "servo",
+   "rated_torque": 2.5,
+   "rated_speed": 5600,
+   "stall_torque": 6,
+   "peak_torque": 18,
+   "inertia": 0.000336,
+   "mass": 4.7,
+   "stall_current": 5.9,
+   "rated_current": 2.4,
+   "forms": [
+    {
+     "name": "5 19",
+     "size": {
+      "flange_square": 100,
+      "flange_thickness": 10,
+      "pilot": 95,
+      "pilot_height": 3.5,
+      "bolt_circle": 115,
+      "hole": 9,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16,
+      "body_length": 191.5
+     }
+    },
+    {
+     "name": "8 19",
+     "size": {
+      "flange_square": 100,
+      "pilot": 80,
+      "pilot_height": 3.5,
+      "bolt_circle": 100,
+      "hole": 7,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16,
+      "body_length": 191.5
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH100 75 06",
+   "type": "servo",
+   "rated_torque": 0.6,
+   "rated_speed": 7500,
+   "stall_torque": 6,
+   "peak_torque": 18,
+   "inertia": 0.000336,
+   "mass": 4.7,
+   "stall_current": 9.4,
+   "rated_current": 0.9,
+   "forms": [
+    {
+     "name": "5 19",
+     "size": {
+      "flange_square": 100,
+      "flange_thickness": 10,
+      "pilot": 95,
+      "pilot_height": 3.5,
+      "bolt_circle": 115,
+      "hole": 9,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16,
+      "body_length": 191.5
+     }
+    },
+    {
+     "name": "8 19",
+     "size": {
+      "flange_square": 100,
+      "pilot": 80,
+      "pilot_height": 3.5,
+      "bolt_circle": 100,
+      "hole": 7,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16,
+      "body_length": 191.5
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH115 20 10",
+   "type": "servo",
+   "rated_torque": 9.0,
+   "rated_speed": 2000,
+   "stall_torque": 10,
+   "peak_torque": 32,
+   "inertia": 0.0009,
+   "mass": 7.7,
+   "stall_current": 4.5,
+   "rated_current": 4.06,
+   "forms": [
+    {
+     "name": "9 24",
+     "size": {
+      "flange_square": 115,
+      "pilot": 95,
+      "pilot_height": 3.5,
+      "bolt_circle": 115,
+      "hole": 9,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220
+     }
+    },
+    {
+     "name": "5 24",
+     "size": {
+      "flange_square": 145,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "frame": 115,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH115 30 10",
+   "type": "servo",
+   "rated_torque": 8.0,
+   "rated_speed": 3000,
+   "stall_torque": 10,
+   "peak_torque": 32,
+   "inertia": 0.0009,
+   "mass": 7.7,
+   "stall_current": 6.0,
+   "rated_current": 4.82,
+   "forms": [
+    {
+     "name": "9 24",
+     "size": {
+      "flange_square": 115,
+      "pilot": 95,
+      "pilot_height": 3.5,
+      "bolt_circle": 115,
+      "hole": 9,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220
+     }
+    },
+    {
+     "name": "5 24",
+     "size": {
+      "flange_square": 145,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "frame": 115,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH115 40 10",
+   "type": "servo",
+   "rated_torque": 7.6,
+   "rated_speed": 4000,
+   "stall_torque": 10,
+   "peak_torque": 32,
+   "inertia": 0.0009,
+   "mass": 7.7,
+   "stall_current": 8.0,
+   "rated_current": 6.05,
+   "forms": [
+    {
+     "name": "9 24",
+     "size": {
+      "flange_square": 115,
+      "pilot": 95,
+      "pilot_height": 3.5,
+      "bolt_circle": 115,
+      "hole": 9,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220
+     }
+    },
+    {
+     "name": "5 24",
+     "size": {
+      "flange_square": 145,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "frame": 115,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH115 56 10",
+   "type": "servo",
+   "rated_torque": 6.0,
+   "rated_speed": 5600,
+   "stall_torque": 10,
+   "peak_torque": 32,
+   "inertia": 0.0009,
+   "mass": 7.7,
+   "stall_current": 10.5,
+   "rated_current": 6.3,
+   "forms": [
+    {
+     "name": "9 24",
+     "size": {
+      "flange_square": 115,
+      "pilot": 95,
+      "pilot_height": 3.5,
+      "bolt_circle": 115,
+      "hole": 9,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220
+     }
+    },
+    {
+     "name": "5 24",
+     "size": {
+      "flange_square": 145,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "frame": 115,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH142 20 15",
+   "type": "servo",
+   "rated_torque": 13.0,
+   "rated_speed": 2000,
+   "stall_torque": 15,
+   "peak_torque": 47,
+   "inertia": 0.0014,
+   "mass": 13,
+   "stall_current": 6.4,
+   "rated_current": 5.5,
+   "forms": [
+    {
+     "name": "5 24",
+     "size": {
+      "flange_square": 142,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 243
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH142 30 15",
+   "type": "servo",
+   "rated_torque": 12.5,
+   "rated_speed": 3000,
+   "stall_torque": 15,
+   "peak_torque": 47,
+   "inertia": 0.0014,
+   "mass": 13,
+   "stall_current": 9.7,
+   "rated_current": 8.1,
+   "forms": [
+    {
+     "name": "5 24",
+     "size": {
+      "flange_square": 142,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 243
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH142 45 15",
+   "type": "servo",
+   "rated_torque": 10.9,
+   "rated_speed": 4500,
+   "stall_torque": 15,
+   "peak_torque": 47,
+   "inertia": 0.0014,
+   "mass": 13,
+   "stall_current": 14.4,
+   "rated_current": 10.5,
+   "forms": [
+    {
+     "name": "5 24",
+     "size": {
+      "flange_square": 142,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 243
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH142 56 15",
+   "type": "servo",
+   "rated_torque": 9.2,
+   "rated_speed": 5600,
+   "stall_torque": 15,
+   "peak_torque": 47,
+   "inertia": 0.0014,
+   "mass": 13,
+   "stall_current": 16.0,
+   "rated_current": 9.8,
+   "forms": [
+    {
+     "name": "5 24",
+     "size": {
+      "flange_square": 142,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 243
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH170 10 35",
+   "type": "servo",
+   "rated_torque": 31,
+   "rated_speed": 1000,
+   "stall_torque": 35,
+   "peak_torque": 111,
+   "inertia": 0.0029,
+   "mass": 30,
+   "stall_current": 6.8,
+   "rated_current": 6.1,
+   "forms": [
+    {
+     "name": "5 38",
+     "size": {
+      "flange_square": 205,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 14,
+      "frame": 170,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 32,
+      "body_length": 306
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH170 20 35",
+   "type": "servo",
+   "rated_torque": 27,
+   "rated_speed": 2000,
+   "stall_torque": 35,
+   "peak_torque": 111,
+   "inertia": 0.0029,
+   "mass": 30,
+   "stall_current": 13.3,
+   "rated_current": 10.3,
+   "forms": [
+    {
+     "name": "5 38",
+     "size": {
+      "flange_square": 205,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 14,
+      "frame": 170,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 32,
+      "body_length": 306
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH170 27 35",
+   "type": "servo",
+   "rated_torque": 22,
+   "rated_speed": 2700,
+   "stall_torque": 35,
+   "peak_torque": 111,
+   "inertia": 0.0029,
+   "mass": 30,
+   "stall_current": 18,
+   "rated_current": 11,
+   "forms": [
+    {
+     "name": "5 38",
+     "size": {
+      "flange_square": 205,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 14,
+      "frame": 170,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 32,
+      "body_length": 306
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH170 30 35",
+   "type": "servo",
+   "rated_torque": 19,
+   "rated_speed": 3000,
+   "stall_torque": 35,
+   "peak_torque": 111,
+   "inertia": 0.0029,
+   "mass": 30,
+   "stall_current": 20,
+   "forms": [
+    {
+     "name": "5 38",
+     "size": {
+      "flange_square": 205,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 14,
+      "frame": 170,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 32,
+      "body_length": 306
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH170 10 60",
+   "type": "servo",
+   "rated_torque": 53,
+   "rated_speed": 1000,
+   "stall_torque": 60,
+   "peak_torque": 190,
+   "inertia": 0.0058,
+   "mass": 50,
+   "stall_current": 11.7,
+   "rated_current": 10.4,
+   "forms": [
+    {
+     "name": "5 38",
+     "size": {
+      "flange_square": 205,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 14,
+      "frame": 170,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 32,
+      "body_length": 409
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH170 20 60",
+   "type": "servo",
+   "rated_torque": 44,
+   "rated_speed": 2000,
+   "stall_torque": 60,
+   "peak_torque": 190,
+   "inertia": 0.0058,
+   "mass": 50,
+   "stall_current": 22.6,
+   "rated_current": 16.6,
+   "forms": [
+    {
+     "name": "5 38",
+     "size": {
+      "flange_square": 205,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 14,
+      "frame": 170,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 32,
+      "body_length": 409
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH170 30 60",
+   "type": "servo",
+   "rated_torque": 30,
+   "rated_speed": 3000,
+   "stall_torque": 60,
+   "peak_torque": 190,
+   "inertia": 0.0058,
+   "mass": 50,
+   "stall_current": 35.7,
+   "rated_current": 17.9,
+   "forms": [
+    {
+     "name": "5 38",
+     "size": {
+      "flange_square": 205,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 14,
+      "frame": 170,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 32,
+      "body_length": 409
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "weg_w22",
+ "name": "W22 IE3 motors",
+ "category": "drives",
+ "kind": "drives",
+ "maker": "WEG",
+ "version": "1.0.0",
+ "summary": "32 three-phase motors W22 Premium Efficiency IE3, 4 and 6 poles, 400 V 50 Hz, with feet (B3) or a flange (B5): power, torque, speed, inertia, mass and current",
+ "facts": [
+  {
+   "name": "Motors",
+   "value": 32
+  },
+  {
+   "name": "Rated torque",
+   "value": "0.81 to 214",
+   "unit": "N·m"
+  },
+  {
+   "name": "Speed",
+   "value": "925 to 1480",
+   "unit": "rpm"
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://static.weg.net/medias/downloadcenter/h6b/h66/WEG-w22-three-phase-induction-motors-european-market-50025712-brochure-english-web.pdf",
+ "note": "Technical catalogue 50025712. Shaft ends, flanges and the feet's holes are those of IEC 60072-1. The peak torque is the one at standstill (Tl). Check the values against the maker's current data before ordering."
+}

@@ -1,0 +1,1811 @@
+{
+ "format": 1,
+ "maker": "WEG",
+ "source": "https://static.weg.net/medias/downloadcenter/h6b/h66/WEG-w22-three-phase-induction-motors-european-market-50025712-brochure-english-web.pdf",
+ "size_source": "https://static.weg.net/medias/downloadcenter/h6b/h66/WEG-w22-three-phase-induction-motors-european-market-50025712-brochure-english-web.pdf",
+ "size_note": "Technical catalogue 50025712. Shaft ends, flanges and the feet's holes are those of IEC 60072-1. The peak torque is the one at standstill (Tl).",
+ "motors": [
+  {
+   "name": "W22 0.12 kW 4P 63",
+   "type": "induction",
+   "power": 0.12,
+   "rated_torque": 0.81,
+   "peak_torque": 1.86,
+   "rated_speed": 1425,
+   "inertia": 0.0004,
+   "mass": 5.2,
+   "rated_current": 0.38,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 125,
+      "body_length": 193,
+      "shaft_height": 63,
+      "foot_across": 100,
+      "foot_along": 80,
+      "foot_from_shaft": 40,
+      "foot_hole": 7,
+      "box_height": 123,
+      "foot_width": 116,
+      "foot_pad": 25.5,
+      "foot_length": 95,
+      "foot_thickness": 7,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 125,
+      "body_length": 193,
+      "flange_round": 140,
+      "pilot": 95,
+      "pilot_height": 3,
+      "bolt_circle": 115,
+      "hole": 10,
+      "box_height": 123,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 0.18 kW 4P 63",
+   "type": "induction",
+   "power": 0.18,
+   "rated_torque": 1.25,
+   "peak_torque": 2.75,
+   "rated_speed": 1380,
+   "inertia": 0.0006,
+   "mass": 7.2,
+   "rated_current": 0.52,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 125,
+      "body_length": 193,
+      "shaft_height": 63,
+      "foot_across": 100,
+      "foot_along": 80,
+      "foot_from_shaft": 40,
+      "foot_hole": 7,
+      "box_height": 123,
+      "foot_width": 116,
+      "foot_pad": 25.5,
+      "foot_length": 95,
+      "foot_thickness": 7,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 125,
+      "body_length": 193,
+      "flange_round": 140,
+      "pilot": 95,
+      "pilot_height": 3,
+      "bolt_circle": 115,
+      "hole": 10,
+      "box_height": 123,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 0.25 kW 4P 71",
+   "type": "induction",
+   "power": 0.25,
+   "rated_torque": 1.69,
+   "peak_torque": 4.06,
+   "rated_speed": 1410,
+   "inertia": 0.0009,
+   "mass": 8,
+   "rated_current": 0.68,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 141,
+      "body_length": 220,
+      "shaft_height": 71,
+      "foot_across": 112,
+      "foot_along": 90,
+      "foot_from_shaft": 45,
+      "foot_hole": 7,
+      "box_height": 131,
+      "foot_width": 132,
+      "foot_pad": 28.5,
+      "foot_length": 113.5,
+      "shaft": 14,
+      "shaft_length": 30,
+      "key_width": 5,
+      "key_height": 5,
+      "key_over": 16,
+      "shaft_thread": 5,
+      "shaft_thread_depth": 12.5
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 141,
+      "body_length": 220,
+      "flange_round": 160,
+      "pilot": 110,
+      "pilot_height": 3.5,
+      "bolt_circle": 130,
+      "hole": 10,
+      "box_height": 131,
+      "shaft": 14,
+      "shaft_length": 30,
+      "key_width": 5,
+      "key_height": 5,
+      "key_over": 16,
+      "shaft_thread": 5,
+      "shaft_thread_depth": 12.5
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 0.37 kW 4P 71",
+   "type": "induction",
+   "power": 0.37,
+   "rated_torque": 2.55,
+   "peak_torque": 7.14,
+   "rated_speed": 1385,
+   "inertia": 0.0008,
+   "mass": 9.5,
+   "rated_current": 0.99,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 141,
+      "body_length": 220,
+      "shaft_height": 71,
+      "foot_across": 112,
+      "foot_along": 90,
+      "foot_from_shaft": 45,
+      "foot_hole": 7,
+      "box_height": 131,
+      "foot_width": 132,
+      "foot_pad": 28.5,
+      "foot_length": 113.5,
+      "shaft": 14,
+      "shaft_length": 30,
+      "key_width": 5,
+      "key_height": 5,
+      "key_over": 16,
+      "shaft_thread": 5,
+      "shaft_thread_depth": 12.5
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 141,
+      "body_length": 220,
+      "flange_round": 160,
+      "pilot": 110,
+      "pilot_height": 3.5,
+      "bolt_circle": 130,
+      "hole": 10,
+      "box_height": 131,
+      "shaft": 14,
+      "shaft_length": 30,
+      "key_width": 5,
+      "key_height": 5,
+      "key_over": 16,
+      "shaft_thread": 5,
+      "shaft_thread_depth": 12.5
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 0.55 kW 4P 80",
+   "type": "induction",
+   "power": 0.55,
+   "rated_torque": 3.69,
+   "peak_torque": 10.33,
+   "rated_speed": 1425,
+   "inertia": 0.0027,
+   "mass": 12.5,
+   "rated_current": 1.23,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 159,
+      "body_length": 237,
+      "shaft_height": 80,
+      "foot_across": 125,
+      "foot_along": 100,
+      "foot_from_shaft": 50,
+      "foot_hole": 10,
+      "box_height": 140,
+      "foot_width": 149,
+      "foot_pad": 30.5,
+      "foot_length": 125.5,
+      "foot_thickness": 8,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 159,
+      "body_length": 237,
+      "flange_round": 200,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 12,
+      "box_height": 140,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 0.75 kW 4P 80",
+   "type": "induction",
+   "power": 0.75,
+   "rated_torque": 4.99,
+   "peak_torque": 17.96,
+   "rated_speed": 1435,
+   "inertia": 0.0032,
+   "mass": 14.5,
+   "rated_current": 1.68,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 159,
+      "body_length": 237,
+      "shaft_height": 80,
+      "foot_across": 125,
+      "foot_along": 100,
+      "foot_from_shaft": 50,
+      "foot_hole": 10,
+      "box_height": 140,
+      "foot_width": 149,
+      "foot_pad": 30.5,
+      "foot_length": 125.5,
+      "foot_thickness": 8,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 159,
+      "body_length": 237,
+      "flange_round": 200,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 12,
+      "box_height": 140,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 1.1 kW 4P 90S",
+   "type": "induction",
+   "power": 1.1,
+   "rated_torque": 7.27,
+   "peak_torque": 16.72,
+   "rated_speed": 1445,
+   "inertia": 0.0055,
+   "mass": 19.5,
+   "rated_current": 2.39,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 179,
+      "body_length": 255,
+      "shaft_height": 90,
+      "foot_across": 140,
+      "foot_along": 100,
+      "foot_from_shaft": 56,
+      "foot_hole": 10,
+      "box_height": 149,
+      "foot_width": 164,
+      "foot_pad": 37,
+      "foot_thickness": 9,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 179,
+      "body_length": 255,
+      "flange_round": 200,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 12,
+      "box_height": 149,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 1.5 kW 4P 90L",
+   "type": "induction",
+   "power": 1.5,
+   "rated_torque": 9.88,
+   "peak_torque": 28.65,
+   "rated_speed": 1450,
+   "inertia": 0.0066,
+   "mass": 23,
+   "rated_current": 3.34,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 179,
+      "body_length": 279,
+      "shaft_height": 90,
+      "foot_across": 140,
+      "foot_along": 125,
+      "foot_from_shaft": 56,
+      "foot_hole": 10,
+      "box_height": 149,
+      "foot_width": 164,
+      "foot_pad": 37,
+      "foot_thickness": 9,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 179,
+      "body_length": 279,
+      "flange_round": 200,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 12,
+      "box_height": 149,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 2.2 kW 4P 100L",
+   "type": "induction",
+   "power": 2.2,
+   "rated_torque": 14.6,
+   "peak_torque": 51.1,
+   "rated_speed": 1435,
+   "inertia": 0.009,
+   "mass": 31.5,
+   "rated_current": 4.62,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 206,
+      "body_length": 316,
+      "shaft_height": 100,
+      "foot_across": 160,
+      "foot_along": 140,
+      "foot_from_shaft": 63,
+      "foot_hole": 12,
+      "box_height": 159,
+      "foot_width": 188,
+      "foot_pad": 40,
+      "foot_length": 173,
+      "foot_thickness": 10,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 206,
+      "body_length": 316,
+      "flange_round": 250,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 15,
+      "box_height": 159,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 3 kW 4P L100L",
+   "type": "induction",
+   "power": 3,
+   "rated_torque": 19.9,
+   "peak_torque": 77.61,
+   "rated_speed": 1440,
+   "inertia": 0.012,
+   "mass": 37.5,
+   "rated_current": 6.15,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 206,
+      "body_length": 360,
+      "shaft_height": 100,
+      "foot_across": 160,
+      "foot_along": 140,
+      "foot_from_shaft": 63,
+      "foot_hole": 12,
+      "box_height": 159,
+      "foot_width": 188,
+      "foot_pad": 40,
+      "foot_thickness": 10,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 206,
+      "body_length": 360,
+      "flange_round": 250,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 15,
+      "box_height": 159,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 4 kW 4P 112M",
+   "type": "induction",
+   "power": 4,
+   "rated_torque": 26.4,
+   "peak_torque": 71.28,
+   "rated_speed": 1450,
+   "inertia": 0.018,
+   "mass": 44,
+   "rated_current": 8.69,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 226,
+      "body_length": 334,
+      "shaft_height": 112,
+      "foot_across": 190,
+      "foot_along": 140,
+      "foot_from_shaft": 70,
+      "foot_hole": 12,
+      "box_height": 192,
+      "foot_width": 220,
+      "foot_pad": 40.5,
+      "foot_length": 177,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 226,
+      "body_length": 334,
+      "flange_round": 250,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 15,
+      "box_height": 192,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 5.5 kW 4P 132S",
+   "type": "induction",
+   "power": 5.5,
+   "rated_torque": 36,
+   "peak_torque": 82.8,
+   "rated_speed": 1460,
+   "inertia": 0.0491,
+   "mass": 66,
+   "rated_current": 10.8,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 272,
+      "body_length": 372,
+      "shaft_height": 132,
+      "foot_across": 216,
+      "foot_along": 140,
+      "foot_from_shaft": 89,
+      "foot_hole": 12,
+      "box_height": 220,
+      "foot_width": 248,
+      "foot_pad": 45.5,
+      "foot_length": 187,
+      "foot_thickness": 16,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 28
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 272,
+      "body_length": 372,
+      "flange_round": 300,
+      "pilot": 230,
+      "pilot_height": 4,
+      "bolt_circle": 265,
+      "hole": 15,
+      "box_height": 220,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 28
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 7.5 kW 4P 132M",
+   "type": "induction",
+   "power": 7.5,
+   "rated_torque": 48.9,
+   "peak_torque": 122.25,
+   "rated_speed": 1465,
+   "inertia": 0.0563,
+   "mass": 74,
+   "rated_current": 14.6,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 272,
+      "body_length": 409,
+      "shaft_height": 132,
+      "foot_across": 216,
+      "foot_along": 178,
+      "foot_from_shaft": 89,
+      "foot_hole": 12,
+      "box_height": 220,
+      "foot_width": 248,
+      "foot_pad": 45.5,
+      "foot_thickness": 16,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 28
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 272,
+      "body_length": 409,
+      "flange_round": 300,
+      "pilot": 230,
+      "pilot_height": 4,
+      "bolt_circle": 265,
+      "hole": 15,
+      "box_height": 220,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 28
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 11 kW 4P 160M",
+   "type": "induction",
+   "power": 11,
+   "rated_torque": 71.1,
+   "peak_torque": 191.97,
+   "rated_speed": 1479,
+   "inertia": 0.1191,
+   "mass": 113,
+   "rated_current": 20.9,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 329,
+      "body_length": 488,
+      "shaft_height": 160,
+      "foot_across": 254,
+      "foot_along": 210,
+      "foot_from_shaft": 108,
+      "foot_hole": 14.5,
+      "box_height": 266,
+      "foot_width": 292,
+      "foot_pad": 44,
+      "foot_thickness": 17,
+      "shaft": 42,
+      "shaft_length": 110,
+      "key_width": 12,
+      "key_height": 8,
+      "key_over": 45,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 329,
+      "body_length": 488,
+      "flange_round": 350,
+      "pilot": 250,
+      "pilot_height": 5,
+      "bolt_circle": 300,
+      "hole": 19,
+      "box_height": 266,
+      "shaft": 42,
+      "shaft_length": 110,
+      "key_width": 12,
+      "key_height": 8,
+      "key_over": 45,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 15 kW 4P 160L",
+   "type": "induction",
+   "power": 15,
+   "rated_torque": 97.2,
+   "peak_torque": 262.44,
+   "rated_speed": 1475,
+   "inertia": 0.1534,
+   "mass": 140,
+   "rated_current": 28.3,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 329,
+      "body_length": 532,
+      "shaft_height": 160,
+      "foot_across": 254,
+      "foot_along": 254,
+      "foot_from_shaft": 108,
+      "foot_hole": 14.5,
+      "box_height": 266,
+      "foot_width": 292,
+      "foot_pad": 44,
+      "foot_thickness": 17,
+      "shaft": 42,
+      "shaft_length": 110,
+      "key_width": 12,
+      "key_height": 8,
+      "key_over": 45,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 329,
+      "body_length": 532,
+      "flange_round": 350,
+      "pilot": 250,
+      "pilot_height": 5,
+      "bolt_circle": 300,
+      "hole": 19,
+      "box_height": 266,
+      "shaft": 42,
+      "shaft_length": 110,
+      "key_width": 12,
+      "key_height": 8,
+      "key_over": 45,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 18.5 kW 4P 180M",
+   "type": "induction",
+   "power": 18.5,
+   "rated_torque": 120,
+   "peak_torque": 360.0,
+   "rated_speed": 1476,
+   "inertia": 0.174,
+   "mass": 191,
+   "rated_current": 35.2,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 360,
+      "body_length": 554,
+      "shaft_height": 180,
+      "foot_across": 279,
+      "foot_along": 241,
+      "foot_from_shaft": 121,
+      "foot_hole": 14.5,
+      "box_height": 281,
+      "foot_width": 350,
+      "foot_pad": 78,
+      "foot_thickness": 28,
+      "shaft": 48,
+      "shaft_length": 110,
+      "key_width": 14,
+      "key_height": 9,
+      "key_over": 51.5,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 360,
+      "body_length": 554,
+      "flange_round": 350,
+      "pilot": 250,
+      "pilot_height": 5,
+      "bolt_circle": 300,
+      "hole": 19,
+      "box_height": 281,
+      "shaft": 48,
+      "shaft_length": 110,
+      "key_width": 14,
+      "key_height": 9,
+      "key_over": 51.5,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 22 kW 4P 180L",
+   "type": "induction",
+   "power": 22,
+   "rated_torque": 142,
+   "peak_torque": 468.6,
+   "rated_speed": 1478,
+   "inertia": 0.2097,
+   "mass": 208,
+   "rated_current": 41,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 360,
+      "body_length": 592,
+      "shaft_height": 180,
+      "foot_across": 279,
+      "foot_along": 279,
+      "foot_from_shaft": 121,
+      "foot_hole": 14.5,
+      "box_height": 281,
+      "foot_width": 350,
+      "foot_pad": 78,
+      "foot_thickness": 28,
+      "shaft": 48,
+      "shaft_length": 110,
+      "key_width": 14,
+      "key_height": 9,
+      "key_over": 51.5,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 360,
+      "body_length": 592,
+      "flange_round": 350,
+      "pilot": 250,
+      "pilot_height": 5,
+      "bolt_circle": 300,
+      "hole": 19,
+      "box_height": 281,
+      "shaft": 48,
+      "shaft_length": 110,
+      "key_width": 14,
+      "key_height": 9,
+      "key_over": 51.5,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 30 kW 4P 200L",
+   "type": "induction",
+   "power": 30,
+   "rated_torque": 194,
+   "peak_torque": 543.2,
+   "rated_speed": 1480,
+   "inertia": 0.3202,
+   "mass": 228,
+   "rated_current": 57.1,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 402,
+      "body_length": 657,
+      "shaft_height": 200,
+      "foot_across": 318,
+      "foot_along": 305,
+      "foot_from_shaft": 133,
+      "foot_hole": 18.5,
+      "box_height": 319,
+      "foot_width": 385,
+      "foot_pad": 82,
+      "foot_thickness": 30,
+      "shaft": 55,
+      "shaft_length": 110,
+      "key_width": 16,
+      "key_height": 10,
+      "key_over": 59,
+      "shaft_thread": 20,
+      "shaft_thread_depth": 42
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 402,
+      "body_length": 657,
+      "flange_round": 400,
+      "pilot": 300,
+      "pilot_height": 5,
+      "bolt_circle": 350,
+      "hole": 19,
+      "box_height": 319,
+      "shaft": 55,
+      "shaft_length": 110,
+      "key_width": 16,
+      "key_height": 10,
+      "key_over": 59,
+      "shaft_thread": 20,
+      "shaft_thread_depth": 42
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 0.25 kW 6P 80",
+   "type": "induction",
+   "power": 0.25,
+   "rated_torque": 2.5,
+   "peak_torque": 5.0,
+   "rated_speed": 955,
+   "inertia": 0.0029,
+   "mass": 12,
+   "rated_current": 0.76,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 159,
+      "body_length": 237,
+      "shaft_height": 80,
+      "foot_across": 125,
+      "foot_along": 100,
+      "foot_from_shaft": 50,
+      "foot_hole": 10,
+      "box_height": 140,
+      "foot_width": 149,
+      "foot_pad": 30.5,
+      "foot_length": 125.5,
+      "foot_thickness": 8,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 159,
+      "body_length": 237,
+      "flange_round": 200,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 12,
+      "box_height": 140,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 0.37 kW 6P 80",
+   "type": "induction",
+   "power": 0.37,
+   "rated_torque": 3.82,
+   "peak_torque": 8.02,
+   "rated_speed": 925,
+   "inertia": 0.0025,
+   "mass": 12.5,
+   "rated_current": 0.97,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 159,
+      "body_length": 237,
+      "shaft_height": 80,
+      "foot_across": 125,
+      "foot_along": 100,
+      "foot_from_shaft": 50,
+      "foot_hole": 10,
+      "box_height": 140,
+      "foot_width": 149,
+      "foot_pad": 30.5,
+      "foot_length": 125.5,
+      "foot_thickness": 8,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 159,
+      "body_length": 237,
+      "flange_round": 200,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 12,
+      "box_height": 140,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 0.75 kW 6P L90S",
+   "type": "induction",
+   "power": 0.75,
+   "rated_torque": 7.54,
+   "peak_torque": 18.85,
+   "rated_speed": 950,
+   "inertia": 0.006,
+   "mass": 22,
+   "rated_current": 1.93,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 179,
+      "body_length": 285,
+      "shaft_height": 90,
+      "foot_across": 140,
+      "foot_along": 100,
+      "foot_from_shaft": 56,
+      "foot_hole": 10,
+      "box_height": 149,
+      "foot_width": 164,
+      "foot_pad": 37,
+      "foot_thickness": 9,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 179,
+      "body_length": 285,
+      "flange_round": 200,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 12,
+      "box_height": 149,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 1.1 kW 6P L90L",
+   "type": "induction",
+   "power": 1.1,
+   "rated_torque": 11.1,
+   "peak_torque": 29.97,
+   "rated_speed": 945,
+   "inertia": 0.0077,
+   "mass": 26,
+   "rated_current": 2.69,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 179,
+      "body_length": 310,
+      "shaft_height": 90,
+      "foot_across": 140,
+      "foot_along": 125,
+      "foot_from_shaft": 56,
+      "foot_hole": 10,
+      "box_height": 149,
+      "foot_width": 164,
+      "foot_pad": 37,
+      "foot_thickness": 9,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 179,
+      "body_length": 310,
+      "flange_round": 200,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 12,
+      "box_height": 149,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 1.5 kW 6P 100L",
+   "type": "induction",
+   "power": 1.5,
+   "rated_torque": 15,
+   "peak_torque": 40.5,
+   "rated_speed": 955,
+   "inertia": 0.0143,
+   "mass": 32,
+   "rated_current": 3.7,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 206,
+      "body_length": 316,
+      "shaft_height": 100,
+      "foot_across": 160,
+      "foot_along": 140,
+      "foot_from_shaft": 63,
+      "foot_hole": 12,
+      "box_height": 159,
+      "foot_width": 188,
+      "foot_pad": 40,
+      "foot_length": 173,
+      "foot_thickness": 10,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 206,
+      "body_length": 316,
+      "flange_round": 250,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 15,
+      "box_height": 159,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 2.2 kW 6P 112M",
+   "type": "induction",
+   "power": 2.2,
+   "rated_torque": 21.9,
+   "peak_torque": 59.13,
+   "rated_speed": 960,
+   "inertia": 0.0257,
+   "mass": 46,
+   "rated_current": 5.29,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 226,
+      "body_length": 334,
+      "shaft_height": 112,
+      "foot_across": 190,
+      "foot_along": 140,
+      "foot_from_shaft": 70,
+      "foot_hole": 12,
+      "box_height": 192,
+      "foot_width": 220,
+      "foot_pad": 40.5,
+      "foot_length": 177,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 226,
+      "body_length": 334,
+      "flange_round": 250,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 15,
+      "box_height": 192,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 3 kW 6P 132S",
+   "type": "induction",
+   "power": 3,
+   "rated_torque": 29.6,
+   "peak_torque": 56.24,
+   "rated_speed": 970,
+   "inertia": 0.0416,
+   "mass": 65,
+   "rated_current": 6.93,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 272,
+      "body_length": 372,
+      "shaft_height": 132,
+      "foot_across": 216,
+      "foot_along": 140,
+      "foot_from_shaft": 89,
+      "foot_hole": 12,
+      "box_height": 220,
+      "foot_width": 248,
+      "foot_pad": 45.5,
+      "foot_length": 187,
+      "foot_thickness": 16,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 28
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 272,
+      "body_length": 372,
+      "flange_round": 300,
+      "pilot": 230,
+      "pilot_height": 4,
+      "bolt_circle": 265,
+      "hole": 15,
+      "box_height": 220,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 28
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 4 kW 6P 132M",
+   "type": "induction",
+   "power": 4,
+   "rated_torque": 39.4,
+   "peak_torque": 82.74,
+   "rated_speed": 970,
+   "inertia": 0.0492,
+   "mass": 70,
+   "rated_current": 9.11,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 272,
+      "body_length": 409,
+      "shaft_height": 132,
+      "foot_across": 216,
+      "foot_along": 178,
+      "foot_from_shaft": 89,
+      "foot_hole": 12,
+      "box_height": 220,
+      "foot_width": 248,
+      "foot_pad": 45.5,
+      "foot_thickness": 16,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 28
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 272,
+      "body_length": 409,
+      "flange_round": 300,
+      "pilot": 230,
+      "pilot_height": 4,
+      "bolt_circle": 265,
+      "hole": 15,
+      "box_height": 220,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 28
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 7.5 kW 6P 160M",
+   "type": "induction",
+   "power": 7.5,
+   "rated_torque": 73.9,
+   "peak_torque": 147.8,
+   "rated_speed": 970,
+   "inertia": 0.1404,
+   "mass": 118,
+   "rated_current": 15.4,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 329,
+      "body_length": 488,
+      "shaft_height": 160,
+      "foot_across": 254,
+      "foot_along": 210,
+      "foot_from_shaft": 108,
+      "foot_hole": 14.5,
+      "box_height": 266,
+      "foot_width": 292,
+      "foot_pad": 44,
+      "foot_thickness": 17,
+      "shaft": 42,
+      "shaft_length": 110,
+      "key_width": 12,
+      "key_height": 8,
+      "key_over": 45,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 329,
+      "body_length": 488,
+      "flange_round": 350,
+      "pilot": 250,
+      "pilot_height": 5,
+      "bolt_circle": 300,
+      "hole": 19,
+      "box_height": 266,
+      "shaft": 42,
+      "shaft_length": 110,
+      "key_width": 12,
+      "key_height": 8,
+      "key_over": 45,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 9.2 kW 6P 160L",
+   "type": "induction",
+   "power": 9.2,
+   "rated_torque": 90.2,
+   "peak_torque": 207.46,
+   "rated_speed": 975,
+   "inertia": 0.1756,
+   "mass": 135,
+   "rated_current": 18.2,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 329,
+      "body_length": 532,
+      "shaft_height": 160,
+      "foot_across": 254,
+      "foot_along": 254,
+      "foot_from_shaft": 108,
+      "foot_hole": 14.5,
+      "box_height": 266,
+      "foot_width": 292,
+      "foot_pad": 44,
+      "foot_thickness": 17,
+      "shaft": 42,
+      "shaft_length": 110,
+      "key_width": 12,
+      "key_height": 8,
+      "key_over": 45,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 329,
+      "body_length": 532,
+      "flange_round": 350,
+      "pilot": 250,
+      "pilot_height": 5,
+      "bolt_circle": 300,
+      "hole": 19,
+      "box_height": 266,
+      "shaft": 42,
+      "shaft_length": 110,
+      "key_width": 12,
+      "key_height": 8,
+      "key_over": 45,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 11 kW 6P 160L",
+   "type": "induction",
+   "power": 11,
+   "rated_torque": 107,
+   "peak_torque": 299.6,
+   "rated_speed": 978,
+   "inertia": 0.1931,
+   "mass": 140,
+   "rated_current": 22.8,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 329,
+      "body_length": 532,
+      "shaft_height": 160,
+      "foot_across": 254,
+      "foot_along": 254,
+      "foot_from_shaft": 108,
+      "foot_hole": 14.5,
+      "box_height": 266,
+      "foot_width": 292,
+      "foot_pad": 44,
+      "foot_thickness": 17,
+      "shaft": 42,
+      "shaft_length": 110,
+      "key_width": 12,
+      "key_height": 8,
+      "key_over": 45,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 329,
+      "body_length": 532,
+      "flange_round": 350,
+      "pilot": 250,
+      "pilot_height": 5,
+      "bolt_circle": 300,
+      "hole": 19,
+      "box_height": 266,
+      "shaft": 42,
+      "shaft_length": 110,
+      "key_width": 12,
+      "key_height": 8,
+      "key_over": 45,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 15 kW 6P 180L",
+   "type": "induction",
+   "power": 15,
+   "rated_torque": 146,
+   "peak_torque": 452.6,
+   "rated_speed": 980,
+   "inertia": 0.297,
+   "mass": 185,
+   "rated_current": 29.7,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 360,
+      "body_length": 592,
+      "shaft_height": 180,
+      "foot_across": 279,
+      "foot_along": 279,
+      "foot_from_shaft": 121,
+      "foot_hole": 14.5,
+      "box_height": 281,
+      "foot_width": 350,
+      "foot_pad": 78,
+      "foot_thickness": 28,
+      "shaft": 48,
+      "shaft_length": 110,
+      "key_width": 14,
+      "key_height": 9,
+      "key_over": 51.5,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 360,
+      "body_length": 592,
+      "flange_round": 350,
+      "pilot": 250,
+      "pilot_height": 5,
+      "bolt_circle": 300,
+      "hole": 19,
+      "box_height": 281,
+      "shaft": 48,
+      "shaft_length": 110,
+      "key_width": 14,
+      "key_height": 9,
+      "key_over": 51.5,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 18.5 kW 6P 200L",
+   "type": "induction",
+   "power": 18.5,
+   "rated_torque": 180,
+   "peak_torque": 432.0,
+   "rated_speed": 980,
+   "inertia": 0.351,
+   "mass": 215,
+   "rated_current": 36.3,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 402,
+      "body_length": 657,
+      "shaft_height": 200,
+      "foot_across": 318,
+      "foot_along": 305,
+      "foot_from_shaft": 133,
+      "foot_hole": 18.5,
+      "box_height": 319,
+      "foot_width": 385,
+      "foot_pad": 82,
+      "foot_thickness": 30,
+      "shaft": 55,
+      "shaft_length": 110,
+      "key_width": 16,
+      "key_height": 10,
+      "key_over": 59,
+      "shaft_thread": 20,
+      "shaft_thread_depth": 42
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 402,
+      "body_length": 657,
+      "flange_round": 400,
+      "pilot": 300,
+      "pilot_height": 5,
+      "bolt_circle": 350,
+      "hole": 19,
+      "box_height": 319,
+      "shaft": 55,
+      "shaft_length": 110,
+      "key_width": 16,
+      "key_height": 10,
+      "key_over": 59,
+      "shaft_thread": 20,
+      "shaft_thread_depth": 42
+     }
+    }
+   ]
+  },
+  {
+   "name": "W22 22 kW 6P 200L",
+   "type": "induction",
+   "power": 22,
+   "rated_torque": 214,
+   "peak_torque": 492.2,
+   "rated_speed": 980,
+   "inertia": 0.4212,
+   "mass": 225,
+   "rated_current": 43.6,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 402,
+      "body_length": 657,
+      "shaft_height": 200,
+      "foot_across": 318,
+      "foot_along": 305,
+      "foot_from_shaft": 133,
+      "foot_hole": 18.5,
+      "box_height": 319,
+      "foot_width": 385,
+      "foot_pad": 82,
+      "foot_thickness": 30,
+      "shaft": 55,
+      "shaft_length": 110,
+      "key_width": 16,
+      "key_height": 10,
+      "key_over": 59,
+      "shaft_thread": 20,
+      "shaft_thread_depth": 42
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 402,
+      "body_length": 657,
+      "flange_round": 400,
+      "pilot": 300,
+      "pilot_height": 5,
+      "bolt_circle": 350,
+      "hole": 19,
+      "box_height": 319,
+      "shaft": 55,
+      "shaft_length": 110,
+      "key_width": 16,
+      "key_height": 10,
+      "key_over": 59,
+      "shaft_thread": 20,
+      "shaft_thread_depth": 42
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "parker_smh",
+ "name": "SMH servo motors",
+ "category": "drives",
+ "kind": "drives",
+ "maker": "Parker",
+ "version": "1.0.0",
+ "summary": "28 synchronous servo motors SMH 60 to 170, 400 V, resolver, no brake: torques, speeds, inertia, mass and currents",
+ "facts": [
+  {
+   "name": "Motors",
+   "value": 28
+  },
+  {
+   "name": "Rated torque",
+   "value": "0.15 to 53",
+   "unit": "N·m"
+  },
+  {
+   "name": "Speed",
+   "value": "1000 to 7500",
+   "unit": "rpm"
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://www.parker.com/content/dam/Parker-com/Literature/Electromechanical-Europe/Literature/192_061013_SMB_SMH_Motoren.pdf",
+ "note": "The type ends with the code of its flange and its shaft, as in Parker's order code: SMH60 60 1,4 5 11. The length is taken from the mounting face to the back, the maker's LM. Connectors are not drawn. Check the values against the maker's current data before ordering."
+}

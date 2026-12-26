@@ -5,7 +5,7 @@ Robots, motors and gearboxes for [ctrl3CAD](https://github.com/ctrl3CAD/ctrl3CAD
 | Category | What it holds |
 | --- | --- |
 | `robots` | 70 robots with their kinematics, limits, speeds and shapes: KUKA, ABB, FANUC, Yaskawa, Stäubli, Kawasaki |
-| `drives` | Motors and gearboxes with their makers' values, for **Drive Sizing**: Siemens 1FK7, Neugart PLE |
+| `drives` | Motors and gearboxes with their makers' values, for **Drive Sizing**: Siemens 1FK7, Parker SMH, NORD IE3, WEG W22 IE3, Neugart PLE |
 
 > Values are taken from published data and models of others. Check them against the maker's current data sheet before relying on them.
 
@@ -37,12 +37,12 @@ A folder `packages/<category>/<id>/` with a `package.json`:
 
 Values in `drives.json` are in SI units, with speeds in rpm:
 
-- **Motors:** `name`, `type` (`servo` or `stepper`), `rated_torque`, `stall_torque`, `peak_torque` (N·m), `rated_speed`, `max_speed` (rpm), `inertia` (kg·m²), `mass` (kg), `stall_current` (A). A stepper motor has `holding_torque`.
+- **Motors:** `name`, `type` (`servo`, `stepper` or `induction`), `power` (kW), `rated_torque`, `stall_torque`, `peak_torque` (N·m), `rated_speed`, `max_speed` (rpm), `inertia` (kg·m²), `mass` (kg), `stall_current`, `rated_current` (A). For an induction motor `peak_torque` is its torque at standstill. A stepper motor has `holding_torque`.
 - **Gearboxes:** `name`, `ratio`, `stages`, `torque` and `peak_torque` at the output (N·m), `efficiency`, `inertia` at the input (kg·m²), `input_speed`, `max_input_speed` (rpm), `backlash` (arcmin), `mass` (kg).
 
 ### Sizes of drives
 
-The program makes the model and the drawing of a motor or gearbox itself, from the main dimensions in its `size`. All are in mm, and only what the maker's dimension sheet says is written. `size_source` and `size_note` beside the lists say where they come from.
+The program makes the model and the drawing of a motor or gearbox itself, from the main dimensions in its `size`. All are in mm, and only what the maker's dimension sheet or a standard (IEC 60072-1) says is written. `size_source` and `size_note` beside the lists say where they come from.
 
 | Key | Dimension |
 | --- | --- |
@@ -53,8 +53,15 @@ The program makes the model and the drawing of a motor or gearbox itself, from t
 | `shaft`, `shaft_length`, `shaft_thread`, `shaft_thread_depth` | the shaft and the thread in its end |
 | `collar`, `collar_length` | the thicker part of the shaft at the flange |
 | `key_width`, `key_height`, `key_length`, `key_end`, `key_over` | parallel key: section, length, distance from the shaft's end, height over the shaft |
+| `frame` | the body itself: diameter of a round one, side of a square one narrower than its flange |
+| `flange_round` | diameter of a round flange (IEC B5), with `pilot`, `bolt_circle`, `hole` and `flange_thickness` |
+| `shaft_height`, `foot_across`, `foot_along`, `foot_from_shaft`, `foot_hole` | IEC H, A, B, C and K of a motor with feet |
+| `foot_width`, `foot_length`, `foot_pad`, `foot_thickness` | IEC AB, BB, AA and HA |
+| `box_height`, `box_width`, `box_length` | terminal box: from the axis to its top (AD), its sides |
 
-`pilot`, `shaft`, `shaft_length` and `body_length` are needed; without them the product is listed with its values alone. `tools/add_sizes.py` writes the sizes of the drives that are here now.
+A motor made with several mountings has `forms` instead of `size`: a list of `{"name": "B3", "size": {…}}`. The program shows one product for each.
+
+`pilot`, `shaft`, `shaft_length` and `body_length` are needed, for a motor with feet its `frame`, height and holes; without them the product is listed with its values alone. `tools/add_sizes.py` writes the sizes of Siemens and Neugart, `tools/add_motors.py` the packages of Parker, NORD and WEG.
 
 ## Adding one
 

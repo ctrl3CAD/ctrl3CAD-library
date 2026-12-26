@@ -1,0 +1,742 @@
+{
+ "format": 1,
+ "maker": "NORD",
+ "source": "https://galp.com.ua/supload/cms/Catalogs/DriveSystems/ElectricMotors/ElectricMotors-Catalog-Nord-EN.pdf",
+ "size_source": "https://galp.com.ua/supload/cms/Catalogs/DriveSystems/ElectricMotors/ElectricMotors-Catalog-Nord-EN.pdf",
+ "size_note": "From catalogue M7000. Shaft ends, and the feet's holes where the catalogue could not be read, are those of IEC 60072-1. The peak torque is the one at standstill (MA). No brake.",
+ "motors": [
+  {
+   "name": "80 LP/4",
+   "type": "induction",
+   "power": 0.75,
+   "rated_torque": 5.06,
+   "peak_torque": 15.18,
+   "rated_speed": 1415,
+   "inertia": 0.0019,
+   "mass": 10.2,
+   "rated_current": 1.79,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 156,
+      "body_length": 236,
+      "shaft_height": 80,
+      "foot_across": 125,
+      "foot_along": 100,
+      "foot_from_shaft": 50,
+      "foot_hole": 9,
+      "box_height": 142,
+      "foot_width": 160,
+      "foot_pad": 30,
+      "foot_length": 125,
+      "foot_thickness": 11,
+      "box_width": 114,
+      "box_length": 114,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 156,
+      "body_length": 236,
+      "flange_round": 200,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "box_height": 142,
+      "flange_thickness": 11,
+      "box_width": 114,
+      "box_length": 114,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16
+     }
+    }
+   ]
+  },
+  {
+   "name": "90 SP/4",
+   "type": "induction",
+   "power": 1.1,
+   "rated_torque": 7.33,
+   "peak_torque": 26.39,
+   "rated_speed": 1430,
+   "inertia": 0.0034,
+   "mass": 15.1,
+   "rated_current": 2.38,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 176,
+      "body_length": 251,
+      "shaft_height": 90,
+      "foot_across": 140,
+      "foot_along": 100,
+      "foot_from_shaft": 56,
+      "foot_hole": 9,
+      "box_height": 147,
+      "foot_width": 174,
+      "foot_pad": 34,
+      "foot_length": 130,
+      "foot_thickness": 12,
+      "box_width": 114,
+      "box_length": 114,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 176,
+      "body_length": 276,
+      "flange_round": 200,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "box_height": 147,
+      "flange_thickness": 11,
+      "box_width": 114,
+      "box_length": 114,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19
+     }
+    }
+   ]
+  },
+  {
+   "name": "90 LP/4",
+   "type": "induction",
+   "power": 1.5,
+   "rated_torque": 10.1,
+   "peak_torque": 33.33,
+   "rated_speed": 1415,
+   "inertia": 0.0039,
+   "mass": 16.7,
+   "rated_current": 3.23,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 176,
+      "body_length": 276,
+      "shaft_height": 90,
+      "foot_across": 140,
+      "foot_along": 125,
+      "foot_from_shaft": 56,
+      "foot_hole": 9,
+      "box_height": 147,
+      "foot_width": 174,
+      "foot_pad": 34,
+      "foot_thickness": 12,
+      "box_width": 114,
+      "box_length": 114,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 176,
+      "body_length": 276,
+      "flange_round": 200,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "box_height": 147,
+      "flange_thickness": 11,
+      "box_width": 114,
+      "box_length": 114,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19
+     }
+    }
+   ]
+  },
+  {
+   "name": "100 LP/4",
+   "type": "induction",
+   "power": 2.2,
+   "rated_torque": 14.3,
+   "peak_torque": 37.18,
+   "rated_speed": 1465,
+   "inertia": 0.0081,
+   "mass": 28,
+   "rated_current": 4.27,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 194,
+      "body_length": 306,
+      "shaft_height": 100,
+      "foot_across": 160,
+      "foot_along": 140,
+      "foot_from_shaft": 63,
+      "foot_hole": 12,
+      "box_height": 169,
+      "foot_width": 192,
+      "foot_pad": 37,
+      "foot_length": 175,
+      "foot_thickness": 15,
+      "box_width": 114,
+      "box_length": 114,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 194,
+      "body_length": 306,
+      "flange_round": 250,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 13.5,
+      "box_height": 169,
+      "flange_thickness": 15,
+      "box_width": 114,
+      "box_length": 114,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    }
+   ]
+  },
+  {
+   "name": "100 AP/4",
+   "type": "induction",
+   "power": 3,
+   "rated_torque": 19.7,
+   "peak_torque": 47.28,
+   "rated_speed": 1460,
+   "inertia": 0.0081,
+   "mass": 28,
+   "rated_current": 6.05,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 194,
+      "body_length": 306,
+      "shaft_height": 100,
+      "foot_across": 160,
+      "foot_along": 140,
+      "foot_from_shaft": 63,
+      "foot_hole": 12,
+      "box_height": 169,
+      "foot_width": 192,
+      "foot_pad": 37,
+      "foot_length": 175,
+      "foot_thickness": 15,
+      "box_width": 114,
+      "box_length": 114,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 194,
+      "body_length": 306,
+      "flange_round": 250,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 13.5,
+      "box_height": 169,
+      "flange_thickness": 15,
+      "box_width": 114,
+      "box_length": 114,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    }
+   ]
+  },
+  {
+   "name": "112 MP/4",
+   "type": "induction",
+   "power": 4,
+   "rated_torque": 26.5,
+   "peak_torque": 90.1,
+   "rated_speed": 1440,
+   "inertia": 0.014,
+   "mass": 35.5,
+   "rated_current": 7.82,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 218,
+      "body_length": 351,
+      "shaft_height": 112,
+      "foot_across": 190,
+      "foot_along": 140,
+      "foot_from_shaft": 70,
+      "foot_hole": 12,
+      "box_height": 179,
+      "foot_width": 224,
+      "foot_pad": 40,
+      "foot_length": 175,
+      "foot_thickness": 15,
+      "box_width": 114,
+      "box_length": 114,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 218,
+      "body_length": 351,
+      "flange_round": 250,
+      "pilot": 180,
+      "pilot_height": 4,
+      "bolt_circle": 215,
+      "hole": 13,
+      "box_height": 179,
+      "flange_thickness": 15,
+      "box_width": 114,
+      "box_length": 114,
+      "shaft": 28,
+      "shaft_length": 60,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 31,
+      "shaft_thread": 10,
+      "shaft_thread_depth": 22
+     }
+    }
+   ]
+  },
+  {
+   "name": "132 SP/4",
+   "type": "induction",
+   "power": 5.5,
+   "rated_torque": 35.9,
+   "peak_torque": 132.83,
+   "rated_speed": 1465,
+   "inertia": 0.032,
+   "mass": 55,
+   "rated_current": 10.9,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 258,
+      "body_length": 373,
+      "shaft_height": 132,
+      "foot_across": 216,
+      "foot_along": 140,
+      "foot_from_shaft": 89,
+      "foot_hole": 12,
+      "box_height": 204,
+      "foot_width": 260,
+      "foot_pad": 58,
+      "foot_length": 180,
+      "box_width": 122,
+      "box_length": 122,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 28
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 258,
+      "body_length": 411,
+      "flange_round": 300,
+      "pilot": 230,
+      "pilot_height": 4,
+      "bolt_circle": 265,
+      "hole": 13,
+      "box_height": 204,
+      "flange_thickness": 20,
+      "box_width": 122,
+      "box_length": 122,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 28
+     }
+    }
+   ]
+  },
+  {
+   "name": "132 MP/4",
+   "type": "induction",
+   "power": 7.5,
+   "rated_torque": 49.1,
+   "peak_torque": 191.49,
+   "rated_speed": 1460,
+   "inertia": 0.035,
+   "mass": 62,
+   "rated_current": 15.0,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 258,
+      "body_length": 411,
+      "shaft_height": 132,
+      "foot_across": 216,
+      "foot_along": 178,
+      "foot_from_shaft": 89,
+      "foot_hole": 12,
+      "box_height": 204,
+      "foot_width": 260,
+      "foot_pad": 58,
+      "box_width": 122,
+      "box_length": 122,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 28
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 258,
+      "body_length": 411,
+      "flange_round": 300,
+      "pilot": 230,
+      "pilot_height": 4,
+      "bolt_circle": 265,
+      "hole": 13,
+      "box_height": 204,
+      "flange_thickness": 20,
+      "box_width": 122,
+      "box_length": 122,
+      "shaft": 38,
+      "shaft_length": 80,
+      "key_width": 10,
+      "key_height": 8,
+      "key_over": 41,
+      "shaft_thread": 12,
+      "shaft_thread_depth": 28
+     }
+    }
+   ]
+  },
+  {
+   "name": "160 MP/4",
+   "type": "induction",
+   "power": 11,
+   "rated_torque": 71.8,
+   "peak_torque": 208.22,
+   "rated_speed": 1465,
+   "inertia": 0.067,
+   "mass": 93,
+   "rated_current": 20.5,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 310,
+      "body_length": 492,
+      "shaft_height": 160,
+      "foot_across": 254,
+      "foot_along": 210,
+      "foot_from_shaft": 108,
+      "foot_hole": 14.5,
+      "box_height": 242,
+      "foot_width": 318,
+      "foot_pad": 72,
+      "box_width": 186,
+      "box_length": 186,
+      "shaft": 42,
+      "shaft_length": 110,
+      "key_width": 12,
+      "key_height": 8,
+      "key_over": 45,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 310,
+      "body_length": 492,
+      "flange_round": 350,
+      "pilot": 250,
+      "pilot_height": 5,
+      "bolt_circle": 300,
+      "hole": 17.5,
+      "box_height": 242,
+      "flange_thickness": 20,
+      "box_width": 186,
+      "box_length": 186,
+      "shaft": 42,
+      "shaft_length": 110,
+      "key_width": 12,
+      "key_height": 8,
+      "key_over": 45,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    }
+   ]
+  },
+  {
+   "name": "160 LP/4",
+   "type": "induction",
+   "power": 15,
+   "rated_torque": 98.0,
+   "peak_torque": 372.4,
+   "rated_speed": 1465,
+   "inertia": 0.092,
+   "mass": 122,
+   "rated_current": 27.9,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 310,
+      "body_length": 536,
+      "shaft_height": 160,
+      "foot_across": 254,
+      "foot_along": 254,
+      "foot_from_shaft": 108,
+      "foot_hole": 14.5,
+      "box_height": 242,
+      "foot_width": 318,
+      "foot_pad": 72,
+      "box_width": 186,
+      "box_length": 186,
+      "shaft": 42,
+      "shaft_length": 110,
+      "key_width": 12,
+      "key_height": 8,
+      "key_over": 45,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 310,
+      "body_length": 536,
+      "flange_round": 350,
+      "pilot": 250,
+      "pilot_height": 5,
+      "bolt_circle": 300,
+      "hole": 17.5,
+      "box_height": 242,
+      "flange_thickness": 20,
+      "box_width": 186,
+      "box_length": 186,
+      "shaft": 42,
+      "shaft_length": 110,
+      "key_width": 12,
+      "key_height": 8,
+      "key_over": 45,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    }
+   ]
+  },
+  {
+   "name": "180 MP/4",
+   "type": "induction",
+   "power": 18.5,
+   "rated_torque": 119,
+   "peak_torque": 345.1,
+   "rated_speed": 1480,
+   "inertia": 0.16,
+   "mass": 155,
+   "rated_current": 34.0,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 348,
+      "body_length": 614,
+      "shaft_height": 180,
+      "foot_across": 279,
+      "foot_along": 241,
+      "foot_from_shaft": 121,
+      "foot_hole": 14.5,
+      "box_height": 259,
+      "foot_width": 340,
+      "foot_thickness": 27,
+      "box_width": 186,
+      "box_length": 186,
+      "shaft": 48,
+      "shaft_length": 110,
+      "key_width": 14,
+      "key_height": 9,
+      "key_over": 51.5,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 348,
+      "body_length": 614,
+      "flange_round": 350,
+      "pilot": 250,
+      "pilot_height": 5,
+      "bolt_circle": 300,
+      "hole": 17.5,
+      "box_height": 259,
+      "flange_thickness": 14,
+      "box_width": 186,
+      "box_length": 186,
+      "shaft": 48,
+      "shaft_length": 110,
+      "key_width": 14,
+      "key_height": 9,
+      "key_over": 51.5,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    }
+   ]
+  },
+  {
+   "name": "180 LP/4",
+   "type": "induction",
+   "power": 22,
+   "rated_torque": 143,
+   "peak_torque": 400.4,
+   "rated_speed": 1475,
+   "inertia": 0.16,
+   "mass": 155,
+   "rated_current": 39.3,
+   "forms": [
+    {
+     "name": "B3",
+     "size": {
+      "frame": 348,
+      "body_length": 614,
+      "shaft_height": 180,
+      "foot_across": 279,
+      "foot_along": 279,
+      "foot_from_shaft": 121,
+      "foot_hole": 14.5,
+      "box_height": 259,
+      "foot_width": 340,
+      "foot_length": 319,
+      "foot_thickness": 27,
+      "box_width": 186,
+      "box_length": 186,
+      "shaft": 48,
+      "shaft_length": 110,
+      "key_width": 14,
+      "key_height": 9,
+      "key_over": 51.5,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    },
+    {
+     "name": "B5",
+     "size": {
+      "frame": 348,
+      "body_length": 614,
+      "flange_round": 350,
+      "pilot": 250,
+      "pilot_height": 5,
+      "bolt_circle": 300,
+      "hole": 17.5,
+      "box_height": 259,
+      "flange_thickness": 14,
+      "box_width": 186,
+      "box_length": 186,
+      "shaft": 48,
+      "shaft_length": 110,
+      "key_width": 14,
+      "key_height": 9,
+      "key_over": 51.5,
+      "shaft_thread": 16,
+      "shaft_thread_depth": 36
+     }
+    }
+   ]
+  }
+ ]
+}
