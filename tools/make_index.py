@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 FORMAT = 1
 NEEDED = ("id", "name", "category", "kind", "maker", "version", "summary", "licence", "source")
-KINDS = {"robot": "robot.json", "drives": "drives.json", "parts": None}
+KINDS = {"robot": "robot.json", "drives": "drives.json", "profiles": "profiles.json", "parts": None}
 NAME = re.compile(r"[a-z0-9_-]{1,80}")
 PATH = re.compile(r"[A-Za-z0-9_-][A-Za-z0-9._ -]*(/[A-Za-z0-9_-][A-Za-z0-9._ -]*)*")
 
@@ -74,7 +74,38 @@ def package(folder, problems):
         drives(data, wrong)
         # So that a search for one of them finds the package.
         words["products"] = [" ".join(filter(None, (one["name"], form.get("name")))) for one in data.get("motors", []) + data.get("gearboxes", []) if "name" in one for form in one.get("forms") or [{}]]
+    if words["kind"] == "profiles":
+        data = json.loads((folder / "profiles.json").read_text(encoding="utf-8"))
+        profiles(data, wrong)
+        words["products"] = [" ".join(filter(None, (one.get("name"), one.get("number")))) for one in data.get("profiles", [])]
     return {**words, "files": files}
+
+
+def profiles(data, wrong):
+    for key in ("maker", "source", "material"):
+        if not data.get(key):
+            wrong(f"profiles.json says no {key}")
+    seen = set()
+    for one in data.get("profiles", []):
+        name = one.get("name", "?")
+        if name in seen:
+            wrong(f"{name} is there twice")
+        seen.add(name)
+        section = one.get("section", {})
+        for key in ("width", "height", "module", "slot", "ix", "iy"):
+            if not isinstance(one.get(key), (int, float)) or one[key] <= 0:
+                wrong(f"{name}: '{key}' is not a number over 0")
+                return
+        if any(abs(one[side] / one["module"] - round(one[side] / one["module"])) > 1e-6 for side in ("width", "height")):
+            wrong(f"{name}: its sides are no whole number of modules")
+        if not re.fullmatch(r"M\d+", one.get("screw", "")):
+            wrong(f"{name}: 'screw' is M5, M6, M8...")
+        if any(side not in ("bottom", "right", "top", "left") for side in one.get("closed", [])):
+            wrong(f"{name}: 'closed' names bottom, right, top and left")
+        if any(not isinstance(section.get(key), (int, float)) or section[key] <= 0 for key in ("lip", "inner", "shoulder", "depth", "core", "wall")):
+            wrong(f"{name}: its section lacks a dimension")
+        elif section["lip"] + section["shoulder"] > section["depth"] or section["depth"] + section["core"] / 2 >= one["module"] / 2:
+            wrong(f"{name}: its slots do not fit into it")
 
 
 def drives(data, wrong):

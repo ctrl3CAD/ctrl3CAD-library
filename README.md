@@ -1,11 +1,12 @@
 # ctrl3CAD library
 
-Robots, motors and gearboxes for [ctrl3CAD](https://github.com/ctrl3CAD/ctrl3CAD). The program shows what is here in **Tools > Library to Download**: every product with a 3D model you can turn and a 2D drawing with its main dimensions. It downloads what you choose and offers newer versions. What was downloaded works without a network.
+Robots, motors, gearboxes and aluminium profiles for [ctrl3CAD](https://github.com/ctrl3CAD/ctrl3CAD). The program shows what is here in **Tools > Library to Download**: every product with a 3D model you can turn and a 2D drawing with its main dimensions. It downloads what you choose and offers newer versions. What was downloaded works without a network.
 
 | Category | What it holds |
 | --- | --- |
 | `robots` | 70 robots with their kinematics, limits, speeds and shapes: KUKA, ABB, FANUC, Yaskawa, Stäubli, Kawasaki |
 | `drives` | Motors and gearboxes with their makers' values, for **Drive Sizing**: Siemens 1FK7, Parker SMH, NORD IE3, WEG W22 IE3, Neugart PLE |
+| `profiles` | Aluminium profiles with T-slots, for **Structural Member** and **Aluminium Frame**: item, Bosch Rexroth, MiniTec, OpenBuilds V-Slot |
 
 > Values are taken from published data and models of others. Check them against the maker's current data sheet before relying on them.
 
@@ -34,6 +35,7 @@ A folder `packages/<category>/<id>/` with a `package.json`:
 | --- | --- | --- |
 | `robot` | `robot.json` and an STL per link | links, joints with axes, limits and speeds |
 | `drives` | `drives.json` | `motors` and `gearboxes` with the page the values come from |
+| `profiles` | `profiles.json` | `profiles` with their sizes, section values and the page they come from |
 
 Values in `drives.json` are in SI units, with speeds in rpm:
 
@@ -62,6 +64,23 @@ The program makes the model and the drawing of a motor or gearbox itself, from t
 A motor made with several mountings has `forms` instead of `size`: a list of `{"name": "B3", "size": {…}}`. The program shows one product for each.
 
 `pilot`, `shaft`, `shaft_length` and `body_length` are needed, for a motor with feet its `frame`, height and holes; without them the product is listed with its values alone. `tools/add_sizes.py` writes the sizes of Siemens and Neugart, `tools/add_motors.py` the packages of Parker, NORD and WEG.
+
+### Profiles
+
+`profiles.json` has `maker`, `source`, `material` and the `profiles`. Lengths are in mm; `width` runs along x and `height` along y.
+
+| Key | Meaning |
+| --- | --- |
+| `name`, `number`, `line` | as the maker calls it |
+| `width`, `height`, `module` | the outside; the slots stand in the middle of each module |
+| `slot`, `screw`, `mouth` | opening of a slot, the screw it is made for, the wider mouth of a V-slot |
+| `closed` | sides without a slot: `bottom`, `right`, `top`, `left` |
+| `area`, `ix`, `iy`, `it`, `mass` | mm², mm⁴ and kg/m from the maker's catalogue; `ix` is about the horizontal axis |
+| `section` | the inside: `lip`, `inner`, `shoulder`, `depth` of the slot, `core` hole, `wall`, `chamber`, `room`, `room_width`, `centre`, `corner` |
+
+The makers publish the outside, the slot and the values, not every wall. `tools/fit_profile.py` finds the inside that gives the published values: mostly within 3 %, at worst 11 % of a second moment. The program calculates with the maker's numbers. The drawn inside is not for checking whether a nut or a connector fits.
+
+`tools/add_profiles.py` holds the makers' tables and writes the packages. It needs `numpy` and `scipy`.
 
 ## Adding one
 

@@ -1,0 +1,39 @@
+{
+ "id": "minitec_profiles",
+ "name": "aluminium profiles 30 and 45",
+ "category": "profiles",
+ "kind": "profiles",
+ "maker": "MiniTec",
+ "version": "1.0.0",
+ "summary": "7 profiles of series 30 and 45: 30x30 to 90x90",
+ "facts": [
+  {
+   "name": "Profiles",
+   "value": 7
+  },
+  {
+   "name": "Module",
+   "value": "30, 45",
+   "unit": "mm"
+  },
+  {
+   "name": "Slot",
+   "value": "6, 8.2",
+   "unit": "mm"
+  },
+  {
+   "name": "Mass",
+   "value": "0.652 to 5.222",
+   "unit": "kg/m"
+  },
+  {
+   "name": "Ix",
+   "value": "2.13 to 186.3",
+   "unit": "cm⁴"
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://www.minitecsolutions.com/wp-content/uploads/2018/12/minitec-profile-system-catalog.pdf",
+ "preview": "preview.png",
+ "note": "The outside, the slot and the values (A, I, kg/m) are the maker's. The inside of the section is drawn so that it gives them; it is not the maker's drawing, so do not check nuts or connectors against it."
+}

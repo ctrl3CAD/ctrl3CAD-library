@@ -1,0 +1,126 @@
+{
+ "maker": "OpenBuilds",
+ "source": "https://naylampmechatronics.com/img/cms/V-Slot/How%20to%20Estimate%20Deflection%20in%20Your%20Open%20Builds%20Projects_v2.pdf",
+ "material": "EN AW-6063 T5",
+ "profiles": [
+  {
+   "name": "V-Slot 20x20",
+   "line": "V-Slot 20",
+   "width": 20,
+   "height": 20,
+   "module": 20,
+   "slot": 6.2,
+   "mouth": 9.16,
+   "screw": "M5",
+   "ix": 6988.0,
+   "iy": 6988.0,
+   "section": {
+    "lip": 1.98,
+    "inner": 11.32,
+    "shoulder": 1.09,
+    "depth": 6.21,
+    "core": 4.2,
+    "wall": 3.57,
+    "chamber": 0.0,
+    "corner": 1.5
+   }
+  },
+  {
+   "name": "V-Slot 20x40",
+   "line": "V-Slot 20",
+   "width": 20,
+   "height": 40,
+   "module": 20,
+   "slot": 6.2,
+   "mouth": 9.16,
+   "screw": "M5",
+   "ix": 48163.0,
+   "iy": 12305.0,
+   "section": {
+    "lip": 1.66,
+    "inner": 11.38,
+    "shoulder": 1.14,
+    "depth": 5.96,
+    "core": 4.2,
+    "wall": 1.16,
+    "chamber": 0.77,
+    "room": 6.14,
+    "room_width": 14.08,
+    "corner": 1.5
+   }
+  },
+  {
+   "name": "V-Slot 20x60",
+   "line": "V-Slot 20",
+   "width": 20,
+   "height": 60,
+   "module": 20,
+   "slot": 6.2,
+   "mouth": 9.16,
+   "screw": "M5",
+   "ix": 149336.0,
+   "iy": 17622.0,
+   "section": {
+    "lip": 1.63,
+    "inner": 11.39,
+    "shoulder": 1.26,
+    "depth": 5.91,
+    "core": 4.2,
+    "wall": 1.17,
+    "chamber": 0.77,
+    "room": 5.98,
+    "room_width": 14.1,
+    "corner": 1.5
+   }
+  },
+  {
+   "name": "V-Slot 20x80",
+   "line": "V-Slot 20",
+   "width": 20,
+   "height": 80,
+   "module": 20,
+   "slot": 6.2,
+   "mouth": 9.16,
+   "screw": "M5",
+   "ix": 336224.0,
+   "iy": 22938.0,
+   "section": {
+    "lip": 1.63,
+    "inner": 11.06,
+    "shoulder": 1.27,
+    "depth": 5.92,
+    "core": 4.2,
+    "wall": 1.16,
+    "chamber": 2.14,
+    "room": 6.04,
+    "room_width": 11.24,
+    "corner": 1.5
+   }
+  },
+  {
+   "name": "V-Slot 40x40",
+   "line": "V-Slot 20",
+   "width": 40,
+   "height": 40,
+   "module": 20,
+   "slot": 6.2,
+   "mouth": 9.16,
+   "screw": "M5",
+   "ix": 81407.0,
+   "iy": 81407.0,
+   "section": {
+    "lip": 1.71,
+    "inner": 11.4,
+    "shoulder": 1.96,
+    "depth": 5.94,
+    "core": 4.2,
+    "wall": 1.2,
+    "chamber": 1.78,
+    "room": 6.15,
+    "room_width": 10.44,
+    "centre": 0.51,
+    "corner": 1.5
+   }
+  }
+ ]
+}

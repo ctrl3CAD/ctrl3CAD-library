@@ -1,0 +1,39 @@
+{
+ "id": "item_profiles",
+ "name": "aluminium profiles 5, 6 and 8",
+ "category": "profiles",
+ "kind": "profiles",
+ "maker": "item",
+ "version": "1.0.0",
+ "summary": "27 profiles of lines 5, 6 and 8, also with closed sides: 20x20 to 80x80",
+ "facts": [
+  {
+   "name": "Profiles",
+   "value": 27
+  },
+  {
+   "name": "Module",
+   "value": "20, 30, 40",
+   "unit": "mm"
+  },
+  {
+   "name": "Slot",
+   "value": "5, 6.2, 8.2",
+   "unit": "mm"
+  },
+  {
+   "name": "Mass",
+   "value": "0.48 to 7.19",
+   "unit": "kg/m"
+  },
+  {
+   "name": "Ix",
+   "value": "0.72 to 187.7",
+   "unit": "cm⁴"
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://www.item24.com/en-de/profile-8-40x40-light-natural-2633",
+ "preview": "preview.png",
+ "note": "The outside, the slot and the values (A, I, kg/m) are the maker's. The inside of the section is drawn so that it gives them; it is not the maker's drawing, so do not check nuts or connectors against it."
+}

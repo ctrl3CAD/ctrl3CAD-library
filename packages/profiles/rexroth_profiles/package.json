@@ -1,0 +1,39 @@
+{
+ "id": "rexroth_profiles",
+ "name": "aluminium profiles",
+ "category": "profiles",
+ "kind": "profiles",
+ "maker": "Bosch Rexroth",
+ "version": "1.0.0",
+ "summary": "26 strut profiles with slots 6, 8 and 10: 20x20 to 90x180, light and heavy",
+ "facts": [
+  {
+   "name": "Profiles",
+   "value": 26
+  },
+  {
+   "name": "Module",
+   "value": "20, 30, 40, 45, 50",
+   "unit": "mm"
+  },
+  {
+   "name": "Slot",
+   "value": "6, 8, 10",
+   "unit": "mm"
+  },
+  {
+   "name": "Mass",
+   "value": "0.4 to 11.6",
+   "unit": "kg/m"
+  },
+  {
+   "name": "Ix",
+   "value": "0.7 to 1380",
+   "unit": "cm⁴"
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://www.avansgroup.se/assets/files/linjarteknik/aluminiumprofiler/10-mm-spar.pdf",
+ "preview": "preview.png",
+ "note": "The outside, the slot and the values (A, I, kg/m) are the maker's. The inside of the section is drawn so that it gives them; it is not the maker's drawing, so do not check nuts or connectors against it."
+}

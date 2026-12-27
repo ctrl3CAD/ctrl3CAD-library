@@ -1,0 +1,34 @@
+{
+ "id": "openbuilds_vslot",
+ "name": "V-Slot profiles",
+ "category": "profiles",
+ "kind": "profiles",
+ "maker": "OpenBuilds",
+ "version": "1.0.0",
+ "summary": "5 V-Slot profiles 20x20 to 20x80 and 40x40, for wheels in the slots",
+ "facts": [
+  {
+   "name": "Profiles",
+   "value": 5
+  },
+  {
+   "name": "Module",
+   "value": "20",
+   "unit": "mm"
+  },
+  {
+   "name": "Slot",
+   "value": "6.2",
+   "unit": "mm"
+  },
+  {
+   "name": "Ix",
+   "value": "0.699 to 33.62",
+   "unit": "cm⁴"
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://naylampmechatronics.com/img/cms/V-Slot/How%20to%20Estimate%20Deflection%20in%20Your%20Open%20Builds%20Projects_v2.pdf",
+ "preview": "preview.png",
+ "note": "The outside, the slot and the values (A, I, kg/m) are the maker's. The inside of the section is drawn so that it gives them; it is not the maker's drawing, so do not check nuts or connectors against it. This maker publishes the second moments only: area and mass are worked out from the drawn section."
+}
