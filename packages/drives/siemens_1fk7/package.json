@@ -4,7 +4,7 @@
  "category": "drives",
  "kind": "drives",
  "maker": "Siemens",
- "version": "1.1.0",
+ "version": "1.2.0",
  "summary": "16 synchronous servo motors 1FK7, 510 to 720 V, for SINAMICS S120: torques, speeds, inertia, mass and current",
  "facts": [
   {
@@ -25,6 +25,10 @@
    "name": "Speed",
    "value": "2000 to 6000",
    "unit": "rpm"
+  },
+  {
+   "name": "Generated 3D models",
+   "value": 8
   }
  ],
  "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",

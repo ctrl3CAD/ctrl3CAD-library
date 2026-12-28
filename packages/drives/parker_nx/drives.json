@@ -37,7 +37,8 @@
      0.0,
      -77.1
     ]
-   }
+   },
+   "model_kind": "original"
   },
   {
    "name": "NX310EAKR7011",
@@ -71,7 +72,8 @@
      0.0,
      -77.1
     ]
-   }
+   },
+   "model_kind": "original"
   },
   {
    "name": "NX420EAPR7011",
@@ -110,7 +112,8 @@
      0.0,
      -102.8
     ]
-   }
+   },
+   "model_kind": "original"
   },
   {
    "name": "NX420EAJR7011",
@@ -149,7 +152,8 @@
      0.0,
      -102.8
     ]
-   }
+   },
+   "model_kind": "original"
   },
   {
    "name": "NX430EALR7011",
@@ -188,7 +192,8 @@
      0.0,
      -127.8
     ]
-   }
+   },
+   "model_kind": "original"
   },
   {
    "name": "NX430EAFR7011",
@@ -227,7 +232,8 @@
      0.0,
      -127.8
     ]
-   }
+   },
+   "model_kind": "original"
   },
   {
    "name": "NX620EAVR7011",
@@ -266,7 +272,8 @@
      0.0,
      -112.3
     ]
-   }
+   },
+   "model_kind": "original"
   },
   {
    "name": "NX620EARR7011",
@@ -305,7 +312,8 @@
      0.0,
      -112.3
     ]
-   }
+   },
+   "model_kind": "original"
   },
   {
    "name": "NX630EARR7011",
@@ -344,7 +352,8 @@
      0.0,
      -141.3
     ]
-   }
+   },
+   "model_kind": "original"
   },
   {
    "name": "NX630EANR7011",
@@ -383,7 +392,8 @@
      0.0,
      -141.3
     ]
-   }
+   },
+   "model_kind": "original"
   },
   {
    "name": "NX820EARR7011",
@@ -417,7 +427,8 @@
      0.0,
      -140.0
     ]
-   }
+   },
+   "model_kind": "original"
   },
   {
    "name": "NX840EAKR7011",
@@ -451,7 +462,8 @@
      0.0,
      -200.0
     ]
-   }
+   },
+   "model_kind": "original"
   },
   {
    "name": "NX860EAJR7011",
@@ -485,7 +497,8 @@
      0.0,
      -260.0
     ]
-   }
+   },
+   "model_kind": "original"
   },
   {
    "name": "NX860VAFR9001",
@@ -519,7 +532,8 @@
      0.0,
      -260.0
     ]
-   }
+   },
+   "model_kind": "original"
   }
  ]
 }

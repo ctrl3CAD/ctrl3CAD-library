@@ -78,7 +78,18 @@ A product, or one of its `forms`, can have a `model` beside its `size`: the make
 | `turn` | degrees about X, Y and Z, one after another |
 | `shift` | mm along X, Y and Z, after the turn |
 
-After these the mounting face lies at 0, the shaft runs along +Z and the connectors point up along +Y. `tools/place_model.py` finds both numbers in a STEP file and measures the drive, so its sizes can be compared with the catalogue. A model that does not agree with the catalogue is left out. The maker has to allow passing its models on; say so in `licence`.
+After these the mounting face lies at 0, the shaft runs along +Z and the connectors point up along +Y; the terminal box of a geared motor stands at +X. A size in `sizes` can have the `model` too: all products of that size show it.
+
+Every size says in `model_kind` what its 3D model is: `original`, the maker's own, or `generated`, made by the program from the dimensions. `tools/models.py` keeps this and the counts in `package.json`:
+
+```
+tools/models.py                          original and generated models of every package
+tools/models.py nord_sk572               the sizes of one package with the kind of their model
+tools/models.py nord_sk572 "572.1 80 SP B3" motor.step --apply      gives a size the maker's model
+tools/make_index.py
+```
+
+To add a model it finds how the drive lies in the STEP file (`tools/place_model.py`), compares its lengths with the catalogue and refuses a model that is more than 2 mm off. The maker has to allow passing its models on; say so in `licence`.
 
 ### Profiles
 

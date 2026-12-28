@@ -4,7 +4,7 @@
  "category": "drives",
  "kind": "drives",
  "maker": "Parker",
- "version": "1.1.0",
+ "version": "1.2.0",
  "summary": "31 synchronous servo motors SMH 60 to 170, 400 V (0,55 N·m: 230 V), resolver, no brake: torques, speeds, inertia, mass and currents, with Parker's own 3D models",
  "facts": [
   {
@@ -22,8 +22,12 @@
    "unit": "rpm"
   },
   {
-   "name": "3D models of the maker",
+   "name": "Original 3D models",
    "value": 9
+  },
+  {
+   "name": "Generated 3D models",
+   "value": 8
   }
  ],
  "licence": "The 3D models in 'models' are Parker's, published here with its permission; all rights to them stay with Parker. The values are facts from the maker's published data. drives.json itself: CC0-1.0",

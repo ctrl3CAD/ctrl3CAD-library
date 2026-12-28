@@ -15,6 +15,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import models
+
 DRIVES = Path(__file__).resolve().parent.parent / "packages" / "drives"
 VERSION = "1.0.0"
 SOURCE = "https://media.nord.com/res/Document/284171.pdf"
@@ -174,24 +176,28 @@ def write(name, sizes, products):
     both = two + (f" and {three}" if any(three in one["name"] for one in products) else "")
     folder = DRIVES / f"nord_sk{name}"
     folder.mkdir(parents=True, exist_ok=True)
-    body = ['{', ' "format": 1,', ' "maker": "NORD",', f' "source": {json.dumps(SOURCE)},', f' "size_source": {json.dumps(SOURCE)},', f' "size_note": {json.dumps(NOTE, ensure_ascii=False)},', ' "sizes": {']
-    body.append(",\n".join(f"  {json.dumps(key, ensure_ascii=False)}: {json.dumps(size)}" for key, size in sizes.items()))
-    body.append(' },\n "motors": [')
-    body.append(",\n".join("  " + json.dumps(one, ensure_ascii=False) for one in products))
-    body.append(" ]\n}")
-    (folder / "drives.json").write_text("\n".join(body) + "\n", encoding="utf-8")
+    data = {"format": 1, "maker": "NORD", "source": SOURCE, "size_source": SOURCE, "size_note": NOTE, "sizes": sizes, "motors": products}
+    target, words_file = folder / "drives.json", folder / "package.json"
+    old = json.loads(target.read_text(encoding="utf-8")) if target.is_file() else {}
+    for key, size in old.get("sizes", {}).items():  # the maker's models that were added since
+        if size.get("model") and key in sizes:
+            sizes[key]["model"] = size["model"]
+    version = json.loads(words_file.read_text(encoding="utf-8"))["version"] if words_file.is_file() else VERSION
 
     def span(key):
         values = [one[key] for one in products]
         return f"{clean(min(values))} to {clean(max(values))}"
 
-    words = {"id": folder.name, "name": f"NORDBLOC.1 geared motors {both}", "category": "drives", "kind": "drives", "maker": "NORD", "version": VERSION,
+    words = {"id": folder.name, "name": f"NORDBLOC.1 geared motors {both}", "category": "drives", "kind": "drives", "maker": "NORD", "version": version,
              "summary": f"{len(products)} helical geared motors {both}, IE3, 400 V 50 Hz, with feet or a flange: power, torque, speed, ratio, inertia and mass",
              "facts": [{"name": "Geared motors", "value": len(products)}, {"name": "Rated power", "value": span("power"), "unit": "kW"}, {"name": "Rated torque", "value": span("rated_torque"), "unit": "N·m"},
                        {"name": "Speed", "value": span("rated_speed"), "unit": "rpm"}, {"name": "Ratio", "value": span("ratio")}],
              "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0", "source": SOURCE,
              "note": NOTE + " Check the values against the maker's current data before ordering."}
-    (folder / "package.json").write_text(json.dumps(words, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    words_file.write_text(json.dumps(words, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    if not target.is_file():
+        target.write_text("{}\n", encoding="utf-8")
+    models.save(folder, data)
     print(folder.name, len(products), "products,", sum(len(one["forms"]) for one in products), "with their mountings,", len(sizes), "sizes")
 
 

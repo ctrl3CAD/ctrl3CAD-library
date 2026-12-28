@@ -14,6 +14,8 @@ import re
 import sys
 from pathlib import Path
 
+from models import FACTS, counts, holders
+
 ROOT = Path(__file__).resolve().parent.parent
 FORMAT = 1
 NEEDED = ("id", "name", "category", "kind", "maker", "version", "summary", "licence", "source")
@@ -73,7 +75,10 @@ def package(folder, problems):
     if words["kind"] == "drives":
         data = json.loads((folder / "drives.json").read_text(encoding="utf-8"))
         drives(data, wrong)
-        used = {part["model"].get("file") for one in data.get("motors", []) + data.get("gearboxes", []) for part in [one, *one.get("forms", [])] if isinstance(part.get("model"), dict)}
+        used = {part["model"].get("file") for part in holders(data).values() if isinstance(part.get("model"), dict)}
+        said = {f["name"]: f.get("value") for f in words.get("facts", [])}
+        if any(said.get(FACTS[kind], 0) != n for kind, n in counts(data).items()):
+            wrong("its facts count other 3D models than it has: run tools/models.py --apply")
         for name in sorted({name for name in names if name.startswith("models/")} ^ used, key=str):
             wrong(f"{name} is " + ("not there" if name in used else "used by nothing"))
         # So that a search for one of them finds the package.
@@ -115,6 +120,9 @@ def profiles(data, wrong):
 def drives(data, wrong):
     if not data.get("source"):
         wrong("drives.json says no source")
+    for name, part in holders(data).items():
+        if part.get("model_kind") != ("original" if part.get("model") else "generated"):
+            wrong(f"{name}: 'model_kind' is original with the maker's 'model', else generated: run tools/models.py --apply")
     seen = set()
     for one in data.get("motors", []) + data.get("gearboxes", []):
         name = one.get("name", "?")
@@ -125,12 +133,15 @@ def drives(data, wrong):
         if len({form.get("name") for form in forms}) != len(forms) or any(not form.get("name") or not form.get("size") for form in forms):
             wrong(f"{name}: each of its forms needs a name of its own and a size")
         for size in [form.get("size", {}) for form in forms] or [one.get("size", {})]:
-            if isinstance(size, str):  # by its name in "sizes"
+            shared = isinstance(size, str)
+            if shared:  # by its name in "sizes"
                 if size not in data.get("sizes", {}):
                     wrong(f"{name}: there is no size '{size}'")
                     continue
                 size = data["sizes"][size]
             for key, value in size.items():
+                if shared and key in ("model", "model_kind"):
+                    continue
                 if key not in SIZES or not isinstance(value, (int, float)) or value <= 0:
                     wrong(f"{name}: size '{key}' is not known or not a number over 0")
             needed = FOOT if "shaft_height" in size else ("pilot", "shaft", "shaft_length", "body_length")
@@ -138,7 +149,7 @@ def drives(data, wrong):
                 wrong(f"{name}: its size lacks one of {', '.join(needed)}")
             if one.get("type") == "geared" and any(key not in size for key in ("gear_length", "gear_width", "gear_top", "frame")):
                 wrong(f"{name}: a geared motor has the sizes of its gears and its motor")
-        for part in [one, *forms]:
+        for part in [one, *forms, *[data["sizes"][p["size"]] for p in forms or [one] if isinstance(p.get("size"), str) and p["size"] in data.get("sizes", {})]]:
             model = part.get("model")
             if model is None:
                 continue
@@ -147,7 +158,7 @@ def drives(data, wrong):
             elif any(len(model.get(key, [0, 0, 0])) != 3 or not all(isinstance(x, (int, float)) for x in model.get(key, [])) for key in ("turn", "shift")):
                 wrong(f"{name}: 'turn' and 'shift' are three numbers each")
         for key, value in one.items():
-            if key not in ("name", "type", "size", "forms", "model") and not (isinstance(value, (int, float)) and value > 0):
+            if key not in ("name", "type", "size", "forms", "model", "model_kind") and not (isinstance(value, (int, float)) and value > 0):
                 wrong(f"{name}: '{key}' is not a number over 0")
         needed = ("ratio", "torque", "efficiency") if one in data.get("gearboxes", []) else ("power", "ratio", "rated_torque", "rated_speed") if one.get("type") == "geared" else ("holding_torque",) if one.get("type") == "stepper" else ("rated_torque", "rated_speed", "inertia")
         for key in needed:

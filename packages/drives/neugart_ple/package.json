@@ -4,7 +4,7 @@
  "category": "drives",
  "kind": "drives",
  "maker": "Neugart",
- "version": "1.1.0",
+ "version": "1.2.0",
  "summary": "72 planetary gearboxes PLE 40 to 160, ratios 3 to 64: continuous and maximum torque, speeds, efficiency, inertia, backlash",
  "facts": [
   {
@@ -24,6 +24,10 @@
    "name": "Backlash",
    "value": "6 to 19",
    "unit": "arcmin"
+  },
+  {
+   "name": "Generated 3D models",
+   "value": 10
   }
  ],
  "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",

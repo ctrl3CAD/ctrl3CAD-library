@@ -4,7 +4,7 @@
  "category": "drives",
  "kind": "drives",
  "maker": "NORD",
- "version": "1.0.0",
+ "version": "1.1.0",
  "summary": "12 three-phase motors IE3, 4 poles, 400 V 50 Hz, with feet (B3) or a flange (B5): power, torque, speed, inertia, mass and current",
  "facts": [
   {
@@ -20,6 +20,10 @@
    "name": "Speed",
    "value": "1415 to 1480",
    "unit": "rpm"
+  },
+  {
+   "name": "Generated 3D models",
+   "value": 19
   }
  ],
  "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",

@@ -27,7 +27,8 @@
     "shaft_thread": 5,
     "shaft_thread_depth": 12.5,
     "body_length": 173
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7034-2AK71",
@@ -53,7 +54,8 @@
     "shaft_thread": 5,
     "shaft_thread_depth": 12.5,
     "body_length": 198
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7040-2AK71",
@@ -79,7 +81,8 @@
     "shaft_thread": 6,
     "shaft_thread_depth": 16,
     "body_length": 147
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7042-2AC71",
@@ -105,7 +108,8 @@
     "shaft_thread": 6,
     "shaft_thread_depth": 16,
     "body_length": 174
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7042-2AF71",
@@ -131,7 +135,8 @@
     "shaft_thread": 6,
     "shaft_thread_depth": 16,
     "body_length": 174
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7042-2AK71",
@@ -157,7 +162,8 @@
     "shaft_thread": 6,
     "shaft_thread_depth": 16,
     "body_length": 174
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7060-2AC71",
@@ -183,7 +189,8 @@
     "shaft_thread": 8,
     "shaft_thread_depth": 19,
     "body_length": 168
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7060-2AF71",
@@ -209,7 +216,8 @@
     "shaft_thread": 8,
     "shaft_thread_depth": 19,
     "body_length": 168
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7060-2AH71",
@@ -235,7 +243,8 @@
     "shaft_thread": 8,
     "shaft_thread_depth": 19,
     "body_length": 168
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7062-2AC71",
@@ -261,7 +270,8 @@
     "shaft_thread": 8,
     "shaft_thread_depth": 19,
     "body_length": 190
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7062-2AF71",
@@ -287,7 +297,8 @@
     "shaft_thread": 8,
     "shaft_thread_depth": 19,
     "body_length": 190
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7062-2AH71",
@@ -313,7 +324,8 @@
     "shaft_thread": 8,
     "shaft_thread_depth": 19,
     "body_length": 190
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7063-2AC71",
@@ -339,7 +351,8 @@
     "shaft_thread": 8,
     "shaft_thread_depth": 19,
     "body_length": 213
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7063-2AF71",
@@ -365,7 +378,8 @@
     "shaft_thread": 8,
     "shaft_thread_depth": 19,
     "body_length": 213
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7063-2AH71",
@@ -391,7 +405,8 @@
     "shaft_thread": 8,
     "shaft_thread_depth": 19,
     "body_length": 213
-   }
+   },
+   "model_kind": "generated"
   },
   {
    "name": "1FK7080-2AF71",
@@ -417,7 +432,8 @@
     "shaft_thread": 12,
     "shaft_thread_depth": 28,
     "body_length": 171
-   }
+   },
+   "model_kind": "generated"
   }
  ],
  "size_source": "https://mall.industry.siemens.com/mall/collaterals/files/206/pdf/ENG_815495.pdf",

@@ -2,11 +2,14 @@
 """Finds how a drive lies in its maker's STEP file and measures it, for "model" in drives.json.
 
     tools/place_model.py motor.stp --shaft 19 --pilot 95 [--circle 115]
+    tools/place_model.py geared.stp --shaft 35 --shaft-length 70 --reach 142 93 115
 
 Prints as JSON: "turn" and "shift", which put the mounting face at 0, the shaft along +Z and the side
 that reaches out the most (the connectors) up; and what it measured, to be compared with the
 catalogue. The drive's axis is the one that has a cylinder of the shaft's and of the pilot's
-diameter; the mounting face is where the pilot begins. A STEP file is a plain text of numbered
+diameter; the mounting face is where the pilot begins. A drive with feet has no pilot: its face is the
+shaft's length behind the shaft's end. "--reach" says how far the drive reaches to the right, up and
+down from the axis, seen from the shaft: it is turned so that this fits best. A STEP file is a plain text of numbered
 records, read here without a geometry kernel: only planes, cylinders, circles and corners.
 Fails, with nothing printed, when there is no such axis: a wrong diameter, or a drive that does not
 lie along X, Y or Z.
@@ -37,7 +40,7 @@ def read(path):
             corners.append(numbers(re.search(r"#(\d+)", value).group(1)))
             continue
         round_ = re.match(r"(CYLINDRICAL_SURFACE|CIRCLE)\s*\('[^']*',\s*#(\d+),\s*([\d.Ee+-]+)\)", value)
-        if round_:
+        if round_ and records[round_.group(2)].startswith("AXIS2_PLACEMENT_3D"):  # not the flat ones of a surface's own
             (cylinders if round_.group(1)[1] == "Y" else circles).append((*axis(round_.group(2)), 2.0 * float(round_.group(3))))
             continue
         flat = re.match(r"PLANE\s*\('[^']*',\s*#(\d+)", value)
@@ -51,14 +54,14 @@ def along(direction):
     return i if abs(direction[i]) > 0.9999 else None
 
 
-def place(path, shaft, pilot, circle=None, wall=0.03):
+def place(path, shaft, pilot=None, circle=None, wall=0.03, length=None, reaches=None):
     corners, cylinders, planes, circles = read(path)
     found = None
     for unit in (1.0, INCH):
         shafts = [(along(d), o) for o, d, size in cylinders if abs(size * unit - shaft) < wall]
         for o, d, size in cylinders:
             i = along(d)
-            if i is None or abs(size * unit - pilot) > wall:
+            if i is None or abs(size * unit - (pilot or shaft)) > wall:
                 continue
             others = [j for j in range(3) if j != i]
             if any(k == i and all(abs(q[j] - o[j]) * unit < 0.05 for j in others) for k, q in shafts):
@@ -66,24 +69,40 @@ def place(path, shaft, pilot, circle=None, wall=0.03):
         if found:
             break
     if not found:
-        raise SystemExit(f"{path}: no axis with both {shaft} and {pilot} mm")
+        raise SystemExit(f"{path}: no axis with {shaft}" + (f" and {pilot} mm" if pilot else " mm"))
     unit, i, o = found
     others = [j for j in range(3) if j != i]
 
     def off(p):
         return math.hypot(*(p[j] * unit - o[j] for j in others))
 
-    # The pilot begins at the mounting face and ends towards the shaft.
-    pilots = sorted({round(q[i] * unit, 3) for q, d, size in circles if along(d) == i and off(q) < 0.05 and abs(size * unit - pilot) < wall})
     shafts = sorted({round(q[i] * unit, 3) for q, d, size in circles if along(d) == i and off(q) < 0.05 and abs(size * unit - shaft) < wall})
-    middle = sum(shafts) / len(shafts)
-    side = 1 if abs(shafts[-1] - pilots[-1]) > abs(shafts[0] - pilots[0]) else -1
-    if (middle - sum(pilots) / len(pilots)) * side < 0:
-        side = -side
-    ends = [p for p in pilots if abs(p - pilots[-1 if side > 0 else 0]) < 12.0]
-    face, top = (min(ends), max(ends)) if side > 0 else (max(ends), min(ends))
+    if pilot:
+        # The pilot begins at the mounting face and ends towards the shaft.
+        pilots = sorted({round(q[i] * unit, 3) for q, d, size in circles if along(d) == i and off(q) < 0.05 and abs(size * unit - pilot) < wall})
+        middle = sum(shafts) / len(shafts)
+        side = 1 if abs(shafts[-1] - pilots[-1]) > abs(shafts[0] - pilots[0]) else -1
+        if (middle - sum(pilots) / len(pilots)) * side < 0:
+            side = -side
+        ends = [p for p in pilots if abs(p - pilots[-1 if side > 0 else 0]) < 12.0]
+        face, top = (min(ends), max(ends)) if side > 0 else (max(ends), min(ends))
+    else:
+        if not length:
+            raise SystemExit("without a pilot the shaft's length has to be said")
+        # The shaft's end is the end of the drive.
+        far = [p[i] * unit for p in corners]
+        side = 1 if max(far) - shafts[-1] < shafts[0] - min(far) else -1
+        end = max(far) if side > 0 else min(far)
+        face = top = end - side * length
     reach = {(j, g): max(g * (p[j] * unit - o[j]) for p in corners) for j in others for g in (1, -1)}
     (up, sign), _ = max(reach.items(), key=lambda t: t[1])
+    if reaches:
+        def misses(one):
+            j, g = one
+            k = 3 - i - j
+            right = g * side * (1 if (j, i) in ((0, 1), (1, 2), (2, 0)) else -1)  # x = y × z
+            return sum(abs(a - b) for a, b in zip(reaches, (reach[k, right], reach[j, g], reach[j, -g])))
+        up, sign = min(reach, key=misses)
     z, y = [0] * 3, [0] * 3
     z[i], y[up] = side, sign
     x = [y[1] * z[2] - y[2] * z[1], y[2] * z[0] - y[0] * z[2], y[0] * z[1] - y[1] * z[0]]
@@ -98,7 +117,7 @@ def place(path, shaft, pilot, circle=None, wall=0.03):
         at[j] = o[j]
     holes = collections.Counter()
     for q, d, size in circles:
-        if along(d) == i and off(q) > pilot / 2 and abs((q[i] * unit - face) * side) < 0.05:
+        if along(d) == i and off(q) > (pilot or shaft) / 2 and abs((q[i] * unit - face) * side) < 0.05:
             holes[round(2 * off(q), 1), round(size * unit, 2)] += 1
     levels = sorted({round((q[i] * unit - face) * side, 2) for q, d in planes if along(d) == i})
     return {
@@ -120,7 +139,9 @@ if __name__ == "__main__":
     ask = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ask.add_argument("file")
     ask.add_argument("--shaft", type=float, required=True)
-    ask.add_argument("--pilot", type=float, required=True)
+    ask.add_argument("--pilot", type=float)
     ask.add_argument("--circle", type=float)
+    ask.add_argument("--shaft-length", type=float)
+    ask.add_argument("--reach", type=float, nargs=3, metavar=("RIGHT", "UP", "DOWN"))
     given = ask.parse_args()
-    print(json.dumps(place(given.file, given.shaft, given.pilot, given.circle)))
+    print(json.dumps(place(given.file, given.shaft, given.pilot, given.circle, length=given.shaft_length, reaches=given.reach)))

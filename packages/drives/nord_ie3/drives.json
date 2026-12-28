@@ -40,7 +40,8 @@
       "key_over": 21.5,
       "shaft_thread": 6,
       "shaft_thread_depth": 16
-     }
+     },
+     "model_kind": "generated"
     },
     {
      "name": "B5",
@@ -63,7 +64,8 @@
       "key_over": 21.5,
       "shaft_thread": 6,
       "shaft_thread_depth": 16
-     }
+     },
+     "model_kind": "generated"
     }
    ]
   },
@@ -102,7 +104,8 @@
       "key_over": 27,
       "shaft_thread": 8,
       "shaft_thread_depth": 19
-     }
+     },
+     "model_kind": "generated"
     },
     {
      "name": "B5",
@@ -125,7 +128,8 @@
       "key_over": 27,
       "shaft_thread": 8,
       "shaft_thread_depth": 19
-     }
+     },
+     "model_kind": "generated"
     }
    ]
   },
@@ -163,7 +167,8 @@
       "key_over": 27,
       "shaft_thread": 8,
       "shaft_thread_depth": 19
-     }
+     },
+     "model_kind": "generated"
     },
     {
      "name": "B5",
@@ -186,7 +191,8 @@
       "key_over": 27,
       "shaft_thread": 8,
       "shaft_thread_depth": 19
-     }
+     },
+     "model_kind": "generated"
     }
    ]
   },
@@ -225,7 +231,8 @@
       "key_over": 31,
       "shaft_thread": 10,
       "shaft_thread_depth": 22
-     }
+     },
+     "model_kind": "generated"
     },
     {
      "name": "B5",
@@ -248,7 +255,8 @@
       "key_over": 31,
       "shaft_thread": 10,
       "shaft_thread_depth": 22
-     }
+     },
+     "model_kind": "generated"
     }
    ]
   },
@@ -287,7 +295,8 @@
       "key_over": 31,
       "shaft_thread": 10,
       "shaft_thread_depth": 22
-     }
+     },
+     "model_kind": "generated"
     },
     {
      "name": "B5",
@@ -310,7 +319,8 @@
       "key_over": 31,
       "shaft_thread": 10,
       "shaft_thread_depth": 22
-     }
+     },
+     "model_kind": "generated"
     }
    ]
   },
@@ -349,7 +359,8 @@
       "key_over": 31,
       "shaft_thread": 10,
       "shaft_thread_depth": 22
-     }
+     },
+     "model_kind": "generated"
     },
     {
      "name": "B5",
@@ -372,7 +383,8 @@
       "key_over": 31,
       "shaft_thread": 10,
       "shaft_thread_depth": 22
-     }
+     },
+     "model_kind": "generated"
     }
    ]
   },
@@ -410,7 +422,8 @@
       "key_over": 41,
       "shaft_thread": 12,
       "shaft_thread_depth": 28
-     }
+     },
+     "model_kind": "generated"
     },
     {
      "name": "B5",
@@ -433,7 +446,8 @@
       "key_over": 41,
       "shaft_thread": 12,
       "shaft_thread_depth": 28
-     }
+     },
+     "model_kind": "generated"
     }
    ]
   },
@@ -470,7 +484,8 @@
       "key_over": 41,
       "shaft_thread": 12,
       "shaft_thread_depth": 28
-     }
+     },
+     "model_kind": "generated"
     },
     {
      "name": "B5",
@@ -493,7 +508,8 @@
       "key_over": 41,
       "shaft_thread": 12,
       "shaft_thread_depth": 28
-     }
+     },
+     "model_kind": "generated"
     }
    ]
   },
@@ -530,7 +546,8 @@
       "key_over": 45,
       "shaft_thread": 16,
       "shaft_thread_depth": 36
-     }
+     },
+     "model_kind": "generated"
     },
     {
      "name": "B5",
@@ -553,7 +570,8 @@
       "key_over": 45,
       "shaft_thread": 16,
       "shaft_thread_depth": 36
-     }
+     },
+     "model_kind": "generated"
     }
    ]
   },
@@ -590,7 +608,8 @@
       "key_over": 45,
       "shaft_thread": 16,
       "shaft_thread_depth": 36
-     }
+     },
+     "model_kind": "generated"
     },
     {
      "name": "B5",
@@ -613,7 +632,8 @@
       "key_over": 45,
       "shaft_thread": 16,
       "shaft_thread_depth": 36
-     }
+     },
+     "model_kind": "generated"
     }
    ]
   },
@@ -650,7 +670,8 @@
       "key_over": 51.5,
       "shaft_thread": 16,
       "shaft_thread_depth": 36
-     }
+     },
+     "model_kind": "generated"
     },
     {
      "name": "B5",
@@ -673,7 +694,8 @@
       "key_over": 51.5,
       "shaft_thread": 16,
       "shaft_thread_depth": 36
-     }
+     },
+     "model_kind": "generated"
     }
    ]
   },
@@ -711,7 +733,8 @@
       "key_over": 51.5,
       "shaft_thread": 16,
       "shaft_thread_depth": 36
-     }
+     },
+     "model_kind": "generated"
     },
     {
      "name": "B5",
@@ -734,7 +757,8 @@
       "key_over": 51.5,
       "shaft_thread": 16,
       "shaft_thread_depth": 36
-     }
+     },
+     "model_kind": "generated"
     }
    ]
   }

@@ -4,7 +4,7 @@
  "category": "drives",
  "kind": "drives",
  "maker": "NORD",
- "version": "1.0.0",
+ "version": "1.1.0",
  "summary": "272 helical geared motors SK 672.1 and SK 673.1, IE3, 400 V 50 Hz, with feet or a flange: power, torque, speed, ratio, inertia and mass",
  "facts": [
   {
@@ -29,6 +29,10 @@
   {
    "name": "Ratio",
    "value": "2.66 to 362.43"
+  },
+  {
+   "name": "Generated 3D models",
+   "value": 21
   }
  ],
  "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
