@@ -1,10 +1,1833 @@
 {
  "format": 1,
  "maker": "NORD",
- "source": "https://galp.com.ua/supload/cms/Catalogs/DriveSystems/ElectricMotors/ElectricMotors-Catalog-Nord-EN.pdf",
- "size_source": "https://galp.com.ua/supload/cms/Catalogs/DriveSystems/ElectricMotors/ElectricMotors-Catalog-Nord-EN.pdf",
- "size_note": "From catalogue M7000. Shaft ends, and the feet's holes where the catalogue could not be read, are those of IEC 60072-1. The peak torque is the one at standstill (MA). No brake.",
+ "source": "https://media.nord.com/res/Document/253286.pdf",
+ "size_source": "https://media.nord.com/res/Document/253286.pdf",
+ "size_note": "Catalogue M7000, issue 1425; depths of the centre threads by DIN 332-2. The peak torque is the one at standstill (MA). BRE: with the brake that is standard for the motor, its torque, mass and inertia counted in.",
+ "sizes": {
+  "63 SP B3": {
+   "shaft": 11,
+   "shaft_length": 23,
+   "key_width": 4,
+   "key_height": 4,
+   "key_over": 12.5,
+   "key_length": 16,
+   "key_end": 3.5,
+   "shaft_thread": 4,
+   "shaft_thread_depth": 10,
+   "frame": 123,
+   "body_length": 192,
+   "box_height": 115,
+   "box_width": 100,
+   "box_length": 100,
+   "box_from": 12,
+   "shaft_height": 63,
+   "foot_across": 100,
+   "foot_along": 80,
+   "foot_from_shaft": 40,
+   "foot_hole": 7,
+   "foot_width": 120,
+   "foot_pad": 21,
+   "foot_length": 105,
+   "foot_thickness": 9,
+   "model_kind": "generated"
+  },
+  "63 SP B5": {
+   "shaft": 11,
+   "shaft_length": 23,
+   "key_width": 4,
+   "key_height": 4,
+   "key_over": 12.5,
+   "key_length": 16,
+   "key_end": 3.5,
+   "shaft_thread": 4,
+   "shaft_thread_depth": 10,
+   "frame": 123,
+   "body_length": 192,
+   "box_height": 115,
+   "box_width": 100,
+   "box_length": 100,
+   "box_from": 12,
+   "flange_round": 140,
+   "flange_thickness": 10,
+   "pilot": 95,
+   "pilot_height": 3,
+   "bolt_circle": 115,
+   "hole": 9,
+   "model_kind": "generated"
+  },
+  "63 SP B14": {
+   "shaft": 11,
+   "shaft_length": 23,
+   "key_width": 4,
+   "key_height": 4,
+   "key_over": 12.5,
+   "key_length": 16,
+   "key_end": 3.5,
+   "shaft_thread": 4,
+   "shaft_thread_depth": 10,
+   "frame": 123,
+   "body_length": 192,
+   "box_height": 115,
+   "box_width": 100,
+   "box_length": 100,
+   "box_from": 12,
+   "flange_round": 90,
+   "pilot": 60,
+   "pilot_height": 2.5,
+   "bolt_circle": 75,
+   "thread": 5,
+   "thread_depth": 8,
+   "model_kind": "generated"
+  },
+  "63 SP BRE B3": {
+   "shaft": 11,
+   "shaft_length": 23,
+   "key_width": 4,
+   "key_height": 4,
+   "key_over": 12.5,
+   "key_length": 16,
+   "key_end": 3.5,
+   "shaft_thread": 4,
+   "shaft_thread_depth": 10,
+   "frame": 123,
+   "body_length": 248,
+   "box_height": 123,
+   "box_width": 89,
+   "box_length": 134,
+   "box_from": 19,
+   "shaft_height": 63,
+   "foot_across": 100,
+   "foot_along": 80,
+   "foot_from_shaft": 40,
+   "foot_hole": 7,
+   "foot_width": 120,
+   "foot_pad": 21,
+   "foot_length": 105,
+   "foot_thickness": 9,
+   "model_kind": "generated"
+  },
+  "63 SP BRE B5": {
+   "shaft": 11,
+   "shaft_length": 23,
+   "key_width": 4,
+   "key_height": 4,
+   "key_over": 12.5,
+   "key_length": 16,
+   "key_end": 3.5,
+   "shaft_thread": 4,
+   "shaft_thread_depth": 10,
+   "frame": 123,
+   "body_length": 248,
+   "box_height": 123,
+   "box_width": 89,
+   "box_length": 134,
+   "box_from": 19,
+   "flange_round": 140,
+   "flange_thickness": 10,
+   "pilot": 95,
+   "pilot_height": 3,
+   "bolt_circle": 115,
+   "hole": 9,
+   "model_kind": "generated"
+  },
+  "63 SP BRE B14": {
+   "shaft": 11,
+   "shaft_length": 23,
+   "key_width": 4,
+   "key_height": 4,
+   "key_over": 12.5,
+   "key_length": 16,
+   "key_end": 3.5,
+   "shaft_thread": 4,
+   "shaft_thread_depth": 10,
+   "frame": 123,
+   "body_length": 248,
+   "box_height": 123,
+   "box_width": 89,
+   "box_length": 134,
+   "box_from": 19,
+   "flange_round": 90,
+   "pilot": 60,
+   "pilot_height": 2.5,
+   "bolt_circle": 75,
+   "thread": 5,
+   "thread_depth": 8,
+   "model_kind": "generated"
+  },
+  "71 SP B3": {
+   "shaft": 14,
+   "shaft_length": 30,
+   "key_width": 5,
+   "key_height": 5,
+   "key_over": 16,
+   "key_length": 20,
+   "key_end": 5,
+   "shaft_thread": 5,
+   "shaft_thread_depth": 12.5,
+   "frame": 138,
+   "body_length": 214,
+   "box_height": 124,
+   "box_width": 100,
+   "box_length": 100,
+   "box_from": 20,
+   "shaft_height": 71,
+   "foot_across": 112,
+   "foot_along": 90,
+   "foot_from_shaft": 45,
+   "foot_hole": 7,
+   "foot_width": 136,
+   "foot_pad": 24,
+   "foot_length": 108,
+   "foot_thickness": 10,
+   "model_kind": "generated"
+  },
+  "71 SP B5": {
+   "shaft": 14,
+   "shaft_length": 30,
+   "key_width": 5,
+   "key_height": 5,
+   "key_over": 16,
+   "key_length": 20,
+   "key_end": 5,
+   "shaft_thread": 5,
+   "shaft_thread_depth": 12.5,
+   "frame": 138,
+   "body_length": 214,
+   "box_height": 124,
+   "box_width": 100,
+   "box_length": 100,
+   "box_from": 20,
+   "flange_round": 160,
+   "flange_thickness": 10,
+   "pilot": 110,
+   "pilot_height": 3.5,
+   "bolt_circle": 130,
+   "hole": 9,
+   "model_kind": "generated"
+  },
+  "71 SP B14": {
+   "shaft": 14,
+   "shaft_length": 30,
+   "key_width": 5,
+   "key_height": 5,
+   "key_over": 16,
+   "key_length": 20,
+   "key_end": 5,
+   "shaft_thread": 5,
+   "shaft_thread_depth": 12.5,
+   "frame": 138,
+   "body_length": 214,
+   "box_height": 124,
+   "box_width": 100,
+   "box_length": 100,
+   "box_from": 20,
+   "flange_round": 105,
+   "pilot": 70,
+   "pilot_height": 2.5,
+   "bolt_circle": 85,
+   "thread": 6,
+   "thread_depth": 12,
+   "model_kind": "generated"
+  },
+  "71 SP BRE B3": {
+   "shaft": 14,
+   "shaft_length": 30,
+   "key_width": 5,
+   "key_height": 5,
+   "key_over": 16,
+   "key_length": 20,
+   "key_end": 5,
+   "shaft_thread": 5,
+   "shaft_thread_depth": 12.5,
+   "frame": 138,
+   "body_length": 272,
+   "box_height": 132,
+   "box_width": 89,
+   "box_length": 134,
+   "box_from": 27,
+   "shaft_height": 71,
+   "foot_across": 112,
+   "foot_along": 90,
+   "foot_from_shaft": 45,
+   "foot_hole": 7,
+   "foot_width": 136,
+   "foot_pad": 24,
+   "foot_length": 108,
+   "foot_thickness": 10,
+   "model_kind": "generated"
+  },
+  "71 SP BRE B5": {
+   "shaft": 14,
+   "shaft_length": 30,
+   "key_width": 5,
+   "key_height": 5,
+   "key_over": 16,
+   "key_length": 20,
+   "key_end": 5,
+   "shaft_thread": 5,
+   "shaft_thread_depth": 12.5,
+   "frame": 138,
+   "body_length": 272,
+   "box_height": 132,
+   "box_width": 89,
+   "box_length": 134,
+   "box_from": 27,
+   "flange_round": 160,
+   "flange_thickness": 10,
+   "pilot": 110,
+   "pilot_height": 3.5,
+   "bolt_circle": 130,
+   "hole": 9,
+   "model_kind": "generated"
+  },
+  "71 SP BRE B14": {
+   "shaft": 14,
+   "shaft_length": 30,
+   "key_width": 5,
+   "key_height": 5,
+   "key_over": 16,
+   "key_length": 20,
+   "key_end": 5,
+   "shaft_thread": 5,
+   "shaft_thread_depth": 12.5,
+   "frame": 138,
+   "body_length": 272,
+   "box_height": 132,
+   "box_width": 89,
+   "box_length": 134,
+   "box_from": 27,
+   "flange_round": 105,
+   "pilot": 70,
+   "pilot_height": 2.5,
+   "bolt_circle": 85,
+   "thread": 6,
+   "thread_depth": 12,
+   "model_kind": "generated"
+  },
+  "80 SP B3": {
+   "shaft": 19,
+   "shaft_length": 40,
+   "key_width": 6,
+   "key_height": 6,
+   "key_over": 21.5,
+   "key_length": 32,
+   "key_end": 4,
+   "shaft_thread": 6,
+   "shaft_thread_depth": 16,
+   "frame": 156,
+   "body_length": 236,
+   "box_height": 142,
+   "box_width": 114,
+   "box_length": 114,
+   "box_from": 22,
+   "shaft_height": 80,
+   "foot_across": 125,
+   "foot_along": 100,
+   "foot_from_shaft": 50,
+   "foot_hole": 10,
+   "foot_width": 160,
+   "foot_pad": 30,
+   "foot_length": 125,
+   "foot_thickness": 11,
+   "model_kind": "generated"
+  },
+  "80 SP B5": {
+   "shaft": 19,
+   "shaft_length": 40,
+   "key_width": 6,
+   "key_height": 6,
+   "key_over": 21.5,
+   "key_length": 32,
+   "key_end": 4,
+   "shaft_thread": 6,
+   "shaft_thread_depth": 16,
+   "frame": 156,
+   "body_length": 236,
+   "box_height": 142,
+   "box_width": 114,
+   "box_length": 114,
+   "box_from": 22,
+   "flange_round": 200,
+   "flange_thickness": 11,
+   "pilot": 130,
+   "pilot_height": 3.5,
+   "bolt_circle": 165,
+   "hole": 11,
+   "model_kind": "generated"
+  },
+  "80 SP B14": {
+   "shaft": 19,
+   "shaft_length": 40,
+   "key_width": 6,
+   "key_height": 6,
+   "key_over": 21.5,
+   "key_length": 32,
+   "key_end": 4,
+   "shaft_thread": 6,
+   "shaft_thread_depth": 16,
+   "frame": 156,
+   "body_length": 236,
+   "box_height": 142,
+   "box_width": 114,
+   "box_length": 114,
+   "box_from": 22,
+   "flange_round": 120,
+   "pilot": 80,
+   "pilot_height": 3,
+   "bolt_circle": 100,
+   "thread": 6,
+   "thread_depth": 12,
+   "model_kind": "generated"
+  },
+  "80 SP BRE B3": {
+   "shaft": 19,
+   "shaft_length": 40,
+   "key_width": 6,
+   "key_height": 6,
+   "key_over": 21.5,
+   "key_length": 32,
+   "key_end": 4,
+   "shaft_thread": 6,
+   "shaft_thread_depth": 16,
+   "frame": 156,
+   "body_length": 300,
+   "box_height": 142,
+   "box_width": 108,
+   "box_length": 153,
+   "box_from": 26,
+   "shaft_height": 80,
+   "foot_across": 125,
+   "foot_along": 100,
+   "foot_from_shaft": 50,
+   "foot_hole": 10,
+   "foot_width": 160,
+   "foot_pad": 30,
+   "foot_length": 125,
+   "foot_thickness": 11,
+   "model_kind": "generated"
+  },
+  "80 SP BRE B5": {
+   "shaft": 19,
+   "shaft_length": 40,
+   "key_width": 6,
+   "key_height": 6,
+   "key_over": 21.5,
+   "key_length": 32,
+   "key_end": 4,
+   "shaft_thread": 6,
+   "shaft_thread_depth": 16,
+   "frame": 156,
+   "body_length": 300,
+   "box_height": 142,
+   "box_width": 108,
+   "box_length": 153,
+   "box_from": 26,
+   "flange_round": 200,
+   "flange_thickness": 11,
+   "pilot": 130,
+   "pilot_height": 3.5,
+   "bolt_circle": 165,
+   "hole": 11,
+   "model_kind": "generated"
+  },
+  "80 SP BRE B14": {
+   "shaft": 19,
+   "shaft_length": 40,
+   "key_width": 6,
+   "key_height": 6,
+   "key_over": 21.5,
+   "key_length": 32,
+   "key_end": 4,
+   "shaft_thread": 6,
+   "shaft_thread_depth": 16,
+   "frame": 156,
+   "body_length": 300,
+   "box_height": 142,
+   "box_width": 108,
+   "box_length": 153,
+   "box_from": 26,
+   "flange_round": 120,
+   "pilot": 80,
+   "pilot_height": 3,
+   "bolt_circle": 100,
+   "thread": 6,
+   "thread_depth": 12,
+   "model_kind": "generated"
+  },
+  "90 SP B3": {
+   "shaft": 24,
+   "shaft_length": 50,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 27,
+   "key_length": 40,
+   "key_end": 5,
+   "shaft_thread": 8,
+   "shaft_thread_depth": 19,
+   "frame": 176,
+   "body_length": 276,
+   "box_height": 147,
+   "box_width": 114,
+   "box_length": 114,
+   "box_from": 26,
+   "shaft_height": 90,
+   "foot_across": 140,
+   "foot_along": 125,
+   "foot_from_shaft": 56,
+   "foot_hole": 10,
+   "foot_width": 174,
+   "foot_pad": 34,
+   "foot_length": 155,
+   "foot_thickness": 12,
+   "model_kind": "generated"
+  },
+  "90 SP B5": {
+   "shaft": 24,
+   "shaft_length": 50,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 27,
+   "key_length": 40,
+   "key_end": 5,
+   "shaft_thread": 8,
+   "shaft_thread_depth": 19,
+   "frame": 176,
+   "body_length": 276,
+   "box_height": 147,
+   "box_width": 114,
+   "box_length": 114,
+   "box_from": 26,
+   "flange_round": 200,
+   "flange_thickness": 11,
+   "pilot": 130,
+   "pilot_height": 3.5,
+   "bolt_circle": 165,
+   "hole": 11,
+   "model_kind": "generated"
+  },
+  "90 SP B14": {
+   "shaft": 24,
+   "shaft_length": 50,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 27,
+   "key_length": 40,
+   "key_end": 5,
+   "shaft_thread": 8,
+   "shaft_thread_depth": 19,
+   "frame": 176,
+   "body_length": 276,
+   "box_height": 147,
+   "box_width": 114,
+   "box_length": 114,
+   "box_from": 26,
+   "flange_round": 140,
+   "pilot": 95,
+   "pilot_height": 3,
+   "bolt_circle": 115,
+   "thread": 8,
+   "thread_depth": 15,
+   "model_kind": "generated"
+  },
+  "90 SP BRE B3": {
+   "shaft": 24,
+   "shaft_length": 50,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 27,
+   "key_length": 40,
+   "key_end": 5,
+   "shaft_thread": 8,
+   "shaft_thread_depth": 19,
+   "frame": 176,
+   "body_length": 351,
+   "box_height": 147,
+   "box_width": 108,
+   "box_length": 153,
+   "box_from": 30,
+   "shaft_height": 90,
+   "foot_across": 140,
+   "foot_along": 125,
+   "foot_from_shaft": 56,
+   "foot_hole": 10,
+   "foot_width": 174,
+   "foot_pad": 34,
+   "foot_length": 155,
+   "foot_thickness": 12,
+   "model_kind": "generated"
+  },
+  "90 SP BRE B5": {
+   "shaft": 24,
+   "shaft_length": 50,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 27,
+   "key_length": 40,
+   "key_end": 5,
+   "shaft_thread": 8,
+   "shaft_thread_depth": 19,
+   "frame": 176,
+   "body_length": 351,
+   "box_height": 147,
+   "box_width": 108,
+   "box_length": 153,
+   "box_from": 30,
+   "flange_round": 200,
+   "flange_thickness": 11,
+   "pilot": 130,
+   "pilot_height": 3.5,
+   "bolt_circle": 165,
+   "hole": 11,
+   "model_kind": "generated"
+  },
+  "90 SP BRE B14": {
+   "shaft": 24,
+   "shaft_length": 50,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 27,
+   "key_length": 40,
+   "key_end": 5,
+   "shaft_thread": 8,
+   "shaft_thread_depth": 19,
+   "frame": 176,
+   "body_length": 351,
+   "box_height": 147,
+   "box_width": 108,
+   "box_length": 153,
+   "box_from": 30,
+   "flange_round": 140,
+   "pilot": 95,
+   "pilot_height": 3,
+   "bolt_circle": 115,
+   "thread": 8,
+   "thread_depth": 15,
+   "model_kind": "generated"
+  },
+  "100 LP B3": {
+   "shaft": 28,
+   "shaft_length": 60,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 31,
+   "key_length": 50,
+   "key_end": 5,
+   "shaft_thread": 10,
+   "shaft_thread_depth": 22,
+   "frame": 194,
+   "body_length": 306,
+   "box_height": 170,
+   "box_width": 111,
+   "box_length": 112,
+   "box_from": 32,
+   "shaft_height": 100,
+   "foot_across": 160,
+   "foot_along": 140,
+   "foot_from_shaft": 63,
+   "foot_hole": 12,
+   "foot_width": 200,
+   "foot_pad": 40,
+   "foot_length": 175,
+   "foot_thickness": 18,
+   "model_kind": "generated"
+  },
+  "100 LP B5": {
+   "shaft": 28,
+   "shaft_length": 60,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 31,
+   "key_length": 50,
+   "key_end": 5,
+   "shaft_thread": 10,
+   "shaft_thread_depth": 22,
+   "frame": 194,
+   "body_length": 306,
+   "box_height": 170,
+   "box_width": 111,
+   "box_length": 112,
+   "box_from": 32,
+   "flange_round": 250,
+   "flange_thickness": 15,
+   "pilot": 180,
+   "pilot_height": 4,
+   "bolt_circle": 215,
+   "hole": 13.5,
+   "model_kind": "generated"
+  },
+  "100 LP B14": {
+   "shaft": 28,
+   "shaft_length": 60,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 31,
+   "key_length": 50,
+   "key_end": 5,
+   "shaft_thread": 10,
+   "shaft_thread_depth": 22,
+   "frame": 194,
+   "body_length": 306,
+   "box_height": 170,
+   "box_width": 111,
+   "box_length": 112,
+   "box_from": 32,
+   "flange_round": 160,
+   "pilot": 110,
+   "pilot_height": 4,
+   "bolt_circle": 130,
+   "thread": 8,
+   "thread_depth": 16,
+   "model_kind": "generated"
+  },
+  "100 LP BRE B3": {
+   "shaft": 28,
+   "shaft_length": 60,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 31,
+   "key_length": 50,
+   "key_end": 5,
+   "shaft_thread": 10,
+   "shaft_thread_depth": 22,
+   "frame": 194,
+   "body_length": 388,
+   "box_height": 170,
+   "box_width": 111,
+   "box_length": 165,
+   "box_from": 32,
+   "shaft_height": 100,
+   "foot_across": 160,
+   "foot_along": 140,
+   "foot_from_shaft": 63,
+   "foot_hole": 12,
+   "foot_width": 200,
+   "foot_pad": 40,
+   "foot_length": 175,
+   "foot_thickness": 18,
+   "model_kind": "generated"
+  },
+  "100 LP BRE B5": {
+   "shaft": 28,
+   "shaft_length": 60,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 31,
+   "key_length": 50,
+   "key_end": 5,
+   "shaft_thread": 10,
+   "shaft_thread_depth": 22,
+   "frame": 194,
+   "body_length": 388,
+   "box_height": 170,
+   "box_width": 111,
+   "box_length": 165,
+   "box_from": 32,
+   "flange_round": 250,
+   "flange_thickness": 15,
+   "pilot": 180,
+   "pilot_height": 4,
+   "bolt_circle": 215,
+   "hole": 13.5,
+   "model_kind": "generated"
+  },
+  "100 LP BRE B14": {
+   "shaft": 28,
+   "shaft_length": 60,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 31,
+   "key_length": 50,
+   "key_end": 5,
+   "shaft_thread": 10,
+   "shaft_thread_depth": 22,
+   "frame": 194,
+   "body_length": 388,
+   "box_height": 170,
+   "box_width": 111,
+   "box_length": 165,
+   "box_from": 32,
+   "flange_round": 160,
+   "pilot": 110,
+   "pilot_height": 4,
+   "bolt_circle": 130,
+   "thread": 8,
+   "thread_depth": 16,
+   "model_kind": "generated"
+  },
+  "112 MP B3": {
+   "shaft": 28,
+   "shaft_length": 60,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 31,
+   "key_length": 50,
+   "key_end": 5,
+   "shaft_thread": 10,
+   "shaft_thread_depth": 22,
+   "frame": 218,
+   "body_length": 351,
+   "box_height": 179,
+   "box_width": 114,
+   "box_length": 114,
+   "box_from": 35,
+   "shaft_height": 112,
+   "foot_across": 190,
+   "foot_along": 140,
+   "foot_from_shaft": 70,
+   "foot_hole": 12,
+   "foot_width": 224,
+   "foot_pad": 40,
+   "foot_length": 175,
+   "foot_thickness": 15,
+   "model_kind": "generated"
+  },
+  "112 MP B5": {
+   "shaft": 28,
+   "shaft_length": 60,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 31,
+   "key_length": 50,
+   "key_end": 5,
+   "shaft_thread": 10,
+   "shaft_thread_depth": 22,
+   "frame": 218,
+   "body_length": 351,
+   "box_height": 179,
+   "box_width": 114,
+   "box_length": 114,
+   "box_from": 35,
+   "flange_round": 250,
+   "flange_thickness": 15,
+   "pilot": 180,
+   "pilot_height": 4,
+   "bolt_circle": 215,
+   "hole": 13,
+   "model_kind": "generated"
+  },
+  "112 MP B14": {
+   "shaft": 28,
+   "shaft_length": 60,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 31,
+   "key_length": 50,
+   "key_end": 5,
+   "shaft_thread": 10,
+   "shaft_thread_depth": 22,
+   "frame": 218,
+   "body_length": 351,
+   "box_height": 179,
+   "box_width": 114,
+   "box_length": 114,
+   "box_from": 35,
+   "flange_round": 160,
+   "pilot": 110,
+   "pilot_height": 3.5,
+   "bolt_circle": 130,
+   "thread": 8,
+   "thread_depth": 12,
+   "model_kind": "generated"
+  },
+  "112 MP BRE B3": {
+   "shaft": 28,
+   "shaft_length": 60,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 31,
+   "key_length": 50,
+   "key_end": 5,
+   "shaft_thread": 10,
+   "shaft_thread_depth": 22,
+   "frame": 218,
+   "body_length": 445,
+   "box_height": 182,
+   "box_width": 108,
+   "box_length": 153,
+   "box_from": 39,
+   "shaft_height": 112,
+   "foot_across": 190,
+   "foot_along": 140,
+   "foot_from_shaft": 70,
+   "foot_hole": 12,
+   "foot_width": 224,
+   "foot_pad": 40,
+   "foot_length": 175,
+   "foot_thickness": 15,
+   "model_kind": "generated"
+  },
+  "112 MP BRE B5": {
+   "shaft": 28,
+   "shaft_length": 60,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 31,
+   "key_length": 50,
+   "key_end": 5,
+   "shaft_thread": 10,
+   "shaft_thread_depth": 22,
+   "frame": 218,
+   "body_length": 445,
+   "box_height": 182,
+   "box_width": 108,
+   "box_length": 153,
+   "box_from": 39,
+   "flange_round": 250,
+   "flange_thickness": 15,
+   "pilot": 180,
+   "pilot_height": 4,
+   "bolt_circle": 215,
+   "hole": 13,
+   "model_kind": "generated"
+  },
+  "112 MP BRE B14": {
+   "shaft": 28,
+   "shaft_length": 60,
+   "key_width": 8,
+   "key_height": 7,
+   "key_over": 31,
+   "key_length": 50,
+   "key_end": 5,
+   "shaft_thread": 10,
+   "shaft_thread_depth": 22,
+   "frame": 218,
+   "body_length": 445,
+   "box_height": 182,
+   "box_width": 108,
+   "box_length": 153,
+   "box_from": 39,
+   "flange_round": 160,
+   "pilot": 110,
+   "pilot_height": 3.5,
+   "bolt_circle": 130,
+   "thread": 8,
+   "thread_depth": 12,
+   "model_kind": "generated"
+  },
+  "132 SP B3": {
+   "shaft": 38,
+   "shaft_length": 80,
+   "key_width": 10,
+   "key_height": 8,
+   "key_over": 41,
+   "key_length": 70,
+   "key_end": 5,
+   "shaft_thread": 12,
+   "shaft_thread_depth": 28,
+   "frame": 258,
+   "body_length": 411,
+   "box_height": 204,
+   "box_width": 122,
+   "box_length": 122,
+   "box_from": 47,
+   "shaft_height": 132,
+   "foot_across": 216,
+   "foot_along": 178,
+   "foot_from_shaft": 89,
+   "foot_hole": 12,
+   "foot_width": 260,
+   "foot_pad": 58,
+   "foot_length": 218,
+   "foot_thickness": 18,
+   "model_kind": "generated"
+  },
+  "132 SP B5": {
+   "shaft": 38,
+   "shaft_length": 80,
+   "key_width": 10,
+   "key_height": 8,
+   "key_over": 41,
+   "key_length": 70,
+   "key_end": 5,
+   "shaft_thread": 12,
+   "shaft_thread_depth": 28,
+   "frame": 258,
+   "body_length": 411,
+   "box_height": 204,
+   "box_width": 122,
+   "box_length": 122,
+   "box_from": 47,
+   "flange_round": 300,
+   "flange_thickness": 20,
+   "pilot": 230,
+   "pilot_height": 4,
+   "bolt_circle": 265,
+   "hole": 13,
+   "model_kind": "generated"
+  },
+  "132 SP B14": {
+   "shaft": 38,
+   "shaft_length": 80,
+   "key_width": 10,
+   "key_height": 8,
+   "key_over": 41,
+   "key_length": 70,
+   "key_end": 5,
+   "shaft_thread": 12,
+   "shaft_thread_depth": 28,
+   "frame": 258,
+   "body_length": 411,
+   "box_height": 204,
+   "box_width": 122,
+   "box_length": 122,
+   "box_from": 47,
+   "flange_round": 200,
+   "pilot": 130,
+   "pilot_height": 3.5,
+   "bolt_circle": 165,
+   "thread": 10,
+   "thread_depth": 18,
+   "model_kind": "generated"
+  },
+  "132 SP BRE B3": {
+   "shaft": 38,
+   "shaft_length": 80,
+   "key_width": 10,
+   "key_height": 8,
+   "key_over": 41,
+   "key_length": 70,
+   "key_end": 5,
+   "shaft_thread": 12,
+   "shaft_thread_depth": 28,
+   "frame": 258,
+   "body_length": 518,
+   "box_height": 201,
+   "box_width": 139,
+   "box_length": 185,
+   "box_from": 40,
+   "shaft_height": 132,
+   "foot_across": 216,
+   "foot_along": 178,
+   "foot_from_shaft": 89,
+   "foot_hole": 12,
+   "foot_width": 260,
+   "foot_pad": 58,
+   "foot_length": 218,
+   "foot_thickness": 18,
+   "model_kind": "generated"
+  },
+  "132 SP BRE B5": {
+   "shaft": 38,
+   "shaft_length": 80,
+   "key_width": 10,
+   "key_height": 8,
+   "key_over": 41,
+   "key_length": 70,
+   "key_end": 5,
+   "shaft_thread": 12,
+   "shaft_thread_depth": 28,
+   "frame": 258,
+   "body_length": 518,
+   "box_height": 201,
+   "box_width": 139,
+   "box_length": 185,
+   "box_from": 40,
+   "flange_round": 300,
+   "flange_thickness": 20,
+   "pilot": 230,
+   "pilot_height": 4,
+   "bolt_circle": 265,
+   "hole": 13,
+   "model_kind": "generated"
+  },
+  "132 SP BRE B14": {
+   "shaft": 38,
+   "shaft_length": 80,
+   "key_width": 10,
+   "key_height": 8,
+   "key_over": 41,
+   "key_length": 70,
+   "key_end": 5,
+   "shaft_thread": 12,
+   "shaft_thread_depth": 28,
+   "frame": 258,
+   "body_length": 518,
+   "box_height": 201,
+   "box_width": 139,
+   "box_length": 185,
+   "box_from": 40,
+   "flange_round": 200,
+   "pilot": 130,
+   "pilot_height": 3.5,
+   "bolt_circle": 165,
+   "thread": 10,
+   "thread_depth": 18,
+   "model_kind": "generated"
+  },
+  "160 SP B3": {
+   "shaft": 42,
+   "shaft_length": 110,
+   "key_width": 12,
+   "key_height": 8,
+   "key_over": 45,
+   "key_length": 90,
+   "key_end": 10,
+   "shaft_thread": 16,
+   "shaft_thread_depth": 36,
+   "frame": 310,
+   "body_length": 492,
+   "box_height": 242,
+   "box_width": 186,
+   "box_length": 186,
+   "box_from": 52,
+   "shaft_height": 160,
+   "foot_across": 254,
+   "foot_along": 210,
+   "foot_from_shaft": 108,
+   "foot_hole": 14.5,
+   "foot_width": 318,
+   "foot_pad": 72,
+   "foot_length": 264,
+   "foot_thickness": 25,
+   "model_kind": "generated"
+  },
+  "160 SP B5": {
+   "shaft": 42,
+   "shaft_length": 110,
+   "key_width": 12,
+   "key_height": 8,
+   "key_over": 45,
+   "key_length": 90,
+   "key_end": 10,
+   "shaft_thread": 16,
+   "shaft_thread_depth": 36,
+   "frame": 310,
+   "body_length": 492,
+   "box_height": 242,
+   "box_width": 186,
+   "box_length": 186,
+   "box_from": 52,
+   "flange_round": 350,
+   "flange_thickness": 20,
+   "pilot": 250,
+   "pilot_height": 5,
+   "bolt_circle": 300,
+   "hole": 17.5,
+   "model_kind": "generated"
+  },
+  "160 SP BRE B3": {
+   "shaft": 42,
+   "shaft_length": 110,
+   "key_width": 12,
+   "key_height": 8,
+   "key_over": 45,
+   "key_length": 90,
+   "key_end": 10,
+   "shaft_thread": 16,
+   "shaft_thread_depth": 36,
+   "frame": 310,
+   "body_length": 627,
+   "box_height": 242,
+   "box_width": 186,
+   "box_length": 186,
+   "box_from": 52,
+   "shaft_height": 160,
+   "foot_across": 254,
+   "foot_along": 210,
+   "foot_from_shaft": 108,
+   "foot_hole": 14.5,
+   "foot_width": 318,
+   "foot_pad": 72,
+   "foot_length": 264,
+   "foot_thickness": 25,
+   "model_kind": "generated"
+  },
+  "160 SP BRE B5": {
+   "shaft": 42,
+   "shaft_length": 110,
+   "key_width": 12,
+   "key_height": 8,
+   "key_over": 45,
+   "key_length": 90,
+   "key_end": 10,
+   "shaft_thread": 16,
+   "shaft_thread_depth": 36,
+   "frame": 310,
+   "body_length": 627,
+   "box_height": 242,
+   "box_width": 186,
+   "box_length": 186,
+   "box_from": 52,
+   "flange_round": 350,
+   "flange_thickness": 20,
+   "pilot": 250,
+   "pilot_height": 5,
+   "bolt_circle": 300,
+   "hole": 17.5,
+   "model_kind": "generated"
+  },
+  "160 LP B3": {
+   "shaft": 42,
+   "shaft_length": 110,
+   "key_width": 12,
+   "key_height": 8,
+   "key_over": 45,
+   "key_length": 90,
+   "key_end": 10,
+   "shaft_thread": 16,
+   "shaft_thread_depth": 36,
+   "frame": 310,
+   "body_length": 536,
+   "box_height": 242,
+   "box_width": 186,
+   "box_length": 186,
+   "box_from": 52,
+   "shaft_height": 160,
+   "foot_across": 254,
+   "foot_along": 254,
+   "foot_from_shaft": 108,
+   "foot_hole": 14.5,
+   "foot_width": 318,
+   "foot_pad": 72,
+   "foot_length": 308,
+   "foot_thickness": 25,
+   "model_kind": "generated"
+  },
+  "160 LP B5": {
+   "shaft": 42,
+   "shaft_length": 110,
+   "key_width": 12,
+   "key_height": 8,
+   "key_over": 45,
+   "key_length": 90,
+   "key_end": 10,
+   "shaft_thread": 16,
+   "shaft_thread_depth": 36,
+   "frame": 310,
+   "body_length": 536,
+   "box_height": 242,
+   "box_width": 186,
+   "box_length": 186,
+   "box_from": 52,
+   "flange_round": 350,
+   "flange_thickness": 20,
+   "pilot": 250,
+   "pilot_height": 5,
+   "bolt_circle": 300,
+   "hole": 17.5,
+   "model_kind": "generated"
+  },
+  "160 LP BRE B3": {
+   "shaft": 42,
+   "shaft_length": 110,
+   "key_width": 12,
+   "key_height": 8,
+   "key_over": 45,
+   "key_length": 90,
+   "key_end": 10,
+   "shaft_thread": 16,
+   "shaft_thread_depth": 36,
+   "frame": 310,
+   "body_length": 671,
+   "box_height": 242,
+   "box_width": 186,
+   "box_length": 186,
+   "box_from": 52,
+   "shaft_height": 160,
+   "foot_across": 254,
+   "foot_along": 254,
+   "foot_from_shaft": 108,
+   "foot_hole": 14.5,
+   "foot_width": 318,
+   "foot_pad": 72,
+   "foot_length": 308,
+   "foot_thickness": 25,
+   "model_kind": "generated"
+  },
+  "160 LP BRE B5": {
+   "shaft": 42,
+   "shaft_length": 110,
+   "key_width": 12,
+   "key_height": 8,
+   "key_over": 45,
+   "key_length": 90,
+   "key_end": 10,
+   "shaft_thread": 16,
+   "shaft_thread_depth": 36,
+   "frame": 310,
+   "body_length": 671,
+   "box_height": 242,
+   "box_width": 186,
+   "box_length": 186,
+   "box_from": 52,
+   "flange_round": 350,
+   "flange_thickness": 20,
+   "pilot": 250,
+   "pilot_height": 5,
+   "bolt_circle": 300,
+   "hole": 17.5,
+   "model_kind": "generated"
+  },
+  "180 MP B3": {
+   "shaft": 48,
+   "shaft_length": 110,
+   "key_width": 14,
+   "key_height": 9,
+   "key_over": 51.5,
+   "key_length": 100,
+   "key_end": 5,
+   "shaft_thread": 16,
+   "shaft_thread_depth": 36,
+   "frame": 348,
+   "body_length": 616,
+   "box_height": 259,
+   "box_width": 186,
+   "box_length": 186,
+   "box_from": 54,
+   "shaft_height": 180,
+   "foot_across": 279,
+   "foot_along": 241,
+   "foot_from_shaft": 121,
+   "foot_hole": 14.5,
+   "foot_width": 340,
+   "foot_pad": 88.5,
+   "foot_length": 281,
+   "foot_thickness": 27,
+   "model_kind": "generated"
+  },
+  "180 MP B5": {
+   "shaft": 48,
+   "shaft_length": 110,
+   "key_width": 14,
+   "key_height": 9,
+   "key_over": 51.5,
+   "key_length": 100,
+   "key_end": 5,
+   "shaft_thread": 16,
+   "shaft_thread_depth": 36,
+   "frame": 348,
+   "body_length": 616,
+   "box_height": 259,
+   "box_width": 186,
+   "box_length": 186,
+   "box_from": 54,
+   "flange_round": 350,
+   "flange_thickness": 14,
+   "pilot": 250,
+   "pilot_height": 5,
+   "bolt_circle": 300,
+   "hole": 17.5,
+   "model_kind": "generated"
+  },
+  "180 MP BRE B3": {
+   "shaft": 48,
+   "shaft_length": 110,
+   "key_width": 14,
+   "key_height": 9,
+   "key_over": 51.5,
+   "key_length": 100,
+   "key_end": 5,
+   "shaft_thread": 16,
+   "shaft_thread_depth": 36,
+   "frame": 348,
+   "body_length": 741,
+   "box_height": 259,
+   "box_width": 186,
+   "box_length": 186,
+   "box_from": 54,
+   "shaft_height": 180,
+   "foot_across": 279,
+   "foot_along": 241,
+   "foot_from_shaft": 121,
+   "foot_hole": 14.5,
+   "foot_width": 340,
+   "foot_pad": 88.5,
+   "foot_length": 281,
+   "foot_thickness": 27,
+   "model_kind": "generated"
+  },
+  "180 MP BRE B5": {
+   "shaft": 48,
+   "shaft_length": 110,
+   "key_width": 14,
+   "key_height": 9,
+   "key_over": 51.5,
+   "key_length": 100,
+   "key_end": 5,
+   "shaft_thread": 16,
+   "shaft_thread_depth": 36,
+   "frame": 348,
+   "body_length": 741,
+   "box_height": 259,
+   "box_width": 186,
+   "box_length": 186,
+   "box_from": 54,
+   "flange_round": 350,
+   "flange_thickness": 14,
+   "pilot": 250,
+   "pilot_height": 5,
+   "bolt_circle": 300,
+   "hole": 17.5,
+   "model_kind": "generated"
+  },
+  "180 LP B3": {
+   "shaft": 48,
+   "shaft_length": 110,
+   "key_width": 14,
+   "key_height": 9,
+   "key_over": 51.5,
+   "key_length": 100,
+   "key_end": 5,
+   "shaft_thread": 16,
+   "shaft_thread_depth": 36,
+   "frame": 348,
+   "body_length": 616,
+   "box_height": 259,
+   "box_width": 186,
+   "box_length": 186,
+   "box_from": 54,
+   "shaft_height": 180,
+   "foot_across": 279,
+   "foot_along": 279,
+   "foot_from_shaft": 121,
+   "foot_hole": 14.5,
+   "foot_width": 340,
+   "foot_pad": 88.5,
+   "foot_length": 319,
+   "foot_thickness": 27,
+   "model_kind": "generated"
+  },
+  "180 LP BRE B3": {
+   "shaft": 48,
+   "shaft_length": 110,
+   "key_width": 14,
+   "key_height": 9,
+   "key_over": 51.5,
+   "key_length": 100,
+   "key_end": 5,
+   "shaft_thread": 16,
+   "shaft_thread_depth": 36,
+   "frame": 348,
+   "body_length": 741,
+   "box_height": 259,
+   "box_width": 186,
+   "box_length": 186,
+   "box_from": 54,
+   "shaft_height": 180,
+   "foot_across": 279,
+   "foot_along": 279,
+   "foot_from_shaft": 121,
+   "foot_hole": 14.5,
+   "foot_width": 340,
+   "foot_pad": 88.5,
+   "foot_length": 319,
+   "foot_thickness": 27,
+   "model_kind": "generated"
+  },
+  "225 SP B3": {
+   "shaft": 60,
+   "shaft_length": 140,
+   "key_width": 18,
+   "key_height": 11,
+   "key_over": 64,
+   "key_length": 125,
+   "key_end": 7.5,
+   "shaft_thread": 20,
+   "shaft_thread_depth": 42,
+   "frame": 443,
+   "body_length": 742,
+   "box_height": 347,
+   "box_width": 245,
+   "box_length": 245,
+   "box_from": 94,
+   "shaft_height": 225,
+   "foot_across": 356,
+   "foot_along": 286,
+   "foot_from_shaft": 149,
+   "foot_hole": 20,
+   "foot_width": 443,
+   "foot_pad": 79,
+   "foot_length": 359,
+   "foot_thickness": 20,
+   "model_kind": "generated"
+  },
+  "225 SP B5": {
+   "shaft": 60,
+   "shaft_length": 140,
+   "key_width": 18,
+   "key_height": 11,
+   "key_over": 64,
+   "key_length": 125,
+   "key_end": 7.5,
+   "shaft_thread": 20,
+   "shaft_thread_depth": 42,
+   "frame": 443,
+   "body_length": 742,
+   "box_height": 347,
+   "box_width": 245,
+   "box_length": 245,
+   "box_from": 94,
+   "flange_round": 450,
+   "flange_thickness": 20,
+   "pilot": 350,
+   "pilot_height": 5,
+   "bolt_circle": 400,
+   "hole": 17.5,
+   "model_kind": "generated"
+  },
+  "225 SP BRE B3": {
+   "shaft": 60,
+   "shaft_length": 140,
+   "key_width": 18,
+   "key_height": 11,
+   "key_over": 64,
+   "key_length": 125,
+   "key_end": 7.5,
+   "shaft_thread": 20,
+   "shaft_thread_depth": 42,
+   "frame": 443,
+   "body_length": 922,
+   "box_height": 347,
+   "box_width": 245,
+   "box_length": 245,
+   "box_from": 94,
+   "shaft_height": 225,
+   "foot_across": 356,
+   "foot_along": 286,
+   "foot_from_shaft": 149,
+   "foot_hole": 20,
+   "foot_width": 443,
+   "foot_pad": 79,
+   "foot_length": 359,
+   "foot_thickness": 20,
+   "model_kind": "generated"
+  },
+  "225 SP BRE B5": {
+   "shaft": 60,
+   "shaft_length": 140,
+   "key_width": 18,
+   "key_height": 11,
+   "key_over": 64,
+   "key_length": 125,
+   "key_end": 7.5,
+   "shaft_thread": 20,
+   "shaft_thread_depth": 42,
+   "frame": 443,
+   "body_length": 922,
+   "box_height": 347,
+   "box_width": 245,
+   "box_length": 245,
+   "box_from": 94,
+   "flange_round": 450,
+   "flange_thickness": 20,
+   "pilot": 350,
+   "pilot_height": 5,
+   "bolt_circle": 400,
+   "hole": 17.5,
+   "model_kind": "generated"
+  },
+  "225 MP B3": {
+   "shaft": 60,
+   "shaft_length": 140,
+   "key_width": 18,
+   "key_height": 11,
+   "key_over": 64,
+   "key_length": 125,
+   "key_end": 7.5,
+   "shaft_thread": 20,
+   "shaft_thread_depth": 42,
+   "frame": 443,
+   "body_length": 742,
+   "box_height": 347,
+   "box_width": 245,
+   "box_length": 245,
+   "box_from": 94,
+   "shaft_height": 225,
+   "foot_across": 356,
+   "foot_along": 311,
+   "foot_from_shaft": 149,
+   "foot_hole": 20,
+   "foot_width": 443,
+   "foot_pad": 79,
+   "foot_length": 359,
+   "foot_thickness": 20,
+   "model_kind": "generated"
+  },
+  "225 MP BRE B3": {
+   "shaft": 60,
+   "shaft_length": 140,
+   "key_width": 18,
+   "key_height": 11,
+   "key_over": 64,
+   "key_length": 125,
+   "key_end": 7.5,
+   "shaft_thread": 20,
+   "shaft_thread_depth": 42,
+   "frame": 443,
+   "body_length": 922,
+   "box_height": 347,
+   "box_width": 245,
+   "box_length": 245,
+   "box_from": 94,
+   "shaft_height": 225,
+   "foot_across": 356,
+   "foot_along": 311,
+   "foot_from_shaft": 149,
+   "foot_hole": 20,
+   "foot_width": 443,
+   "foot_pad": 79,
+   "foot_length": 359,
+   "foot_thickness": 20,
+   "model_kind": "generated"
+  }
+ },
  "motors": [
+  {
+   "name": "63 SP/4",
+   "type": "induction",
+   "power": 0.12,
+   "rated_torque": 0.84,
+   "peak_torque": 2.27,
+   "rated_speed": 1370,
+   "inertia": 0.00024,
+   "mass": 3.8,
+   "rated_current": 0.39,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "63 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "63 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "63 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "63 SP/4 BRE 5",
+   "type": "induction",
+   "power": 0.12,
+   "rated_torque": 0.84,
+   "peak_torque": 2.27,
+   "rated_speed": 1370,
+   "inertia": 0.000255,
+   "mass": 5.8,
+   "rated_current": 0.39,
+   "brake_torque": 5,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "63 SP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "63 SP BRE B5"
+    },
+    {
+     "name": "B14",
+     "size": "63 SP BRE B14"
+    }
+   ]
+  },
+  {
+   "name": "63 LP/4",
+   "type": "induction",
+   "power": 0.18,
+   "rated_torque": 1.24,
+   "peak_torque": 4.09,
+   "rated_speed": 1385,
+   "inertia": 0.00033,
+   "mass": 4.7,
+   "rated_current": 0.59,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "63 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "63 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "63 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "63 LP/4 BRE 5",
+   "type": "induction",
+   "power": 0.18,
+   "rated_torque": 1.24,
+   "peak_torque": 4.09,
+   "rated_speed": 1385,
+   "inertia": 0.000345,
+   "mass": 6.7,
+   "rated_current": 0.59,
+   "brake_torque": 5,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "63 SP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "63 SP BRE B5"
+    },
+    {
+     "name": "B14",
+     "size": "63 SP BRE B14"
+    }
+   ]
+  },
+  {
+   "name": "71 SP/4",
+   "type": "induction",
+   "power": 0.25,
+   "rated_torque": 1.69,
+   "peak_torque": 5.41,
+   "rated_speed": 1415,
+   "inertia": 0.00086,
+   "mass": 6.1,
+   "rated_current": 0.7,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "71 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "71 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "71 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "71 SP/4 BRE 5",
+   "type": "induction",
+   "power": 0.25,
+   "rated_torque": 1.69,
+   "peak_torque": 5.41,
+   "rated_speed": 1415,
+   "inertia": 0.000875,
+   "mass": 8.1,
+   "rated_current": 0.7,
+   "brake_torque": 5,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "71 SP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "71 SP BRE B5"
+    },
+    {
+     "name": "B14",
+     "size": "71 SP BRE B14"
+    }
+   ]
+  },
+  {
+   "name": "71 LP/4",
+   "type": "induction",
+   "power": 0.37,
+   "rated_torque": 2.51,
+   "peak_torque": 7.03,
+   "rated_speed": 1405,
+   "inertia": 0.0011,
+   "mass": 7.2,
+   "rated_current": 0.91,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "71 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "71 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "71 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "71 LP/4 BRE 5",
+   "type": "induction",
+   "power": 0.37,
+   "rated_torque": 2.51,
+   "peak_torque": 7.03,
+   "rated_speed": 1405,
+   "inertia": 0.001115,
+   "mass": 9.2,
+   "rated_current": 0.91,
+   "brake_torque": 5,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "71 SP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "71 SP BRE B5"
+    },
+    {
+     "name": "B14",
+     "size": "71 SP BRE B14"
+    }
+   ]
+  },
+  {
+   "name": "80 SP/4",
+   "type": "induction",
+   "power": 0.55,
+   "rated_torque": 3.7,
+   "peak_torque": 9.62,
+   "rated_speed": 1420,
+   "inertia": 0.00145,
+   "mass": 9.7,
+   "rated_current": 1.29,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "80 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "80 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "80 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "80 SP/4 BRE 10",
+   "type": "induction",
+   "power": 0.55,
+   "rated_torque": 3.7,
+   "peak_torque": 9.62,
+   "rated_speed": 1420,
+   "inertia": 0.001495,
+   "mass": 12.7,
+   "rated_current": 1.29,
+   "brake_torque": 10,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "80 SP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "80 SP BRE B5"
+    },
+    {
+     "name": "B14",
+     "size": "80 SP BRE B14"
+    }
+   ]
+  },
   {
    "name": "80 LP/4",
    "type": "induction",
@@ -18,54 +1841,41 @@
    "forms": [
     {
      "name": "B3",
-     "size": {
-      "frame": 156,
-      "body_length": 236,
-      "shaft_height": 80,
-      "foot_across": 125,
-      "foot_along": 100,
-      "foot_from_shaft": 50,
-      "foot_hole": 9,
-      "box_height": 142,
-      "foot_width": 160,
-      "foot_pad": 30,
-      "foot_length": 125,
-      "foot_thickness": 11,
-      "box_width": 114,
-      "box_length": 114,
-      "shaft": 19,
-      "shaft_length": 40,
-      "key_width": 6,
-      "key_height": 6,
-      "key_over": 21.5,
-      "shaft_thread": 6,
-      "shaft_thread_depth": 16
-     },
-     "model_kind": "generated"
+     "size": "80 SP B3"
     },
     {
      "name": "B5",
-     "size": {
-      "frame": 156,
-      "body_length": 236,
-      "flange_round": 200,
-      "pilot": 130,
-      "pilot_height": 3.5,
-      "bolt_circle": 165,
-      "hole": 11,
-      "box_height": 142,
-      "flange_thickness": 11,
-      "box_width": 114,
-      "box_length": 114,
-      "shaft": 19,
-      "shaft_length": 40,
-      "key_width": 6,
-      "key_height": 6,
-      "key_over": 21.5,
-      "shaft_thread": 6,
-      "shaft_thread_depth": 16
-     },
-     "model_kind": "generated"
+     "size": "80 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "80 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "80 LP/4 BRE 10",
+   "type": "induction",
+   "power": 0.75,
+   "rated_torque": 5.06,
+   "peak_torque": 15.18,
+   "rated_speed": 1415,
+   "inertia": 0.001945,
+   "mass": 13.2,
+   "rated_current": 1.79,
+   "brake_torque": 10,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "80 SP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "80 SP BRE B5"
+    },
+    {
+     "name": "B14",
+     "size": "80 SP BRE B14"
     }
    ]
   },
@@ -73,8 +1883,8 @@
    "name": "90 SP/4",
    "type": "induction",
    "power": 1.1,
-   "rated_torque": 7.33,
-   "peak_torque": 26.39,
+   "rated_torque": 7.35,
+   "peak_torque": 26.46,
    "rated_speed": 1430,
    "inertia": 0.0034,
    "mass": 15.1,
@@ -82,54 +1892,41 @@
    "forms": [
     {
      "name": "B3",
-     "size": {
-      "frame": 176,
-      "body_length": 251,
-      "shaft_height": 90,
-      "foot_across": 140,
-      "foot_along": 100,
-      "foot_from_shaft": 56,
-      "foot_hole": 9,
-      "box_height": 147,
-      "foot_width": 174,
-      "foot_pad": 34,
-      "foot_length": 130,
-      "foot_thickness": 12,
-      "box_width": 114,
-      "box_length": 114,
-      "shaft": 24,
-      "shaft_length": 50,
-      "key_width": 8,
-      "key_height": 7,
-      "key_over": 27,
-      "shaft_thread": 8,
-      "shaft_thread_depth": 19
-     },
-     "model_kind": "generated"
+     "size": "90 SP B3"
     },
     {
      "name": "B5",
-     "size": {
-      "frame": 176,
-      "body_length": 276,
-      "flange_round": 200,
-      "pilot": 130,
-      "pilot_height": 3.5,
-      "bolt_circle": 165,
-      "hole": 11,
-      "box_height": 147,
-      "flange_thickness": 11,
-      "box_width": 114,
-      "box_length": 114,
-      "shaft": 24,
-      "shaft_length": 50,
-      "key_width": 8,
-      "key_height": 7,
-      "key_over": 27,
-      "shaft_thread": 8,
-      "shaft_thread_depth": 19
-     },
-     "model_kind": "generated"
+     "size": "90 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "90 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "90 SP/4 BRE 20",
+   "type": "induction",
+   "power": 1.1,
+   "rated_torque": 7.35,
+   "peak_torque": 26.46,
+   "rated_speed": 1430,
+   "inertia": 0.003573,
+   "mass": 20.6,
+   "rated_current": 2.38,
+   "brake_torque": 20,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "90 SP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "90 SP BRE B5"
+    },
+    {
+     "name": "B14",
+     "size": "90 SP BRE B14"
     }
    ]
   },
@@ -141,58 +1938,46 @@
    "peak_torque": 33.33,
    "rated_speed": 1415,
    "inertia": 0.0039,
-   "mass": 16.7,
+   "mass": 16.8,
    "rated_current": 3.23,
    "forms": [
     {
      "name": "B3",
-     "size": {
-      "frame": 176,
-      "body_length": 276,
-      "shaft_height": 90,
-      "foot_across": 140,
-      "foot_along": 125,
-      "foot_from_shaft": 56,
-      "foot_hole": 9,
-      "box_height": 147,
-      "foot_width": 174,
-      "foot_pad": 34,
-      "foot_thickness": 12,
-      "box_width": 114,
-      "box_length": 114,
-      "shaft": 24,
-      "shaft_length": 50,
-      "key_width": 8,
-      "key_height": 7,
-      "key_over": 27,
-      "shaft_thread": 8,
-      "shaft_thread_depth": 19
-     },
-     "model_kind": "generated"
+     "size": "90 SP B3"
     },
     {
      "name": "B5",
-     "size": {
-      "frame": 176,
-      "body_length": 276,
-      "flange_round": 200,
-      "pilot": 130,
-      "pilot_height": 3.5,
-      "bolt_circle": 165,
-      "hole": 11,
-      "box_height": 147,
-      "flange_thickness": 11,
-      "box_width": 114,
-      "box_length": 114,
-      "shaft": 24,
-      "shaft_length": 50,
-      "key_width": 8,
-      "key_height": 7,
-      "key_over": 27,
-      "shaft_thread": 8,
-      "shaft_thread_depth": 19
-     },
-     "model_kind": "generated"
+     "size": "90 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "90 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "90 LP/4 BRE 20",
+   "type": "induction",
+   "power": 1.5,
+   "rated_torque": 10.1,
+   "peak_torque": 33.33,
+   "rated_speed": 1415,
+   "inertia": 0.004073,
+   "mass": 22.3,
+   "rated_current": 3.23,
+   "brake_torque": 20,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "90 SP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "90 SP BRE B5"
+    },
+    {
+     "name": "B14",
+     "size": "90 SP BRE B14"
     }
    ]
   },
@@ -200,63 +1985,50 @@
    "name": "100 LP/4",
    "type": "induction",
    "power": 2.2,
-   "rated_torque": 14.3,
-   "peak_torque": 37.18,
-   "rated_speed": 1465,
-   "inertia": 0.0081,
-   "mass": 28,
-   "rated_current": 4.27,
+   "rated_torque": 14.4,
+   "peak_torque": 51.84,
+   "rated_speed": 1460,
+   "inertia": 0.0074,
+   "mass": 24.5,
+   "rated_current": 4.68,
    "forms": [
     {
      "name": "B3",
-     "size": {
-      "frame": 194,
-      "body_length": 306,
-      "shaft_height": 100,
-      "foot_across": 160,
-      "foot_along": 140,
-      "foot_from_shaft": 63,
-      "foot_hole": 12,
-      "box_height": 169,
-      "foot_width": 192,
-      "foot_pad": 37,
-      "foot_length": 175,
-      "foot_thickness": 15,
-      "box_width": 114,
-      "box_length": 114,
-      "shaft": 28,
-      "shaft_length": 60,
-      "key_width": 8,
-      "key_height": 7,
-      "key_over": 31,
-      "shaft_thread": 10,
-      "shaft_thread_depth": 22
-     },
-     "model_kind": "generated"
+     "size": "100 LP B3"
     },
     {
      "name": "B5",
-     "size": {
-      "frame": 194,
-      "body_length": 306,
-      "flange_round": 250,
-      "pilot": 180,
-      "pilot_height": 4,
-      "bolt_circle": 215,
-      "hole": 13.5,
-      "box_height": 169,
-      "flange_thickness": 15,
-      "box_width": 114,
-      "box_length": 114,
-      "shaft": 28,
-      "shaft_length": 60,
-      "key_width": 8,
-      "key_height": 7,
-      "key_over": 31,
-      "shaft_thread": 10,
-      "shaft_thread_depth": 22
-     },
-     "model_kind": "generated"
+     "size": "100 LP B5"
+    },
+    {
+     "name": "B14",
+     "size": "100 LP B14"
+    }
+   ]
+  },
+  {
+   "name": "100 LP/4 BRE 40",
+   "type": "induction",
+   "power": 2.2,
+   "rated_torque": 14.4,
+   "peak_torque": 51.84,
+   "rated_speed": 1460,
+   "inertia": 0.00785,
+   "mass": 31.5,
+   "rated_current": 4.68,
+   "brake_torque": 40,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "100 LP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "100 LP BRE B5"
+    },
+    {
+     "name": "B14",
+     "size": "100 LP BRE B14"
     }
    ]
   },
@@ -264,63 +2036,50 @@
    "name": "100 AP/4",
    "type": "induction",
    "power": 3,
-   "rated_torque": 19.7,
-   "peak_torque": 47.28,
-   "rated_speed": 1460,
-   "inertia": 0.0081,
-   "mass": 28,
-   "rated_current": 6.05,
+   "rated_torque": 19.8,
+   "peak_torque": 63.36,
+   "rated_speed": 1450,
+   "inertia": 0.0086,
+   "mass": 27.4,
+   "rated_current": 6.26,
    "forms": [
     {
      "name": "B3",
-     "size": {
-      "frame": 194,
-      "body_length": 306,
-      "shaft_height": 100,
-      "foot_across": 160,
-      "foot_along": 140,
-      "foot_from_shaft": 63,
-      "foot_hole": 12,
-      "box_height": 169,
-      "foot_width": 192,
-      "foot_pad": 37,
-      "foot_length": 175,
-      "foot_thickness": 15,
-      "box_width": 114,
-      "box_length": 114,
-      "shaft": 28,
-      "shaft_length": 60,
-      "key_width": 8,
-      "key_height": 7,
-      "key_over": 31,
-      "shaft_thread": 10,
-      "shaft_thread_depth": 22
-     },
-     "model_kind": "generated"
+     "size": "100 LP B3"
     },
     {
      "name": "B5",
-     "size": {
-      "frame": 194,
-      "body_length": 306,
-      "flange_round": 250,
-      "pilot": 180,
-      "pilot_height": 4,
-      "bolt_circle": 215,
-      "hole": 13.5,
-      "box_height": 169,
-      "flange_thickness": 15,
-      "box_width": 114,
-      "box_length": 114,
-      "shaft": 28,
-      "shaft_length": 60,
-      "key_width": 8,
-      "key_height": 7,
-      "key_over": 31,
-      "shaft_thread": 10,
-      "shaft_thread_depth": 22
-     },
-     "model_kind": "generated"
+     "size": "100 LP B5"
+    },
+    {
+     "name": "B14",
+     "size": "100 LP B14"
+    }
+   ]
+  },
+  {
+   "name": "100 AP/4 BRE 40",
+   "type": "induction",
+   "power": 3,
+   "rated_torque": 19.8,
+   "peak_torque": 63.36,
+   "rated_speed": 1450,
+   "inertia": 0.00905,
+   "mass": 34.4,
+   "rated_current": 6.26,
+   "brake_torque": 40,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "100 LP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "100 LP BRE B5"
+    },
+    {
+     "name": "B14",
+     "size": "100 LP BRE B14"
     }
    ]
   },
@@ -329,62 +2088,49 @@
    "type": "induction",
    "power": 4,
    "rated_torque": 26.5,
-   "peak_torque": 90.1,
+   "peak_torque": 87.45,
    "rated_speed": 1440,
    "inertia": 0.014,
    "mass": 35.5,
-   "rated_current": 7.82,
+   "rated_current": 7.85,
    "forms": [
     {
      "name": "B3",
-     "size": {
-      "frame": 218,
-      "body_length": 351,
-      "shaft_height": 112,
-      "foot_across": 190,
-      "foot_along": 140,
-      "foot_from_shaft": 70,
-      "foot_hole": 12,
-      "box_height": 179,
-      "foot_width": 224,
-      "foot_pad": 40,
-      "foot_length": 175,
-      "foot_thickness": 15,
-      "box_width": 114,
-      "box_length": 114,
-      "shaft": 28,
-      "shaft_length": 60,
-      "key_width": 8,
-      "key_height": 7,
-      "key_over": 31,
-      "shaft_thread": 10,
-      "shaft_thread_depth": 22
-     },
-     "model_kind": "generated"
+     "size": "112 MP B3"
     },
     {
      "name": "B5",
-     "size": {
-      "frame": 218,
-      "body_length": 351,
-      "flange_round": 250,
-      "pilot": 180,
-      "pilot_height": 4,
-      "bolt_circle": 215,
-      "hole": 13,
-      "box_height": 179,
-      "flange_thickness": 15,
-      "box_width": 114,
-      "box_length": 114,
-      "shaft": 28,
-      "shaft_length": 60,
-      "key_width": 8,
-      "key_height": 7,
-      "key_over": 31,
-      "shaft_thread": 10,
-      "shaft_thread_depth": 22
-     },
-     "model_kind": "generated"
+     "size": "112 MP B5"
+    },
+    {
+     "name": "B14",
+     "size": "112 MP B14"
+    }
+   ]
+  },
+  {
+   "name": "112 MP/4 BRE 60",
+   "type": "induction",
+   "power": 4,
+   "rated_torque": 26.5,
+   "peak_torque": 87.45,
+   "rated_speed": 1440,
+   "inertia": 0.01486,
+   "mass": 45.5,
+   "rated_current": 7.85,
+   "brake_torque": 60,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "112 MP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "112 MP BRE B5"
+    },
+    {
+     "name": "B14",
+     "size": "112 MP BRE B14"
     }
    ]
   },
@@ -392,8 +2138,8 @@
    "name": "132 SP/4",
    "type": "induction",
    "power": 5.5,
-   "rated_torque": 35.9,
-   "peak_torque": 132.83,
+   "rated_torque": 35.8,
+   "peak_torque": 139.62,
    "rated_speed": 1465,
    "inertia": 0.032,
    "mass": 55,
@@ -401,53 +2147,41 @@
    "forms": [
     {
      "name": "B3",
-     "size": {
-      "frame": 258,
-      "body_length": 373,
-      "shaft_height": 132,
-      "foot_across": 216,
-      "foot_along": 140,
-      "foot_from_shaft": 89,
-      "foot_hole": 12,
-      "box_height": 204,
-      "foot_width": 260,
-      "foot_pad": 58,
-      "foot_length": 180,
-      "box_width": 122,
-      "box_length": 122,
-      "shaft": 38,
-      "shaft_length": 80,
-      "key_width": 10,
-      "key_height": 8,
-      "key_over": 41,
-      "shaft_thread": 12,
-      "shaft_thread_depth": 28
-     },
-     "model_kind": "generated"
+     "size": "132 SP B3"
     },
     {
      "name": "B5",
-     "size": {
-      "frame": 258,
-      "body_length": 411,
-      "flange_round": 300,
-      "pilot": 230,
-      "pilot_height": 4,
-      "bolt_circle": 265,
-      "hole": 13,
-      "box_height": 204,
-      "flange_thickness": 20,
-      "box_width": 122,
-      "box_length": 122,
-      "shaft": 38,
-      "shaft_length": 80,
-      "key_width": 10,
-      "key_height": 8,
-      "key_over": 41,
-      "shaft_thread": 12,
-      "shaft_thread_depth": 28
-     },
-     "model_kind": "generated"
+     "size": "132 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "132 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "132 SP/4 BRE 60",
+   "type": "induction",
+   "power": 5.5,
+   "rated_torque": 35.8,
+   "peak_torque": 139.62,
+   "rated_speed": 1465,
+   "inertia": 0.03286,
+   "mass": 65,
+   "rated_current": 10.9,
+   "brake_torque": 60,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "132 SP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "132 SP BRE B5"
+    },
+    {
+     "name": "B14",
+     "size": "132 SP BRE B14"
     }
    ]
   },
@@ -455,61 +2189,93 @@
    "name": "132 MP/4",
    "type": "induction",
    "power": 7.5,
-   "rated_torque": 49.1,
-   "peak_torque": 191.49,
+   "rated_torque": 49,
+   "peak_torque": 191.1,
    "rated_speed": 1460,
    "inertia": 0.035,
    "mass": 62,
-   "rated_current": 15.0,
+   "rated_current": 15.7,
    "forms": [
     {
      "name": "B3",
-     "size": {
-      "frame": 258,
-      "body_length": 411,
-      "shaft_height": 132,
-      "foot_across": 216,
-      "foot_along": 178,
-      "foot_from_shaft": 89,
-      "foot_hole": 12,
-      "box_height": 204,
-      "foot_width": 260,
-      "foot_pad": 58,
-      "box_width": 122,
-      "box_length": 122,
-      "shaft": 38,
-      "shaft_length": 80,
-      "key_width": 10,
-      "key_height": 8,
-      "key_over": 41,
-      "shaft_thread": 12,
-      "shaft_thread_depth": 28
-     },
-     "model_kind": "generated"
+     "size": "132 SP B3"
     },
     {
      "name": "B5",
-     "size": {
-      "frame": 258,
-      "body_length": 411,
-      "flange_round": 300,
-      "pilot": 230,
-      "pilot_height": 4,
-      "bolt_circle": 265,
-      "hole": 13,
-      "box_height": 204,
-      "flange_thickness": 20,
-      "box_width": 122,
-      "box_length": 122,
-      "shaft": 38,
-      "shaft_length": 80,
-      "key_width": 10,
-      "key_height": 8,
-      "key_over": 41,
-      "shaft_thread": 12,
-      "shaft_thread_depth": 28
-     },
-     "model_kind": "generated"
+     "size": "132 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "132 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "132 MP/4 BRE 100",
+   "type": "induction",
+   "power": 7.5,
+   "rated_torque": 49,
+   "peak_torque": 191.1,
+   "rated_speed": 1460,
+   "inertia": 0.03622,
+   "mass": 76,
+   "rated_current": 15.7,
+   "brake_torque": 100,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "132 SP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "132 SP BRE B5"
+    },
+    {
+     "name": "B14",
+     "size": "132 SP BRE B14"
+    }
+   ]
+  },
+  {
+   "name": "160 SP/4",
+   "type": "induction",
+   "power": 9.2,
+   "rated_torque": 59.8,
+   "peak_torque": 173.42,
+   "rated_speed": 1470,
+   "inertia": 0.067,
+   "mass": 93,
+   "rated_current": 16.7,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "160 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "160 SP B5"
+    }
+   ]
+  },
+  {
+   "name": "160 SP/4 BRE 150",
+   "type": "induction",
+   "power": 9.2,
+   "rated_torque": 59.8,
+   "peak_torque": 173.42,
+   "rated_speed": 1470,
+   "inertia": 0.06985,
+   "mass": 112,
+   "rated_current": 16.7,
+   "brake_torque": 150,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "160 SP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "160 SP BRE B5"
     }
    ]
   },
@@ -517,8 +2283,8 @@
    "name": "160 MP/4",
    "type": "induction",
    "power": 11,
-   "rated_torque": 71.8,
-   "peak_torque": 208.22,
+   "rated_torque": 71.7,
+   "peak_torque": 207.93,
    "rated_speed": 1465,
    "inertia": 0.067,
    "mass": 93,
@@ -526,52 +2292,33 @@
    "forms": [
     {
      "name": "B3",
-     "size": {
-      "frame": 310,
-      "body_length": 492,
-      "shaft_height": 160,
-      "foot_across": 254,
-      "foot_along": 210,
-      "foot_from_shaft": 108,
-      "foot_hole": 14.5,
-      "box_height": 242,
-      "foot_width": 318,
-      "foot_pad": 72,
-      "box_width": 186,
-      "box_length": 186,
-      "shaft": 42,
-      "shaft_length": 110,
-      "key_width": 12,
-      "key_height": 8,
-      "key_over": 45,
-      "shaft_thread": 16,
-      "shaft_thread_depth": 36
-     },
-     "model_kind": "generated"
+     "size": "160 SP B3"
     },
     {
      "name": "B5",
-     "size": {
-      "frame": 310,
-      "body_length": 492,
-      "flange_round": 350,
-      "pilot": 250,
-      "pilot_height": 5,
-      "bolt_circle": 300,
-      "hole": 17.5,
-      "box_height": 242,
-      "flange_thickness": 20,
-      "box_width": 186,
-      "box_length": 186,
-      "shaft": 42,
-      "shaft_length": 110,
-      "key_width": 12,
-      "key_height": 8,
-      "key_over": 45,
-      "shaft_thread": 16,
-      "shaft_thread_depth": 36
-     },
-     "model_kind": "generated"
+     "size": "160 SP B5"
+    }
+   ]
+  },
+  {
+   "name": "160 MP/4 BRE 150",
+   "type": "induction",
+   "power": 11,
+   "rated_torque": 71.7,
+   "peak_torque": 207.93,
+   "rated_speed": 1465,
+   "inertia": 0.06985,
+   "mass": 112,
+   "rated_current": 20.5,
+   "brake_torque": 150,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "160 SP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "160 SP BRE B5"
     }
    ]
   },
@@ -579,8 +2326,8 @@
    "name": "160 LP/4",
    "type": "induction",
    "power": 15,
-   "rated_torque": 98.0,
-   "peak_torque": 372.4,
+   "rated_torque": 97.8,
+   "peak_torque": 371.64,
    "rated_speed": 1465,
    "inertia": 0.092,
    "mass": 122,
@@ -588,52 +2335,33 @@
    "forms": [
     {
      "name": "B3",
-     "size": {
-      "frame": 310,
-      "body_length": 536,
-      "shaft_height": 160,
-      "foot_across": 254,
-      "foot_along": 254,
-      "foot_from_shaft": 108,
-      "foot_hole": 14.5,
-      "box_height": 242,
-      "foot_width": 318,
-      "foot_pad": 72,
-      "box_width": 186,
-      "box_length": 186,
-      "shaft": 42,
-      "shaft_length": 110,
-      "key_width": 12,
-      "key_height": 8,
-      "key_over": 45,
-      "shaft_thread": 16,
-      "shaft_thread_depth": 36
-     },
-     "model_kind": "generated"
+     "size": "160 LP B3"
     },
     {
      "name": "B5",
-     "size": {
-      "frame": 310,
-      "body_length": 536,
-      "flange_round": 350,
-      "pilot": 250,
-      "pilot_height": 5,
-      "bolt_circle": 300,
-      "hole": 17.5,
-      "box_height": 242,
-      "flange_thickness": 20,
-      "box_width": 186,
-      "box_length": 186,
-      "shaft": 42,
-      "shaft_length": 110,
-      "key_width": 12,
-      "key_height": 8,
-      "key_over": 45,
-      "shaft_thread": 16,
-      "shaft_thread_depth": 36
-     },
-     "model_kind": "generated"
+     "size": "160 LP B5"
+    }
+   ]
+  },
+  {
+   "name": "160 LP/4 BRE 250",
+   "type": "induction",
+   "power": 15,
+   "rated_torque": 97.8,
+   "peak_torque": 371.64,
+   "rated_speed": 1465,
+   "inertia": 0.09918,
+   "mass": 149,
+   "rated_current": 27.9,
+   "brake_torque": 250,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "160 LP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "160 LP BRE B5"
     }
    ]
   },
@@ -642,60 +2370,41 @@
    "type": "induction",
    "power": 18.5,
    "rated_torque": 119,
-   "peak_torque": 345.1,
+   "peak_torque": 404.6,
    "rated_speed": 1480,
    "inertia": 0.16,
    "mass": 155,
-   "rated_current": 34.0,
+   "rated_current": 34,
    "forms": [
     {
      "name": "B3",
-     "size": {
-      "frame": 348,
-      "body_length": 614,
-      "shaft_height": 180,
-      "foot_across": 279,
-      "foot_along": 241,
-      "foot_from_shaft": 121,
-      "foot_hole": 14.5,
-      "box_height": 259,
-      "foot_width": 340,
-      "foot_thickness": 27,
-      "box_width": 186,
-      "box_length": 186,
-      "shaft": 48,
-      "shaft_length": 110,
-      "key_width": 14,
-      "key_height": 9,
-      "key_over": 51.5,
-      "shaft_thread": 16,
-      "shaft_thread_depth": 36
-     },
-     "model_kind": "generated"
+     "size": "180 MP B3"
     },
     {
      "name": "B5",
-     "size": {
-      "frame": 348,
-      "body_length": 614,
-      "flange_round": 350,
-      "pilot": 250,
-      "pilot_height": 5,
-      "bolt_circle": 300,
-      "hole": 17.5,
-      "box_height": 259,
-      "flange_thickness": 14,
-      "box_width": 186,
-      "box_length": 186,
-      "shaft": 48,
-      "shaft_length": 110,
-      "key_width": 14,
-      "key_height": 9,
-      "key_over": 51.5,
-      "shaft_thread": 16,
-      "shaft_thread_depth": 36
-     },
-     "model_kind": "generated"
+     "size": "180 MP B5"
+    }
+   ]
+  },
+  {
+   "name": "180 MP/4 BRE 250",
+   "type": "induction",
+   "power": 18.5,
+   "rated_torque": 119,
+   "peak_torque": 404.6,
+   "rated_speed": 1480,
+   "inertia": 0.1672,
+   "mass": 182,
+   "rated_current": 34,
+   "brake_torque": 250,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "180 MP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "180 MP BRE B5"
     }
    ]
   },
@@ -703,8 +2412,8 @@
    "name": "180 LP/4",
    "type": "induction",
    "power": 22,
-   "rated_torque": 143,
-   "peak_torque": 400.4,
+   "rated_torque": 142,
+   "peak_torque": 397.6,
    "rated_speed": 1475,
    "inertia": 0.16,
    "mass": 155,
@@ -712,53 +2421,674 @@
    "forms": [
     {
      "name": "B3",
-     "size": {
-      "frame": 348,
-      "body_length": 614,
-      "shaft_height": 180,
-      "foot_across": 279,
-      "foot_along": 279,
-      "foot_from_shaft": 121,
-      "foot_hole": 14.5,
-      "box_height": 259,
-      "foot_width": 340,
-      "foot_length": 319,
-      "foot_thickness": 27,
-      "box_width": 186,
-      "box_length": 186,
-      "shaft": 48,
-      "shaft_length": 110,
-      "key_width": 14,
-      "key_height": 9,
-      "key_over": 51.5,
-      "shaft_thread": 16,
-      "shaft_thread_depth": 36
-     },
-     "model_kind": "generated"
+     "size": "180 LP B3"
     },
     {
      "name": "B5",
-     "size": {
-      "frame": 348,
-      "body_length": 614,
-      "flange_round": 350,
-      "pilot": 250,
-      "pilot_height": 5,
-      "bolt_circle": 300,
-      "hole": 17.5,
-      "box_height": 259,
-      "flange_thickness": 14,
-      "box_width": 186,
-      "box_length": 186,
-      "shaft": 48,
-      "shaft_length": 110,
-      "key_width": 14,
-      "key_height": 9,
-      "key_over": 51.5,
-      "shaft_thread": 16,
-      "shaft_thread_depth": 36
-     },
-     "model_kind": "generated"
+     "size": "180 MP B5"
+    }
+   ]
+  },
+  {
+   "name": "180 LP/4 BRE 250",
+   "type": "induction",
+   "power": 22,
+   "rated_torque": 142,
+   "peak_torque": 397.6,
+   "rated_speed": 1475,
+   "inertia": 0.1672,
+   "mass": 182,
+   "rated_current": 39.3,
+   "brake_torque": 250,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "180 LP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "180 MP BRE B5"
+    }
+   ]
+  },
+  {
+   "name": "225 RP/4",
+   "type": "induction",
+   "power": 30,
+   "rated_torque": 193,
+   "peak_torque": 579,
+   "rated_speed": 1485,
+   "inertia": 0.49,
+   "mass": 315,
+   "rated_current": 56.2
+  },
+  {
+   "name": "225 SP/4",
+   "type": "induction",
+   "power": 37,
+   "rated_torque": 238,
+   "peak_torque": 690.2,
+   "rated_speed": 1485,
+   "inertia": 0.54,
+   "mass": 330,
+   "rated_current": 68.2,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "225 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "225 SP B5"
+    }
+   ]
+  },
+  {
+   "name": "225 SP/4 BRE 400",
+   "type": "induction",
+   "power": 37,
+   "rated_torque": 238,
+   "peak_torque": 690.2,
+   "rated_speed": 1485,
+   "inertia": 0.5615,
+   "mass": 369,
+   "rated_current": 68.2,
+   "brake_torque": 400,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "225 SP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "225 SP BRE B5"
+    }
+   ]
+  },
+  {
+   "name": "225 MP/4",
+   "type": "induction",
+   "power": 45,
+   "rated_torque": 289,
+   "peak_torque": 867,
+   "rated_speed": 1485,
+   "inertia": 0.67,
+   "mass": 365,
+   "rated_current": 81.7,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "225 MP B3"
+    },
+    {
+     "name": "B5",
+     "size": "225 SP B5"
+    }
+   ]
+  },
+  {
+   "name": "225 MP/4 BRE 800",
+   "type": "induction",
+   "power": 45,
+   "rated_torque": 289,
+   "peak_torque": 867,
+   "rated_speed": 1485,
+   "inertia": 0.712,
+   "mass": 427,
+   "rated_current": 81.7,
+   "brake_torque": 800,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "225 MP BRE B3"
+    },
+    {
+     "name": "B5",
+     "size": "225 SP BRE B5"
+    }
+   ]
+  },
+  {
+   "name": "250 WP/4",
+   "type": "induction",
+   "power": 55,
+   "rated_torque": 355,
+   "peak_torque": 923,
+   "rated_speed": 1480,
+   "inertia": 0.82,
+   "mass": 400,
+   "rated_current": 96.1
+  },
+  {
+   "name": "63 SP/2",
+   "type": "induction",
+   "power": 0.18,
+   "rated_torque": 0.63,
+   "peak_torque": 2.08,
+   "rated_speed": 2750,
+   "inertia": 0.00021,
+   "mass": 3.8,
+   "rated_current": 0.45,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "63 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "63 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "63 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "63 LP/2",
+   "type": "induction",
+   "power": 0.25,
+   "rated_torque": 0.86,
+   "peak_torque": 2.75,
+   "rated_speed": 2770,
+   "inertia": 0.00024,
+   "mass": 4.7,
+   "rated_current": 0.57,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "63 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "63 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "63 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "71 SP/2",
+   "type": "induction",
+   "power": 0.37,
+   "rated_torque": 1.24,
+   "peak_torque": 4.22,
+   "rated_speed": 2845,
+   "inertia": 0.00035,
+   "mass": 6.1,
+   "rated_current": 0.88,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "71 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "71 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "71 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "71 LP/2",
+   "type": "induction",
+   "power": 0.55,
+   "rated_torque": 1.86,
+   "peak_torque": 7.07,
+   "rated_speed": 2820,
+   "inertia": 0.00046,
+   "mass": 7.2,
+   "rated_current": 1.22,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "71 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "71 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "71 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "80 SP/2",
+   "type": "induction",
+   "power": 0.75,
+   "rated_torque": 2.5,
+   "peak_torque": 9.75,
+   "rated_speed": 2870,
+   "inertia": 0.000897,
+   "mass": 9.7,
+   "rated_current": 1.57,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "80 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "80 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "80 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "90 RP/2",
+   "type": "induction",
+   "power": 1.1,
+   "rated_torque": 3.67,
+   "peak_torque": 11.01,
+   "rated_speed": 2865,
+   "inertia": 0.00145,
+   "mass": 15.1,
+   "rated_current": 2.14,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "90 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "90 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "90 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "90 SP/2",
+   "type": "induction",
+   "power": 1.5,
+   "rated_torque": 4.98,
+   "peak_torque": 17.43,
+   "rated_speed": 2875,
+   "inertia": 0.0016,
+   "mass": 15.1,
+   "rated_current": 3.01,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "90 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "90 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "90 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "90 LP/2",
+   "type": "induction",
+   "power": 2.2,
+   "rated_torque": 7.26,
+   "peak_torque": 28.31,
+   "rated_speed": 2895,
+   "inertia": 0.0023,
+   "mass": 16.8,
+   "rated_current": 4.58,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "90 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "90 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "90 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "112 SP/2",
+   "type": "induction",
+   "power": 3,
+   "rated_torque": 9.74,
+   "peak_torque": 44.8,
+   "rated_speed": 2940,
+   "inertia": 0.0069,
+   "mass": 35.5,
+   "rated_current": 5.81
+  },
+  {
+   "name": "112 MP/2",
+   "type": "induction",
+   "power": 4,
+   "rated_torque": 13.08,
+   "peak_torque": 47.09,
+   "rated_speed": 2920,
+   "inertia": 0.00769,
+   "mass": 35.5,
+   "rated_current": 7.36,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "112 MP B3"
+    },
+    {
+     "name": "B5",
+     "size": "112 MP B5"
+    },
+    {
+     "name": "B14",
+     "size": "112 MP B14"
+    }
+   ]
+  },
+  {
+   "name": "132 SP/2",
+   "type": "induction",
+   "power": 5.5,
+   "rated_torque": 17.84,
+   "peak_torque": 76.71,
+   "rated_speed": 2945,
+   "inertia": 0.0155,
+   "mass": 55,
+   "rated_current": 9.96,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "132 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "132 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "132 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "132 MP/2",
+   "type": "induction",
+   "power": 7.5,
+   "rated_torque": 24.32,
+   "peak_torque": 102.14,
+   "rated_speed": 2945,
+   "inertia": 0.02,
+   "mass": 55,
+   "rated_current": 13.35,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "132 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "132 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "132 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "71 RP/6",
+   "type": "induction",
+   "power": 0.12,
+   "rated_torque": 1.23,
+   "peak_torque": 2.83,
+   "rated_speed": 935,
+   "inertia": 0.00091,
+   "mass": 6.1,
+   "rated_current": 0.46,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "71 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "71 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "71 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "71 SP/6",
+   "type": "induction",
+   "power": 0.18,
+   "rated_torque": 1.84,
+   "peak_torque": 6.07,
+   "rated_speed": 935,
+   "inertia": 0.0015,
+   "mass": 6.1,
+   "rated_current": 0.61,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "71 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "71 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "71 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "80 RP/6",
+   "type": "induction",
+   "power": 0.25,
+   "rated_torque": 2.54,
+   "peak_torque": 5.08,
+   "rated_speed": 940,
+   "inertia": 0.0017,
+   "mass": 9.7,
+   "rated_current": 0.76,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "80 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "80 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "80 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "80 SP/6",
+   "type": "induction",
+   "power": 0.37,
+   "rated_torque": 3.76,
+   "peak_torque": 10.53,
+   "rated_speed": 940,
+   "inertia": 0.00264,
+   "mass": 9.7,
+   "rated_current": 1.07,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "80 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "80 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "80 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "90 RP/6",
+   "type": "induction",
+   "power": 0.55,
+   "rated_torque": 5.53,
+   "peak_torque": 12.17,
+   "rated_speed": 950,
+   "inertia": 0.005,
+   "mass": 15.1,
+   "rated_current": 1.35,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "90 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "90 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "90 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "90 SP/6",
+   "type": "induction",
+   "power": 0.75,
+   "rated_torque": 7.58,
+   "peak_torque": 21.98,
+   "rated_speed": 945,
+   "inertia": 0.005,
+   "mass": 15.1,
+   "rated_current": 2,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "90 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "90 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "90 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "100 SP/6",
+   "type": "induction",
+   "power": 1.1,
+   "rated_torque": 11,
+   "peak_torque": 27.5,
+   "rated_speed": 955,
+   "inertia": 0.0092,
+   "mass": 24.5,
+   "rated_current": 2.68
+  },
+  {
+   "name": "100 LP/6",
+   "type": "induction",
+   "power": 1.5,
+   "rated_torque": 15,
+   "peak_torque": 52.5,
+   "rated_speed": 955,
+   "inertia": 0.0128,
+   "mass": 24.5,
+   "rated_current": 3.97
+  },
+  {
+   "name": "112 MP/6",
+   "type": "induction",
+   "power": 2.2,
+   "rated_torque": 21.77,
+   "peak_torque": 78.37,
+   "rated_speed": 965,
+   "inertia": 0.018,
+   "mass": 35.5,
+   "rated_current": 5.51,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "112 MP B3"
+    },
+    {
+     "name": "B5",
+     "size": "112 MP B5"
+    },
+    {
+     "name": "B14",
+     "size": "112 MP B14"
+    }
+   ]
+  },
+  {
+   "name": "132 SP/6",
+   "type": "induction",
+   "power": 3,
+   "rated_torque": 29.38,
+   "peak_torque": 91.08,
+   "rated_speed": 975,
+   "inertia": 0.038,
+   "mass": 55,
+   "rated_current": 6.87,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "132 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "132 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "132 SP B14"
+    }
+   ]
+  },
+  {
+   "name": "132 MP/6",
+   "type": "induction",
+   "power": 4,
+   "rated_torque": 39.59,
+   "peak_torque": 95.02,
+   "rated_speed": 965,
+   "inertia": 0.0377,
+   "mass": 55,
+   "rated_current": 8.55,
+   "forms": [
+    {
+     "name": "B3",
+     "size": "132 SP B3"
+    },
+    {
+     "name": "B5",
+     "size": "132 SP B5"
+    },
+    {
+     "name": "B14",
+     "size": "132 SP B14"
     }
    ]
   }

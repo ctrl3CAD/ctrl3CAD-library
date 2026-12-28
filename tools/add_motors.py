@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Writes the packages of Parker SMH servo motors, NORD motors and WEG W22 motors.
+"""Writes the package of WEG W22 motors.
 
     tools/add_motors.py
 
-The tables are read off the makers' catalogues, named below; what a maker does not print is taken from
+The tables are read off the maker's catalogue, named below; what it does not print is taken from
 IEC 60072-1 (flanges, shaft ends, holes of the feet) and DIN 332-2, or left out. Every torque is
-checked against its power and speed. Run it again after a change here and raise VERSION.
+checked against its power and speed. Run it again after a change here, raise VERSION
+and run tools/models.py --apply.
 """
 import json
 from pathlib import Path
@@ -59,21 +60,6 @@ def induction(name, kw, rpm, torque, amps, start, inertia, mass, forms):
     return dict(name=name, type="induction", power=kw, rated_torque=torque, peak_torque=round(torque * start, 2), rated_speed=rpm, inertia=inertia, mass=mass, rated_current=amps, forms=forms)
 
 
-# NORD M7000. Efficiency class IE3, 4 poles, 400 V 50 Hz: type, kW, rpm, N·m, A, MA/MN, kg·m2, kg.
-# The torque of 132 SP/4 was read as 36.8, which its power and speed do not give: it is worked out from those.
-NORD = [("80 LP/4", .75, 1415, 5.06, 1.79, 3.0, .0019, 10.2), ("90 SP/4", 1.1, 1430, 7.33, 2.38, 3.6, .0034, 15.1), ("90 LP/4", 1.5, 1415, 10.1, 3.23, 3.3, .0039, 16.7),
-        ("100 LP/4", 2.2, 1465, 14.3, 4.27, 2.6, .0081, 28), ("100 AP/4", 3, 1460, 19.7, 6.05, 2.4, .0081, 28), ("112 MP/4", 4, 1440, 26.5, 7.82, 3.4, .014, 35.5),
-        ("132 SP/4", 5.5, 1465, 35.9, 10.9, 3.7, .032, 55), ("132 MP/4", 7.5, 1460, 49.1, 15.0, 3.9, .035, 62), ("160 MP/4", 11, 1465, 71.8, 20.5, 2.9, .067, 93),
-        ("160 LP/4", 15, 1465, 98.0, 27.9, 3.8, .092, 122), ("180 MP/4", 18.5, 1480, 119, 34.0, 2.9, .16, 155), ("180 LP/4", 22, 1475, 143, 39.3, 2.8, .16, 155)]
-# By frame: AC, AD, box AG and LL, flange LA and S.
-NORD_BODY = {80: (156, 142, 114, 114, 11, 11), 90: (176, 147, 114, 114, 11, 11), 100: (194, 169, 114, 114, 15, 13.5), 112: (218, 179, 114, 114, 15, 13), 132: (258, 204, 122, 122, 20, 13),
-             160: (310, 242, 186, 186, 20, 17.5), 180: (348, 259, 186, 186, 14, 17.5)}
-# By type: frame of the feet, L with feet and with a flange, AB, AA, BB, HA, K (None: not read for certain).
-NORD_LONG = {"80 LP/4": ("80", 276, 276, 160, 30, 125, 11, 9), "90 SP/4": ("90S", 301, 326, 174, 34, 130, 12, 9), "90 LP/4": ("90L", 326, 326, 174, 34, None, 12, 9),
-             "100 LP/4": ("100L", 366, 366, 192, 37, 175, 15, 12), "100 AP/4": ("100L", 366, 366, 192, 37, 175, 15, 12), "112 MP/4": ("112M", 411, 411, 224, 40, 175, 15, 12),
-             "132 SP/4": ("132S", 453, 491, 260, 58, 180, None, None), "132 MP/4": ("132M", 491, 491, 260, 58, None, None, None), "160 MP/4": ("160M", 602, 602, 318, 72, None, None, None),
-             "160 LP/4": ("160L", 646, 646, 318, 72, None, None, None), "180 MP/4": ("180M", 724, 724, 340, None, None, 27, 14.5), "180 LP/4": ("180L", 724, 724, 340, None, 319, 27, 14.5)}
-
 # WEG W22, IE3, 400 V 50 Hz: kW, frame, N·m, Tl/Tn, kg·m2, kg, rpm, A.
 WEG = {4: [(.12, "63", .81, 2.3, .0004, 5.2, 1425, .38), (.18, "63", 1.25, 2.2, .0006, 7.2, 1380, .52), (.25, "71", 1.69, 2.4, .0009, 8, 1410, .68), (.37, "71", 2.55, 2.8, .0008, 9.5, 1385, .99),
            (.55, "80", 3.69, 2.8, .0027, 12.5, 1425, 1.23), (.75, "80", 4.99, 3.6, .0032, 14.5, 1435, 1.68), (1.1, "90S", 7.27, 2.3, .0055, 19.5, 1445, 2.39), (1.5, "90L", 9.88, 2.9, .0066, 23, 1450, 3.34),
@@ -108,15 +94,6 @@ SMH_FLANGE = {"60": {"5": (70, 60, 2.5, 75, 6, 7), "8": (60, 40, 2.5, 63, 5.5, N
 SMH_SHAFT = {"60": (11, 23, 4, 4, 12.5, 4, 10), "82": (14, 30, 5, 5, 16, 5, 12.5), "100": (19, 40, 6, 6, 21.5, 6, 16), "115": (24, 50, 8, 7, 27, 8, 19), "142": (24, 50, 8, 7, 27, 8, 19), "170": (38, 80, 10, 8, 41, 12, 32)}
 
 
-def nord():
-    out = []
-    for name, kw, rpm, torque, amps, start, inertia, mass in NORD:
-        frame, long3, long5, ab, aa, bb, ha, k = NORD_LONG[name]
-        ac, ad, ag, ll, la, s = NORD_BODY[height(frame)]
-        out.append(induction(name, kw, rpm, torque, amps, start, inertia, mass, [feet(frame, long3, ac, ad, ab, aa, bb, ha, k, (ag, ll)), flange(frame, long5, ac, ad, la, s, (ag, ll))]))
-    return out
-
-
 def weg():
     out = []
     for poles, rows in WEG.items():
@@ -134,9 +111,6 @@ def span(motors, key):
 
 
 PACKAGES = [
-    ("nord_ie3", "NORD", "IE3 motors, 4 poles", nord, "three-phase motors IE3, 4 poles, 400 V 50 Hz, with feet (B3) or a flange (B5): power, torque, speed, inertia, mass and current",
-     "https://galp.com.ua/supload/cms/Catalogs/DriveSystems/ElectricMotors/ElectricMotors-Catalog-Nord-EN.pdf",
-     "From catalogue M7000. Shaft ends, and the feet's holes where the catalogue could not be read, are those of IEC 60072-1. The peak torque is the one at standstill (MA). No brake."),
     ("weg_w22", "WEG", "W22 IE3 motors", weg, "three-phase motors W22 Premium Efficiency IE3, 4 and 6 poles, 400 V 50 Hz, with feet (B3) or a flange (B5): power, torque, speed, inertia, mass and current",
      "https://static.weg.net/medias/downloadcenter/h6b/h66/WEG-w22-three-phase-induction-motors-european-market-50025712-brochure-english-web.pdf",
      "Technical catalogue 50025712. Shaft ends, flanges and the feet's holes are those of IEC 60072-1. The peak torque is the one at standstill (Tl)."),

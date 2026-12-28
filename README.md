@@ -39,7 +39,7 @@ A folder `packages/<category>/<id>/` with a `package.json`:
 
 Values in `drives.json` are in SI units, with speeds in rpm:
 
-- **Motors:** `name`, `type` (`servo`, `stepper`, `induction` or `geared`), `power` (kW), `rated_torque`, `stall_torque`, `peak_torque` (N·m), `rated_speed`, `max_speed` (rpm), `inertia` (kg·m²), `mass` (kg), `stall_current`, `rated_current` (A). For an induction motor `peak_torque` is its torque at standstill. A stepper motor has `holding_torque`. The values of a `geared` motor are those of its output shaft, with the `ratio` of its own gears.
+- **Motors:** `name`, `type` (`servo`, `stepper`, `induction` or `geared`), `power` (kW), `rated_torque`, `stall_torque`, `peak_torque` (N·m), `rated_speed`, `max_speed` (rpm), `inertia` (kg·m²), `mass` (kg), `stall_current`, `rated_current` (A), `brake_torque` (N·m, of a motor with a brake). For an induction motor `peak_torque` is its torque at standstill. A stepper motor has `holding_torque`. The values of a `geared` motor are those of its output shaft, with the `ratio` of its own gears.
 - **Gearboxes:** `name`, `ratio`, `stages`, `torque` and `peak_torque` at the output (N·m), `efficiency`, `inertia` at the input (kg·m²), `input_speed`, `max_input_speed` (rpm), `backlash` (arcmin), `mass` (kg).
 
 ### Sizes of drives
@@ -61,12 +61,13 @@ The program makes the model and the drawing of a motor or gearbox itself, from t
 | `foot_width`, `foot_length`, `foot_pad`, `foot_thickness` | IEC AB, BB, AA and HA |
 | `box_height`, `box_width`, `box_length` | terminal box: from the axis to its top (AD), its sides |
 | `gear_length`, `gear_width`, `gear_top`, `gear_bottom` | geared motor: the housing of its gears behind the mounting face, its height over and under the axis (with feet it stands on the floor); `frame` is then the motor behind it |
-| `motor_drop`, `box_from` | geared motor: how much lower the motor's axis lies, how far the terminal box is behind the gears; the box stands at the side |
+| `motor_drop` | geared motor: how much lower the motor's axis lies |
+| `box_from` | how far the terminal box is behind the mounting face; of a geared motor, whose box stands at the side, behind the gears |
 | `foot_end` | from the front edge of the feet to their first holes, where it differs from the other end |
 
 A motor made with several mountings has `forms` instead of `size`: a list of `{"name": "B3", "size": {…}}`. The program shows one product for each. A size that many products share can stand once in `sizes` beside the lists, `{"572.1 80 SP B3": {…}}`; `size` is then its name.
 
-`pilot`, `shaft`, `shaft_length` and `body_length` are needed, for a motor with feet its `frame`, height and holes; without them the product is listed with its values alone. `tools/add_sizes.py` writes the sizes of Siemens and Neugart, `tools/add_motors.py` the packages of NORD and WEG, `tools/add_nord_geared.py` those of the geared motors.
+`pilot`, `shaft`, `shaft_length` and `body_length` are needed, for a motor with feet its `frame`, height and holes; without them the product is listed with its values alone. `tools/add_sizes.py` writes the sizes of Siemens and Neugart, `tools/add_motors.py` the package of WEG, `tools/add_nord_ie3.py` that of the NORD motors, `tools/add_nord_geared.py` those of the geared motors.
 
 ### The maker's own model
 

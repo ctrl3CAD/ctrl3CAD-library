@@ -1,32 +1,37 @@
 {
  "id": "nord_ie3",
- "name": "IE3 motors, 4 poles",
+ "name": "IE3 motors",
  "category": "drives",
  "kind": "drives",
  "maker": "NORD",
- "version": "1.1.0",
- "summary": "12 three-phase motors IE3, 4 poles, 400 V 50 Hz, with feet (B3) or a flange (B5): power, torque, speed, inertia, mass and current",
+ "version": "1.2.0",
+ "summary": "65 three-phase motors IE3, 2, 4 and 6 poles, 400 V 50 Hz, with feet (B3), a flange (B5) or a face (B14), with and without a brake: power, torque, speed, inertia, mass and current",
  "facts": [
   {
    "name": "Motors",
-   "value": 12
+   "value": 65
+  },
+  {
+   "name": "Rated power",
+   "value": "0.12 to 55",
+   "unit": "kW"
   },
   {
    "name": "Rated torque",
-   "value": "5.06 to 143",
+   "value": "0.63 to 355",
    "unit": "N·m"
   },
   {
    "name": "Speed",
-   "value": "1415 to 1480",
+   "value": "935 to 2945",
    "unit": "rpm"
   },
   {
    "name": "Generated 3D models",
-   "value": 19
+   "value": 62
   }
  ],
  "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
- "source": "https://galp.com.ua/supload/cms/Catalogs/DriveSystems/ElectricMotors/ElectricMotors-Catalog-Nord-EN.pdf",
- "note": "From catalogue M7000. Shaft ends, and the feet's holes where the catalogue could not be read, are those of IEC 60072-1. The peak torque is the one at standstill (MA). No brake. Check the values against the maker's current data before ordering."
+ "source": "https://media.nord.com/res/Document/253286.pdf",
+ "note": "Catalogue M7000, issue 1425; depths of the centre threads by DIN 332-2. The peak torque is the one at standstill (MA). BRE: with the brake that is standard for the motor, its torque, mass and inertia counted in. Check the values against the maker's current data before ordering."
 }

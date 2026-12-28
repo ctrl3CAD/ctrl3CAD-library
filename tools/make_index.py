@@ -147,6 +147,8 @@ def drives(data, wrong):
             needed = FOOT if "shaft_height" in size else ("pilot", "shaft", "shaft_length", "body_length")
             if size and any(key not in size for key in needed):
                 wrong(f"{name}: its size lacks one of {', '.join(needed)}")
+            if size.get("key_length") and not size.get("key_end"):
+                wrong(f"{name}: a key of a said length needs its 'key_end', from the shaft's end")
             if one.get("type") == "geared" and any(key not in size for key in ("gear_length", "gear_width", "gear_top", "frame")):
                 wrong(f"{name}: a geared motor has the sizes of its gears and its motor")
         for part in [one, *forms, *[data["sizes"][p["size"]] for p in forms or [one] if isinstance(p.get("size"), str) and p["size"] in data.get("sizes", {})]]:
