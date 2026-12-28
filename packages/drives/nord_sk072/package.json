@@ -1,0 +1,37 @@
+{
+ "id": "nord_sk072",
+ "name": "NORDBLOC.1 geared motors SK 072.1",
+ "category": "drives",
+ "kind": "drives",
+ "maker": "NORD",
+ "version": "1.0.0",
+ "summary": "64 helical geared motors SK 072.1, IE3, 400 V 50 Hz, with feet or a flange: power, torque, speed, ratio, inertia and mass",
+ "facts": [
+  {
+   "name": "Geared motors",
+   "value": 64
+  },
+  {
+   "name": "Rated power",
+   "value": "0.12 to 0.37",
+   "unit": "kW"
+  },
+  {
+   "name": "Rated torque",
+   "value": "9.9 to 55.9",
+   "unit": "N·m"
+  },
+  {
+   "name": "Speed",
+   "value": "25 to 359",
+   "unit": "rpm"
+  },
+  {
+   "name": "Ratio",
+   "value": "3.92 to 55"
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://media.nord.com/res/Document/284171.pdf",
+ "note": "The values are those of the output shaft. The peak torque is the least of what the gears take at a service factor of 1 (M2max) and what the motor gives at standstill. The inertia is the rotor's times the ratio squared, from catalogue M7000, without the gears. B3: with feet; F160: with a flange of 160 mm. Choices with a service factor under 1 are left out; which factor a machine needs, the catalogue says. The housing is drawn simplified, the outside, the mounting and the shaft are to size; no brake. Check the values against the maker's current data before ordering."
+}

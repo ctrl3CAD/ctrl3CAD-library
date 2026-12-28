@@ -23,7 +23,8 @@ PATH = re.compile(r"[A-Za-z0-9_-][A-Za-z0-9._ -]*(/[A-Za-z0-9_-][A-Za-z0-9._ -]*
 
 SIZES = ("flange_square", "flange_corners", "flange_thickness", "pilot", "pilot_height", "bolt_circle", "hole", "thread", "thread_depth", "shaft", "shaft_length", "collar", "collar_length",
          "shaft_thread", "shaft_thread_depth", "key_width", "key_height", "key_length", "key_end", "key_over", "housing", "housing_length", "body_length", "frame", "flange_round", "shaft_height", "foot_across", "foot_along", "foot_from_shaft", "foot_hole", "foot_width", "foot_length", "foot_pad",
-         "foot_thickness", "box_height", "box_width", "box_length")
+         "foot_thickness", "box_height", "box_width", "box_length",
+         "foot_end", "gear_length", "gear_width", "gear_top", "gear_bottom", "motor_drop", "box_from")
 FOOT = ("frame", "shaft_height", "foot_across", "foot_along", "foot_from_shaft", "foot_hole", "shaft", "shaft_length", "body_length")
 
 
@@ -124,12 +125,19 @@ def drives(data, wrong):
         if len({form.get("name") for form in forms}) != len(forms) or any(not form.get("name") or not form.get("size") for form in forms):
             wrong(f"{name}: each of its forms needs a name of its own and a size")
         for size in [form.get("size", {}) for form in forms] or [one.get("size", {})]:
+            if isinstance(size, str):  # by its name in "sizes"
+                if size not in data.get("sizes", {}):
+                    wrong(f"{name}: there is no size '{size}'")
+                    continue
+                size = data["sizes"][size]
             for key, value in size.items():
                 if key not in SIZES or not isinstance(value, (int, float)) or value <= 0:
                     wrong(f"{name}: size '{key}' is not known or not a number over 0")
             needed = FOOT if "shaft_height" in size else ("pilot", "shaft", "shaft_length", "body_length")
             if size and any(key not in size for key in needed):
                 wrong(f"{name}: its size lacks one of {', '.join(needed)}")
+            if one.get("type") == "geared" and any(key not in size for key in ("gear_length", "gear_width", "gear_top", "frame")):
+                wrong(f"{name}: a geared motor has the sizes of its gears and its motor")
         for part in [one, *forms]:
             model = part.get("model")
             if model is None:
@@ -141,7 +149,7 @@ def drives(data, wrong):
         for key, value in one.items():
             if key not in ("name", "type", "size", "forms", "model") and not (isinstance(value, (int, float)) and value > 0):
                 wrong(f"{name}: '{key}' is not a number over 0")
-        needed = ("ratio", "torque", "efficiency") if "ratio" in one else ("holding_torque",) if one.get("type") == "stepper" else ("rated_torque", "rated_speed", "inertia")
+        needed = ("ratio", "torque", "efficiency") if one in data.get("gearboxes", []) else ("power", "ratio", "rated_torque", "rated_speed") if one.get("type") == "geared" else ("holding_torque",) if one.get("type") == "stepper" else ("rated_torque", "rated_speed", "inertia")
         for key in needed:
             if key not in one:
                 wrong(f"{name}: '{key}' is missing")
