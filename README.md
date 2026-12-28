@@ -86,10 +86,11 @@ Every size says in `model_kind` what its 3D model is: `original`, the maker's ow
 tools/models.py                          original and generated models of every package
 tools/models.py nord_sk572               the sizes of one package with the kind of their model
 tools/models.py nord_sk572 "572.1 80 SP B3" motor.step --apply      gives a size the maker's model
+tools/models.py --folder DIR --apply      adds a folder of STEP files named by the sizes, 572-1_80_SP_B3.step
 tools/make_index.py
 ```
 
-To add a model it finds how the drive lies in the STEP file (`tools/place_model.py`), compares its lengths with the catalogue and refuses a model that is more than 2 mm off. The maker has to allow passing its models on; say so in `licence`.
+To add a model it finds how the drive lies in the STEP file (`tools/place_model.py`), compares its lengths with the catalogue and refuses a model that is more than 2 mm off. Sizes in `sizes` with the same dimensions take the model too. The maker has to allow passing its models on; say so in `licence`.
 
 ### Profiles
 

@@ -5,10 +5,14 @@
     tools/models.py nord_sk572                            the sizes of one, with the kind of their model
     tools/models.py --apply                               writes "model_kind" and the facts of the packages
     tools/models.py nord_sk572 "572.1 80 SP B3" a.step [--turn X Y Z --shift X Y Z] [--apply]
+    tools/models.py --folder DIR [--apply]                adds every STEP file of a folder, by its name
 
-The last one gives a size (or a product, or a product and its mounting) the maker's STEP file: packs it
-into models/, finds how it lies, compares it with the catalogue's size and marks it "original". Without
---apply nothing is written, only said what would be. It fails, and leaves everything as it was, when the
+A file of a folder is named by its size, "572.1 80 SP B3" as 572-1_80_SP_B3.step; what separates the
+words does not matter. One that does not fit is named with the reason and the others are added.
+
+The third one gives a size (or a product, or a product and its mounting) the maker's STEP file: packs it
+into models/, finds how it lies, compares it with the catalogue's size and marks it "original". Shared sizes with the
+same dimensions take the model too. Without --apply nothing is written, only said what would be. It fails, and leaves everything as it was, when the
 drive's axis is not found or the model is more than 2 mm off the catalogue; look at it then. --turn and
 --shift give its place by hand. After it run tools/make_index.py. The maker has to allow passing its
 models on; say so in the package's "licence".
@@ -39,11 +43,15 @@ def mark(data):
         part["model_kind"] = "original" if part.get("model") else "generated"
 
 
+def dimensions(part):
+    return json.dumps({k: v for k, v in part.get("size", part).items() if k not in ("model", "model_kind")}, sort_keys=True)
+
+
 def counts(data):
     """Original: the makers' files; generated: the outlines without one. Products of one size share it."""
     parts = holders(data).values()
-    dimensions = {json.dumps({k: v for k, v in p.get("size", p).items() if k not in ("model", "model_kind")}, sort_keys=True) for p in parts if not p.get("model")}
-    return {"original": len({p["model"]["file"] for p in parts if p.get("model")}), "generated": len(dimensions)}
+    outlines = {dimensions(p) for p in parts if not p.get("model")}
+    return {"original": len({p["model"]["file"] for p in parts if p.get("model")}), "generated": len(outlines)}
 
 
 def save(folder, data):
@@ -88,6 +96,32 @@ def expected(size):
     return None  # a servo motor: its connectors up
 
 
+def plain(name):
+    return re.sub(r"[^a-z0-9]+", "_", name.lower().replace("ø", "d")).strip("_")
+
+
+def add_folder(folders, source, apply):
+    """Every STEP file of a folder to the size it is named by. Says how many fitted."""
+    where, packages = {}, {}
+    for folder in folders:
+        packages[folder] = json.loads((folder / "drives.json").read_text(encoding="utf-8"))
+        for name in holders(packages[folder]):
+            where.setdefault(plain(name), []).append((folder, name))
+    added, failed = 0, 0
+    for step in sorted(p for p in source.rglob("*") if p.suffix.lower() in (".step", ".stp")):
+        found = where.get(plain(step.stem), [])
+        try:
+            if len(found) != 1:
+                raise SystemExit("no size of that name" if not found else "more packages have a size of that name")
+            add(found[0][0], packages[found[0][0]], found[0][1], step, None, None, apply)
+            added += 1
+        except (SystemExit, KeyError, ValueError, IndexError) as why:
+            print(f"{step.name}: NOT ADDED, {why}")
+            failed += 1
+    print(f"{added} fitted, {failed} did not" + ("" if apply else " (nothing written: --apply)"))
+    return 1 if failed else 0
+
+
 def add(folder, data, name, step, turn, shift, apply):
     from place_model import place
     all_ = holders(data)
@@ -107,6 +141,12 @@ def add(folder, data, name, step, turn, shift, apply):
             raise SystemExit("It does not agree with the catalogue: nothing was written")
     file = "models/" + re.sub(r"[^a-z0-9]+", "_", (f"{folder.name.split('_', 1)[1]} {name}" if name in data.get("sizes", {}) else name).lower()).strip("_") + ".stpz"
     part["model"] = {"file": file, "turn": turn, "shift": shift}
+    # By the catalogue these look the same: they take it too, until they get one of their own.
+    alike = [n for n, p in all_.items() if name in data.get("sizes", {}) and not p.get("model") and dimensions(p) == dimensions(part)]
+    for one in alike:
+        all_[one]["model"] = dict(part["model"])
+    if alike:
+        print("  also for " + ", ".join(alike))
     print(f"{folder.name}: {name} -> {file}" + ("" if apply else " (nothing written: --apply)"))
     if apply:
         (folder / "models").mkdir(exist_ok=True)
@@ -121,9 +161,12 @@ def main():
     ask.add_argument("step", nargs="?", type=Path)
     ask.add_argument("--turn", type=float, nargs=3)
     ask.add_argument("--shift", type=float, nargs=3)
+    ask.add_argument("--folder", type=Path)
     ask.add_argument("--apply", action="store_true")
     given = ask.parse_args()
     folders = [DRIVES / given.package] if given.package else sorted(p for p in DRIVES.iterdir() if p.is_dir())
+    if given.folder:
+        return add_folder(folders, given.folder, given.apply)
     for folder in folders:
         data = json.loads((folder / "drives.json").read_text(encoding="utf-8"))
         if given.step:
