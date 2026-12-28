@@ -63,7 +63,19 @@ The program makes the model and the drawing of a motor or gearbox itself, from t
 
 A motor made with several mountings has `forms` instead of `size`: a list of `{"name": "B3", "size": {…}}`. The program shows one product for each.
 
-`pilot`, `shaft`, `shaft_length` and `body_length` are needed, for a motor with feet its `frame`, height and holes; without them the product is listed with its values alone. `tools/add_sizes.py` writes the sizes of Siemens and Neugart, `tools/add_motors.py` the packages of Parker, NORD and WEG.
+`pilot`, `shaft`, `shaft_length` and `body_length` are needed, for a motor with feet its `frame`, height and holes; without them the product is listed with its values alone. `tools/add_sizes.py` writes the sizes of Siemens and Neugart, `tools/add_motors.py` the packages of NORD and WEG.
+
+### The maker's own model
+
+A product, or one of its `forms`, can have a `model` beside its `size`: the maker's STEP file, shown and placed instead of the simplified one. The size is still needed: the drawing takes its dimensions from it.
+
+| Key | Meaning |
+| --- | --- |
+| `file` | a file of the package, `models/….stpz`: a STEP file packed by gzip, or `*.step` |
+| `turn` | degrees about X, Y and Z, one after another |
+| `shift` | mm along X, Y and Z, after the turn |
+
+After these the mounting face lies at 0, the shaft runs along +Z and the connectors point up along +Y. `tools/place_model.py` finds both numbers in a STEP file and measures the drive, so its sizes can be compared with the catalogue. A model that does not agree with the catalogue is left out. The maker has to allow passing its models on; say so in `licence`.
 
 ### Profiles
 

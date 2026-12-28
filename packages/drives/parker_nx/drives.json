@@ -1,0 +1,525 @@
+{
+ "format": 1,
+ "maker": "Parker",
+ "source": "https://s3.amazonaws.com/www.motionusa.com/Compumotor/2025/2025_NX_Series.pdf",
+ "size_source": "https://s3.amazonaws.com/www.motionusa.com/Compumotor/2025/2025_NX_Series.pdf",
+ "size_note": "Resolver, no brake, connectors, IP65, shaft with a key (R7011); NX860V is cooled by a fan and has a terminal box (R9001). The size is measured on Parker's 3D models and agrees with the catalogue, whose lengths are 0.5 to 1.6 mm more; keys to DIN 6885. The length is to the back of the motor: the connectors reach further.",
+ "motors": [
+  {
+   "name": "NX310EAPR7011",
+   "type": "servo",
+   "rated_torque": 1.65,
+   "rated_speed": 4000,
+   "stall_torque": 2.0,
+   "peak_torque": 6.6,
+   "inertia": 8e-05,
+   "mass": 2,
+   "stall_current": 1.4,
+   "rated_current": 1.2,
+   "size": {
+    "flange_square": 71,
+    "flange_thickness": 8.55,
+    "pilot": 60,
+    "pilot_height": 2.5,
+    "bolt_circle": 75,
+    "hole": 5.5,
+    "shaft": 11,
+    "shaft_length": 23,
+    "key_width": 4,
+    "key_height": 4,
+    "key_over": 12.5,
+    "body_length": 146
+   },
+   "model": {
+    "file": "models/nx310.stpz",
+    "shift": [
+     0.0,
+     0.0,
+     -77.1
+    ]
+   }
+  },
+  {
+   "name": "NX310EAKR7011",
+   "type": "servo",
+   "rated_torque": 1.36,
+   "rated_speed": 7000,
+   "stall_torque": 2.0,
+   "peak_torque": 6.6,
+   "inertia": 8e-05,
+   "mass": 2,
+   "stall_current": 2.4,
+   "rated_current": 1.8,
+   "size": {
+    "flange_square": 71,
+    "flange_thickness": 8.55,
+    "pilot": 60,
+    "pilot_height": 2.5,
+    "bolt_circle": 75,
+    "hole": 5.5,
+    "shaft": 11,
+    "shaft_length": 23,
+    "key_width": 4,
+    "key_height": 4,
+    "key_over": 12.5,
+    "body_length": 146
+   },
+   "model": {
+    "file": "models/nx310.stpz",
+    "shift": [
+     0.0,
+     0.0,
+     -77.1
+    ]
+   }
+  },
+  {
+   "name": "NX420EAPR7011",
+   "type": "servo",
+   "rated_torque": 3.14,
+   "rated_speed": 4000,
+   "stall_torque": 4.0,
+   "peak_torque": 13.4,
+   "inertia": 0.00029,
+   "mass": 3.7,
+   "stall_current": 2.7,
+   "rated_current": 2.2,
+   "size": {
+    "flange_square": 91,
+    "flange_thickness": 10.7,
+    "pilot": 80,
+    "pilot_height": 3,
+    "bolt_circle": 100,
+    "hole": 7,
+    "shaft": 19,
+    "shaft_length": 40,
+    "key_width": 6,
+    "key_height": 6,
+    "key_over": 21.5,
+    "body_length": 173.7
+   },
+   "model": {
+    "file": "models/nx420.stpz",
+    "turn": [
+     180,
+     0,
+     180
+    ],
+    "shift": [
+     0.0,
+     0.0,
+     -102.8
+    ]
+   }
+  },
+  {
+   "name": "NX420EAJR7011",
+   "type": "servo",
+   "rated_torque": 2.62,
+   "rated_speed": 6000,
+   "stall_torque": 4.0,
+   "peak_torque": 13.4,
+   "inertia": 0.00029,
+   "mass": 3.7,
+   "stall_current": 4.7,
+   "rated_current": 3.2,
+   "size": {
+    "flange_square": 91,
+    "flange_thickness": 10.7,
+    "pilot": 80,
+    "pilot_height": 3,
+    "bolt_circle": 100,
+    "hole": 7,
+    "shaft": 19,
+    "shaft_length": 40,
+    "key_width": 6,
+    "key_height": 6,
+    "key_over": 21.5,
+    "body_length": 173.7
+   },
+   "model": {
+    "file": "models/nx420.stpz",
+    "turn": [
+     180,
+     0,
+     180
+    ],
+    "shift": [
+     0.0,
+     0.0,
+     -102.8
+    ]
+   }
+  },
+  {
+   "name": "NX430EALR7011",
+   "type": "servo",
+   "rated_torque": 4.29,
+   "rated_speed": 4000,
+   "stall_torque": 5.5,
+   "peak_torque": 18.7,
+   "inertia": 0.00043,
+   "mass": 4.6,
+   "stall_current": 3.8,
+   "rated_current": 3.0,
+   "size": {
+    "flange_square": 91,
+    "flange_thickness": 10.5,
+    "pilot": 80,
+    "pilot_height": 3,
+    "bolt_circle": 100,
+    "hole": 7,
+    "shaft": 19,
+    "shaft_length": 40,
+    "key_width": 6,
+    "key_height": 6,
+    "key_over": 21.5,
+    "body_length": 198.7
+   },
+   "model": {
+    "file": "models/nx430.stpz",
+    "turn": [
+     180,
+     0,
+     180
+    ],
+    "shift": [
+     0.0,
+     0.0,
+     -127.8
+    ]
+   }
+  },
+  {
+   "name": "NX430EAFR7011",
+   "type": "servo",
+   "rated_torque": 2.98,
+   "rated_speed": 6000,
+   "stall_torque": 5.5,
+   "peak_torque": 18.7,
+   "inertia": 0.00043,
+   "mass": 4.6,
+   "stall_current": 6.6,
+   "rated_current": 3.8,
+   "size": {
+    "flange_square": 91,
+    "flange_thickness": 10.5,
+    "pilot": 80,
+    "pilot_height": 3,
+    "bolt_circle": 100,
+    "hole": 7,
+    "shaft": 19,
+    "shaft_length": 40,
+    "key_width": 6,
+    "key_height": 6,
+    "key_over": 21.5,
+    "body_length": 198.7
+   },
+   "model": {
+    "file": "models/nx430.stpz",
+    "turn": [
+     180,
+     0,
+     180
+    ],
+    "shift": [
+     0.0,
+     0.0,
+     -127.8
+    ]
+   }
+  },
+  {
+   "name": "NX620EAVR7011",
+   "type": "servo",
+   "rated_torque": 7.52,
+   "rated_speed": 2000,
+   "stall_torque": 8.0,
+   "peak_torque": 26.6,
+   "inertia": 0.00098,
+   "mass": 6.9,
+   "stall_current": 2.8,
+   "rated_current": 2.7,
+   "size": {
+    "flange_square": 121,
+    "flange_thickness": 11,
+    "pilot": 110,
+    "pilot_height": 3.5,
+    "bolt_circle": 130,
+    "hole": 9,
+    "shaft": 24,
+    "shaft_length": 50,
+    "key_width": 8,
+    "key_height": 7,
+    "key_over": 27,
+    "body_length": 180.5
+   },
+   "model": {
+    "file": "models/nx620.stpz",
+    "turn": [
+     180,
+     0,
+     180
+    ],
+    "shift": [
+     0.0,
+     0.0,
+     -112.3
+    ]
+   }
+  },
+  {
+   "name": "NX620EARR7011",
+   "type": "servo",
+   "rated_torque": 6.17,
+   "rated_speed": 3900,
+   "stall_torque": 8.0,
+   "peak_torque": 26.6,
+   "inertia": 0.00098,
+   "mass": 6.9,
+   "stall_current": 5.3,
+   "rated_current": 4.3,
+   "size": {
+    "flange_square": 121,
+    "flange_thickness": 11,
+    "pilot": 110,
+    "pilot_height": 3.5,
+    "bolt_circle": 130,
+    "hole": 9,
+    "shaft": 24,
+    "shaft_length": 50,
+    "key_width": 8,
+    "key_height": 7,
+    "key_over": 27,
+    "body_length": 180.5
+   },
+   "model": {
+    "file": "models/nx620.stpz",
+    "turn": [
+     180,
+     0,
+     180
+    ],
+    "shift": [
+     0.0,
+     0.0,
+     -112.3
+    ]
+   }
+  },
+  {
+   "name": "NX630EARR7011",
+   "type": "servo",
+   "rated_torque": 9.34,
+   "rated_speed": 2700,
+   "stall_torque": 12.0,
+   "peak_torque": 39.9,
+   "inertia": 0.00147,
+   "mass": 8.8,
+   "stall_current": 5.3,
+   "rated_current": 4.2,
+   "size": {
+    "flange_square": 121,
+    "flange_thickness": 11,
+    "pilot": 110,
+    "pilot_height": 3.5,
+    "bolt_circle": 130,
+    "hole": 9,
+    "shaft": 24,
+    "shaft_length": 50,
+    "key_width": 8,
+    "key_height": 7,
+    "key_over": 27,
+    "body_length": 209.5
+   },
+   "model": {
+    "file": "models/nx630.stpz",
+    "turn": [
+     180,
+     0,
+     180
+    ],
+    "shift": [
+     0.0,
+     0.0,
+     -141.3
+    ]
+   }
+  },
+  {
+   "name": "NX630EANR7011",
+   "type": "servo",
+   "rated_torque": 7.6,
+   "rated_speed": 4000,
+   "stall_torque": 12.0,
+   "peak_torque": 39.9,
+   "inertia": 0.00147,
+   "mass": 8.8,
+   "stall_current": 7.9,
+   "rated_current": 5.3,
+   "size": {
+    "flange_square": 121,
+    "flange_thickness": 11,
+    "pilot": 110,
+    "pilot_height": 3.5,
+    "bolt_circle": 130,
+    "hole": 9,
+    "shaft": 24,
+    "shaft_length": 50,
+    "key_width": 8,
+    "key_height": 7,
+    "key_over": 27,
+    "body_length": 209.5
+   },
+   "model": {
+    "file": "models/nx630.stpz",
+    "turn": [
+     180,
+     0,
+     180
+    ],
+    "shift": [
+     0.0,
+     0.0,
+     -141.3
+    ]
+   }
+  },
+  {
+   "name": "NX820EARR7011",
+   "type": "servo",
+   "rated_torque": 12.9,
+   "rated_speed": 3900,
+   "stall_torque": 16.0,
+   "peak_torque": 49.9,
+   "inertia": 0.0032,
+   "mass": 13,
+   "stall_current": 11.0,
+   "rated_current": 9.1,
+   "size": {
+    "flange_square": 155,
+    "flange_thickness": 12.6,
+    "pilot": 130,
+    "pilot_height": 3.2,
+    "bolt_circle": 165,
+    "hole": 12,
+    "shaft": 32,
+    "shaft_length": 58,
+    "key_width": 10,
+    "key_height": 8,
+    "key_over": 35,
+    "body_length": 198.9
+   },
+   "model": {
+    "file": "models/nx820.stpz",
+    "shift": [
+     0.0,
+     0.0,
+     -140.0
+    ]
+   }
+  },
+  {
+   "name": "NX840EAKR7011",
+   "type": "servo",
+   "rated_torque": 18.6,
+   "rated_speed": 3500,
+   "stall_torque": 28.0,
+   "peak_torque": 91.8,
+   "inertia": 0.0062,
+   "mass": 20,
+   "stall_current": 16.8,
+   "rated_current": 11.5,
+   "size": {
+    "flange_square": 155,
+    "flange_thickness": 12.6,
+    "pilot": 130,
+    "pilot_height": 3.2,
+    "bolt_circle": 165,
+    "hole": 12,
+    "shaft": 32,
+    "shaft_length": 58,
+    "key_width": 10,
+    "key_height": 8,
+    "key_over": 35,
+    "body_length": 258.9
+   },
+   "model": {
+    "file": "models/nx840.stpz",
+    "shift": [
+     0.0,
+     0.0,
+     -200.0
+    ]
+   }
+  },
+  {
+   "name": "NX860EAJR7011",
+   "type": "servo",
+   "rated_torque": 27.5,
+   "rated_speed": 2600,
+   "stall_torque": 41.0,
+   "peak_torque": 136,
+   "inertia": 0.0092,
+   "mass": 27,
+   "stall_current": 18.5,
+   "rated_current": 12.7,
+   "size": {
+    "flange_square": 155,
+    "flange_thickness": 12.6,
+    "pilot": 130,
+    "pilot_height": 3.2,
+    "bolt_circle": 165,
+    "hole": 12,
+    "shaft": 32,
+    "shaft_length": 58,
+    "key_width": 10,
+    "key_height": 8,
+    "key_over": 35,
+    "body_length": 318.9
+   },
+   "model": {
+    "file": "models/nx860.stpz",
+    "shift": [
+     0.0,
+     0.0,
+     -260.0
+    ]
+   }
+  },
+  {
+   "name": "NX860VAFR9001",
+   "type": "servo",
+   "rated_torque": 43.4,
+   "rated_speed": 3750,
+   "stall_torque": 64.0,
+   "peak_torque": 136,
+   "inertia": 0.0092,
+   "mass": 30.5,
+   "stall_current": 42.7,
+   "rated_current": 28.9,
+   "size": {
+    "flange_square": 155,
+    "flange_thickness": 12.6,
+    "pilot": 130,
+    "pilot_height": 3.2,
+    "bolt_circle": 165,
+    "hole": 12,
+    "shaft": 32,
+    "shaft_length": 58,
+    "key_width": 10,
+    "key_height": 8,
+    "key_over": 35,
+    "body_length": 422.4
+   },
+   "model": {
+    "file": "models/nx860v.stpz",
+    "shift": [
+     0.0,
+     0.0,
+     -260.0
+    ]
+   }
+  }
+ ]
+}

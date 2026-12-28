@@ -4,12 +4,12 @@
  "category": "drives",
  "kind": "drives",
  "maker": "Parker",
- "version": "1.0.0",
- "summary": "28 synchronous servo motors SMH 60 to 170, 400 V, resolver, no brake: torques, speeds, inertia, mass and currents",
+ "version": "1.1.0",
+ "summary": "31 synchronous servo motors SMH 60 to 170, 400 V (0,55 N·m: 230 V), resolver, no brake: torques, speeds, inertia, mass and currents, with Parker's own 3D models",
  "facts": [
   {
    "name": "Motors",
-   "value": 28
+   "value": 31
   },
   {
    "name": "Rated torque",
@@ -20,9 +20,13 @@
    "name": "Speed",
    "value": "1000 to 7500",
    "unit": "rpm"
+  },
+  {
+   "name": "3D models of the maker",
+   "value": 9
   }
  ],
- "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "licence": "The 3D models in 'models' are Parker's, published here with its permission; all rights to them stay with Parker. The values are facts from the maker's published data. drives.json itself: CC0-1.0",
  "source": "https://www.parker.com/content/dam/Parker-com/Literature/Electromechanical-Europe/Literature/192_061013_SMB_SMH_Motoren.pdf",
- "note": "The type ends with the code of its flange and its shaft, as in Parker's order code: SMH60 60 1,4 5 11. The length is taken from the mounting face to the back, the maker's LM. Connectors are not drawn. Check the values against the maker's current data before ordering."
+ "note": "The type ends with the code of its flange and its shaft, as in Parker's order code: SMH60 60 1,4 5 11; S: a shaft without a key. The length is taken from the mounting face to the back with a resolver, the maker's LM; with the SMH60 1,4 N·m's connectors on its back it is 2 mm more. A mounting with Parker's own 3D model is shown with its connectors, the others are drawn without. The SMH170 60 N·m has no model here: Parker's is 440 mm long, its catalogue says 409. Check the values against the maker's current data before ordering."
 }

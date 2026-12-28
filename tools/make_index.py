@@ -72,6 +72,9 @@ def package(folder, problems):
     if words["kind"] == "drives":
         data = json.loads((folder / "drives.json").read_text(encoding="utf-8"))
         drives(data, wrong)
+        used = {part["model"].get("file") for one in data.get("motors", []) + data.get("gearboxes", []) for part in [one, *one.get("forms", [])] if isinstance(part.get("model"), dict)}
+        for name in sorted({name for name in names if name.startswith("models/")} ^ used, key=str):
+            wrong(f"{name} is " + ("not there" if name in used else "used by nothing"))
         # So that a search for one of them finds the package.
         words["products"] = [" ".join(filter(None, (one["name"], form.get("name")))) for one in data.get("motors", []) + data.get("gearboxes", []) if "name" in one for form in one.get("forms") or [{}]]
     if words["kind"] == "profiles":
@@ -127,8 +130,16 @@ def drives(data, wrong):
             needed = FOOT if "shaft_height" in size else ("pilot", "shaft", "shaft_length", "body_length")
             if size and any(key not in size for key in needed):
                 wrong(f"{name}: its size lacks one of {', '.join(needed)}")
+        for part in [one, *forms]:
+            model = part.get("model")
+            if model is None:
+                continue
+            if not isinstance(model, dict) or not str(model.get("file", "")).endswith((".stpz", ".step")) or set(model) - {"file", "turn", "shift"}:
+                wrong(f"{name}: a model has a 'file', *.stpz or *.step, a 'turn' and a 'shift'")
+            elif any(len(model.get(key, [0, 0, 0])) != 3 or not all(isinstance(x, (int, float)) for x in model.get(key, [])) for key in ("turn", "shift")):
+                wrong(f"{name}: 'turn' and 'shift' are three numbers each")
         for key, value in one.items():
-            if key not in ("name", "type", "size", "forms") and not (isinstance(value, (int, float)) and value > 0):
+            if key not in ("name", "type", "size", "forms", "model") and not (isinstance(value, (int, float)) and value > 0):
                 wrong(f"{name}: '{key}' is not a number over 0")
         needed = ("ratio", "torque", "efficiency") if "ratio" in one else ("holding_torque",) if one.get("type") == "stepper" else ("rated_torque", "rated_speed", "inertia")
         for key in needed:

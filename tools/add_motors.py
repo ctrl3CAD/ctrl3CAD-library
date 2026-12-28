@@ -128,31 +128,12 @@ def weg():
     return out
 
 
-def smh():
-    out = []
-    for size, rows in SMH.items():
-        for speed, code, stall, stall_amps, torque, rpm, amps in rows:
-            key = size if size in SMH_LONG else f"{size} {code}"
-            peak, inertia, mass = SMH_SIZE[key]
-            d, e, b, h, over, thread, depth = SMH_SHAFT[size]
-            forms = []
-            for name, (side, pilot, deep, circle, hole, thick) in SMH_FLANGE[size].items():
-                forms.append(dict(name=f"{name} {d}", size=dict(flange_square=side, **only(flange_thickness=thick), pilot=pilot, pilot_height=deep, bolt_circle=circle, hole=hole, **({"frame": int(size)} if side > int(size) else {}),
-                                  shaft=d, shaft_length=e, key_width=b, key_height=h, key_over=over, shaft_thread=thread, shaft_thread_depth=depth, body_length=SMH_LONG[key])))
-            out.append(dict(name=f"SMH{size} {speed} {code}", type="servo", rated_torque=torque, rated_speed=rpm, stall_torque=stall, peak_torque=peak, inertia=inertia, mass=mass, stall_current=stall_amps,
-                            **only(rated_current=amps), forms=forms))
-    return out
-
-
 def span(motors, key):
     values = [m[key] for m in motors]
     return f"{min(values):g} to {max(values):g}"
 
 
 PACKAGES = [
-    ("parker_smh", "Parker", "SMH servo motors", smh, "synchronous servo motors SMH 60 to 170, 400 V, resolver, no brake: torques, speeds, inertia, mass and currents",
-     "https://www.parker.com/content/dam/Parker-com/Literature/Electromechanical-Europe/Literature/192_061013_SMB_SMH_Motoren.pdf",
-     "The type ends with the code of its flange and its shaft, as in Parker's order code: SMH60 60 1,4 5 11. The length is taken from the mounting face to the back, the maker's LM. Connectors are not drawn."),
     ("nord_ie3", "NORD", "IE3 motors, 4 poles", nord, "three-phase motors IE3, 4 poles, 400 V 50 Hz, with feet (B3) or a flange (B5): power, torque, speed, inertia, mass and current",
      "https://galp.com.ua/supload/cms/Catalogs/DriveSystems/ElectricMotors/ElectricMotors-Catalog-Nord-EN.pdf",
      "From catalogue M7000. Shaft ends, and the feet's holes where the catalogue could not be read, are those of IEC 60072-1. The peak torque is the one at standstill (MA). No brake."),

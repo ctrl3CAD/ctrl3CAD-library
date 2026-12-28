@@ -3,8 +3,158 @@
  "maker": "Parker",
  "source": "https://www.parker.com/content/dam/Parker-com/Literature/Electromechanical-Europe/Literature/192_061013_SMB_SMH_Motoren.pdf",
  "size_source": "https://www.parker.com/content/dam/Parker-com/Literature/Electromechanical-Europe/Literature/192_061013_SMB_SMH_Motoren.pdf",
- "size_note": "The type ends with the code of its flange and its shaft, as in Parker's order code: SMH60 60 1,4 5 11. The length is taken from the mounting face to the back, the maker's LM. Connectors are not drawn.",
+ "size_note": "The type ends with the code of its flange and its shaft, as in Parker's order code: SMH60 60 1,4 5 11; S: a shaft without a key. The length is taken from the mounting face to the back with a resolver, the maker's LM; with the SMH60 1,4 N·m's connectors on its back it is 2 mm more. A mounting with Parker's own 3D model is shown with its connectors, the others are drawn without.",
  "motors": [
+  {
+   "name": "SMH60 30 0,55",
+   "type": "servo",
+   "rated_torque": 0.5,
+   "rated_speed": 3000,
+   "stall_torque": 0.55,
+   "peak_torque": 1.7,
+   "inertia": 1.8e-05,
+   "mass": 1,
+   "stall_current": 0.7,
+   "rated_current": 0.66,
+   "forms": [
+    {
+     "name": "5 11",
+     "size": {
+      "flange_square": 70,
+      "flange_thickness": 7,
+      "pilot": 60,
+      "pilot_height": 2.5,
+      "bolt_circle": 75,
+      "hole": 6,
+      "frame": 60,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10,
+      "body_length": 91.2
+     }
+    },
+    {
+     "name": "8 9",
+     "size": {
+      "flange_square": 60,
+      "pilot": 40,
+      "pilot_height": 2.5,
+      "bolt_circle": 63,
+      "hole": 5.5,
+      "shaft": 9,
+      "shaft_length": 20,
+      "body_length": 91.2,
+      "key_width": 3,
+      "key_height": 3,
+      "key_over": 10.2
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH60 45 0,55",
+   "type": "servo",
+   "rated_torque": 0.39,
+   "rated_speed": 4500,
+   "stall_torque": 0.55,
+   "peak_torque": 1.7,
+   "inertia": 1.8e-05,
+   "mass": 1,
+   "stall_current": 1.0,
+   "rated_current": 0.74,
+   "forms": [
+    {
+     "name": "5 11",
+     "size": {
+      "flange_square": 70,
+      "flange_thickness": 7,
+      "pilot": 60,
+      "pilot_height": 2.5,
+      "bolt_circle": 75,
+      "hole": 6,
+      "frame": 60,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10,
+      "body_length": 91.2
+     }
+    },
+    {
+     "name": "8 9",
+     "size": {
+      "flange_square": 60,
+      "pilot": 40,
+      "pilot_height": 2.5,
+      "bolt_circle": 63,
+      "hole": 5.5,
+      "shaft": 9,
+      "shaft_length": 20,
+      "body_length": 91.2,
+      "key_width": 3,
+      "key_height": 3,
+      "key_over": 10.2
+     }
+    }
+   ]
+  },
+  {
+   "name": "SMH60 60 0,55",
+   "type": "servo",
+   "rated_torque": 0.24,
+   "rated_speed": 6000,
+   "stall_torque": 0.55,
+   "peak_torque": 1.7,
+   "inertia": 1.8e-05,
+   "mass": 1,
+   "stall_current": 1.4,
+   "rated_current": 0.6,
+   "forms": [
+    {
+     "name": "5 11",
+     "size": {
+      "flange_square": 70,
+      "flange_thickness": 7,
+      "pilot": 60,
+      "pilot_height": 2.5,
+      "bolt_circle": 75,
+      "hole": 6,
+      "frame": 60,
+      "shaft": 11,
+      "shaft_length": 23,
+      "key_width": 4,
+      "key_height": 4,
+      "key_over": 12.5,
+      "shaft_thread": 4,
+      "shaft_thread_depth": 10,
+      "body_length": 91.2
+     }
+    },
+    {
+     "name": "8 9",
+     "size": {
+      "flange_square": 60,
+      "pilot": 40,
+      "pilot_height": 2.5,
+      "bolt_circle": 63,
+      "hole": 5.5,
+      "shaft": 9,
+      "shaft_length": 20,
+      "body_length": 91.2,
+      "key_width": 3,
+      "key_height": 3,
+      "key_over": 10.2
+     }
+    }
+   ]
+  },
   {
    "name": "SMH60 30 1,4",
    "type": "servo",
@@ -34,7 +184,15 @@
       "key_over": 12.5,
       "shaft_thread": 4,
       "shaft_thread_depth": 10,
-      "body_length": 129.5
+      "body_length": 131.5
+     },
+     "model": {
+      "file": "models/smh60_1.4_5_11.stpz",
+      "turn": [
+       0,
+       -90,
+       180
+      ]
      }
     },
     {
@@ -53,6 +211,30 @@
       "shaft_thread": 4,
       "shaft_thread_depth": 10,
       "body_length": 129.5
+     }
+    },
+    {
+     "name": "8 9",
+     "size": {
+      "flange_square": 60,
+      "pilot": 40,
+      "pilot_height": 2.5,
+      "bolt_circle": 63,
+      "hole": 5.5,
+      "shaft": 9,
+      "shaft_length": 20,
+      "body_length": 131.5,
+      "key_width": 3,
+      "key_height": 3,
+      "key_over": 10.2
+     },
+     "model": {
+      "file": "models/smh60_1.4_8_9.stpz",
+      "turn": [
+       0,
+       -90,
+       180
+      ]
      }
     }
    ]
@@ -86,7 +268,15 @@
       "key_over": 12.5,
       "shaft_thread": 4,
       "shaft_thread_depth": 10,
-      "body_length": 129.5
+      "body_length": 131.5
+     },
+     "model": {
+      "file": "models/smh60_1.4_5_11.stpz",
+      "turn": [
+       0,
+       -90,
+       180
+      ]
      }
     },
     {
@@ -105,6 +295,30 @@
       "shaft_thread": 4,
       "shaft_thread_depth": 10,
       "body_length": 129.5
+     }
+    },
+    {
+     "name": "8 9",
+     "size": {
+      "flange_square": 60,
+      "pilot": 40,
+      "pilot_height": 2.5,
+      "bolt_circle": 63,
+      "hole": 5.5,
+      "shaft": 9,
+      "shaft_length": 20,
+      "body_length": 131.5,
+      "key_width": 3,
+      "key_height": 3,
+      "key_over": 10.2
+     },
+     "model": {
+      "file": "models/smh60_1.4_8_9.stpz",
+      "turn": [
+       0,
+       -90,
+       180
+      ]
      }
     }
    ]
@@ -138,7 +352,15 @@
       "key_over": 12.5,
       "shaft_thread": 4,
       "shaft_thread_depth": 10,
-      "body_length": 129.5
+      "body_length": 131.5
+     },
+     "model": {
+      "file": "models/smh60_1.4_5_11.stpz",
+      "turn": [
+       0,
+       -90,
+       180
+      ]
      }
     },
     {
@@ -157,6 +379,30 @@
       "shaft_thread": 4,
       "shaft_thread_depth": 10,
       "body_length": 129.5
+     }
+    },
+    {
+     "name": "8 9",
+     "size": {
+      "flange_square": 60,
+      "pilot": 40,
+      "pilot_height": 2.5,
+      "bolt_circle": 63,
+      "hole": 5.5,
+      "shaft": 9,
+      "shaft_length": 20,
+      "body_length": 131.5,
+      "key_width": 3,
+      "key_height": 3,
+      "key_over": 10.2
+     },
+     "model": {
+      "file": "models/smh60_1.4_8_9.stpz",
+      "turn": [
+       0,
+       -90,
+       180
+      ]
      }
     }
    ]
@@ -190,7 +436,15 @@
       "key_over": 12.5,
       "shaft_thread": 4,
       "shaft_thread_depth": 10,
-      "body_length": 129.5
+      "body_length": 131.5
+     },
+     "model": {
+      "file": "models/smh60_1.4_5_11.stpz",
+      "turn": [
+       0,
+       -90,
+       180
+      ]
      }
     },
     {
@@ -209,6 +463,30 @@
       "shaft_thread": 4,
       "shaft_thread_depth": 10,
       "body_length": 129.5
+     }
+    },
+    {
+     "name": "8 9",
+     "size": {
+      "flange_square": 60,
+      "pilot": 40,
+      "pilot_height": 2.5,
+      "bolt_circle": 63,
+      "hole": 5.5,
+      "shaft": 9,
+      "shaft_length": 20,
+      "body_length": 131.5,
+      "key_width": 3,
+      "key_height": 3,
+      "key_over": 10.2
+     },
+     "model": {
+      "file": "models/smh60_1.4_8_9.stpz",
+      "turn": [
+       0,
+       -90,
+       180
+      ]
      }
     }
    ]
@@ -233,6 +511,58 @@
       "pilot_height": 3.5,
       "bolt_circle": 100,
       "hole": 6.5,
+      "shaft": 14,
+      "shaft_length": 30,
+      "key_width": 5,
+      "key_height": 5,
+      "key_over": 16,
+      "shaft_thread": 5,
+      "shaft_thread_depth": 12.5,
+      "body_length": 163.5
+     },
+     "model": {
+      "file": "models/smh82_8_14.stpz",
+      "turn": [
+       0,
+       0,
+       90
+      ]
+     }
+    },
+    {
+     "name": "8 19",
+     "size": {
+      "flange_square": 82,
+      "pilot": 80,
+      "pilot_height": 3.5,
+      "bolt_circle": 100,
+      "hole": 6.5,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16,
+      "body_length": 163.5
+     },
+     "model": {
+      "file": "models/smh82_8_19.stpz",
+      "turn": [
+       0,
+       0,
+       90
+      ]
+     }
+    },
+    {
+     "name": "7 14",
+     "size": {
+      "flange_square": 82,
+      "pilot": 60,
+      "pilot_height": 2.5,
+      "bolt_circle": 75,
+      "hole": 6,
       "shaft": 14,
       "shaft_length": 30,
       "key_width": 5,
@@ -272,6 +602,58 @@
       "key_over": 16,
       "shaft_thread": 5,
       "shaft_thread_depth": 12.5,
+      "body_length": 163.5
+     },
+     "model": {
+      "file": "models/smh82_8_14.stpz",
+      "turn": [
+       0,
+       0,
+       90
+      ]
+     }
+    },
+    {
+     "name": "8 19",
+     "size": {
+      "flange_square": 82,
+      "pilot": 80,
+      "pilot_height": 3.5,
+      "bolt_circle": 100,
+      "hole": 6.5,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16,
+      "body_length": 163.5
+     },
+     "model": {
+      "file": "models/smh82_8_19.stpz",
+      "turn": [
+       0,
+       0,
+       90
+      ]
+     }
+    },
+    {
+     "name": "7 14",
+     "size": {
+      "flange_square": 82,
+      "pilot": 60,
+      "pilot_height": 2.5,
+      "bolt_circle": 75,
+      "hole": 6,
+      "shaft": 14,
+      "shaft_length": 30,
+      "key_width": 5,
+      "key_height": 5,
+      "key_over": 16,
+      "shaft_thread": 5,
+      "shaft_thread_depth": 12.5,
       "body_length": 159
      }
     }
@@ -297,6 +679,58 @@
       "pilot_height": 3.5,
       "bolt_circle": 100,
       "hole": 6.5,
+      "shaft": 14,
+      "shaft_length": 30,
+      "key_width": 5,
+      "key_height": 5,
+      "key_over": 16,
+      "shaft_thread": 5,
+      "shaft_thread_depth": 12.5,
+      "body_length": 163.5
+     },
+     "model": {
+      "file": "models/smh82_8_14.stpz",
+      "turn": [
+       0,
+       0,
+       90
+      ]
+     }
+    },
+    {
+     "name": "8 19",
+     "size": {
+      "flange_square": 82,
+      "pilot": 80,
+      "pilot_height": 3.5,
+      "bolt_circle": 100,
+      "hole": 6.5,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16,
+      "body_length": 163.5
+     },
+     "model": {
+      "file": "models/smh82_8_19.stpz",
+      "turn": [
+       0,
+       0,
+       90
+      ]
+     }
+    },
+    {
+     "name": "7 14",
+     "size": {
+      "flange_square": 82,
+      "pilot": 60,
+      "pilot_height": 2.5,
+      "bolt_circle": 75,
+      "hole": 6,
       "shaft": 14,
       "shaft_length": 30,
       "key_width": 5,
@@ -336,6 +770,58 @@
       "key_over": 16,
       "shaft_thread": 5,
       "shaft_thread_depth": 12.5,
+      "body_length": 163.5
+     },
+     "model": {
+      "file": "models/smh82_8_14.stpz",
+      "turn": [
+       0,
+       0,
+       90
+      ]
+     }
+    },
+    {
+     "name": "8 19",
+     "size": {
+      "flange_square": 82,
+      "pilot": 80,
+      "pilot_height": 3.5,
+      "bolt_circle": 100,
+      "hole": 6.5,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16,
+      "body_length": 163.5
+     },
+     "model": {
+      "file": "models/smh82_8_19.stpz",
+      "turn": [
+       0,
+       0,
+       90
+      ]
+     }
+    },
+    {
+     "name": "7 14",
+     "size": {
+      "flange_square": 82,
+      "pilot": 60,
+      "pilot_height": 2.5,
+      "bolt_circle": 75,
+      "hole": 6,
+      "shaft": 14,
+      "shaft_length": 30,
+      "key_width": 5,
+      "key_height": 5,
+      "key_over": 16,
+      "shaft_thread": 5,
+      "shaft_thread_depth": 12.5,
       "body_length": 159
      }
     }
@@ -361,6 +847,58 @@
       "pilot_height": 3.5,
       "bolt_circle": 100,
       "hole": 6.5,
+      "shaft": 14,
+      "shaft_length": 30,
+      "key_width": 5,
+      "key_height": 5,
+      "key_over": 16,
+      "shaft_thread": 5,
+      "shaft_thread_depth": 12.5,
+      "body_length": 163.5
+     },
+     "model": {
+      "file": "models/smh82_8_14.stpz",
+      "turn": [
+       0,
+       0,
+       90
+      ]
+     }
+    },
+    {
+     "name": "8 19",
+     "size": {
+      "flange_square": 82,
+      "pilot": 80,
+      "pilot_height": 3.5,
+      "bolt_circle": 100,
+      "hole": 6.5,
+      "shaft": 19,
+      "shaft_length": 40,
+      "key_width": 6,
+      "key_height": 6,
+      "key_over": 21.5,
+      "shaft_thread": 6,
+      "shaft_thread_depth": 16,
+      "body_length": 163.5
+     },
+     "model": {
+      "file": "models/smh82_8_19.stpz",
+      "turn": [
+       0,
+       0,
+       90
+      ]
+     }
+    },
+    {
+     "name": "7 14",
+     "size": {
+      "flange_square": 82,
+      "pilot": 60,
+      "pilot_height": 2.5,
+      "bolt_circle": 75,
+      "hole": 6,
       "shaft": 14,
       "shaft_length": 30,
       "key_width": 5,
@@ -402,6 +940,14 @@
       "shaft_thread": 6,
       "shaft_thread_depth": 16,
       "body_length": 191.5
+     },
+     "model": {
+      "file": "models/smh100_5_19.stpz",
+      "turn": [
+       0,
+       -90,
+       0
+      ]
      }
     },
     {
@@ -453,6 +999,14 @@
       "shaft_thread": 6,
       "shaft_thread_depth": 16,
       "body_length": 191.5
+     },
+     "model": {
+      "file": "models/smh100_5_19.stpz",
+      "turn": [
+       0,
+       -90,
+       0
+      ]
      }
     },
     {
@@ -504,6 +1058,14 @@
       "shaft_thread": 6,
       "shaft_thread_depth": 16,
       "body_length": 191.5
+     },
+     "model": {
+      "file": "models/smh100_5_19.stpz",
+      "turn": [
+       0,
+       -90,
+       0
+      ]
      }
     },
     {
@@ -555,6 +1117,14 @@
       "shaft_thread": 6,
       "shaft_thread_depth": 16,
       "body_length": 191.5
+     },
+     "model": {
+      "file": "models/smh100_5_19.stpz",
+      "turn": [
+       0,
+       -90,
+       0
+      ]
      }
     },
     {
@@ -625,6 +1195,58 @@
       "shaft_thread_depth": 19,
       "body_length": 220
      }
+    },
+    {
+     "name": "5 24S",
+     "size": {
+      "flange_square": 145,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "frame": 115,
+      "shaft": 24,
+      "shaft_length": 50,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220
+     },
+     "model": {
+      "file": "models/smh115_5_24s.stpz",
+      "turn": [
+       0,
+       -90,
+       -90
+      ]
+     }
+    },
+    {
+     "name": "7 24",
+     "size": {
+      "flange_square": 130,
+      "pilot": 110,
+      "pilot_height": 3.5,
+      "bolt_circle": 130,
+      "hole": 9,
+      "frame": 115,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220,
+      "flange_thickness": 10
+     },
+     "model": {
+      "file": "models/smh115_7_24.stpz",
+      "turn": [
+       0,
+       -90,
+       -90
+      ]
+     }
     }
    ]
   },
@@ -675,6 +1297,58 @@
       "shaft_thread": 8,
       "shaft_thread_depth": 19,
       "body_length": 220
+     }
+    },
+    {
+     "name": "5 24S",
+     "size": {
+      "flange_square": 145,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "frame": 115,
+      "shaft": 24,
+      "shaft_length": 50,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220
+     },
+     "model": {
+      "file": "models/smh115_5_24s.stpz",
+      "turn": [
+       0,
+       -90,
+       -90
+      ]
+     }
+    },
+    {
+     "name": "7 24",
+     "size": {
+      "flange_square": 130,
+      "pilot": 110,
+      "pilot_height": 3.5,
+      "bolt_circle": 130,
+      "hole": 9,
+      "frame": 115,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220,
+      "flange_thickness": 10
+     },
+     "model": {
+      "file": "models/smh115_7_24.stpz",
+      "turn": [
+       0,
+       -90,
+       -90
+      ]
      }
     }
    ]
@@ -727,6 +1401,58 @@
       "shaft_thread_depth": 19,
       "body_length": 220
      }
+    },
+    {
+     "name": "5 24S",
+     "size": {
+      "flange_square": 145,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "frame": 115,
+      "shaft": 24,
+      "shaft_length": 50,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220
+     },
+     "model": {
+      "file": "models/smh115_5_24s.stpz",
+      "turn": [
+       0,
+       -90,
+       -90
+      ]
+     }
+    },
+    {
+     "name": "7 24",
+     "size": {
+      "flange_square": 130,
+      "pilot": 110,
+      "pilot_height": 3.5,
+      "bolt_circle": 130,
+      "hole": 9,
+      "frame": 115,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220,
+      "flange_thickness": 10
+     },
+     "model": {
+      "file": "models/smh115_7_24.stpz",
+      "turn": [
+       0,
+       -90,
+       -90
+      ]
+     }
     }
    ]
   },
@@ -778,6 +1504,58 @@
       "shaft_thread_depth": 19,
       "body_length": 220
      }
+    },
+    {
+     "name": "5 24S",
+     "size": {
+      "flange_square": 145,
+      "pilot": 130,
+      "pilot_height": 3.5,
+      "bolt_circle": 165,
+      "hole": 11,
+      "frame": 115,
+      "shaft": 24,
+      "shaft_length": 50,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220
+     },
+     "model": {
+      "file": "models/smh115_5_24s.stpz",
+      "turn": [
+       0,
+       -90,
+       -90
+      ]
+     }
+    },
+    {
+     "name": "7 24",
+     "size": {
+      "flange_square": 130,
+      "pilot": 110,
+      "pilot_height": 3.5,
+      "bolt_circle": 130,
+      "hole": 9,
+      "frame": 115,
+      "shaft": 24,
+      "shaft_length": 50,
+      "key_width": 8,
+      "key_height": 7,
+      "key_over": 27,
+      "shaft_thread": 8,
+      "shaft_thread_depth": 19,
+      "body_length": 220,
+      "flange_thickness": 10
+     },
+     "model": {
+      "file": "models/smh115_7_24.stpz",
+      "turn": [
+       0,
+       -90,
+       -90
+      ]
+     }
     }
    ]
   },
@@ -809,6 +1587,14 @@
       "shaft_thread": 8,
       "shaft_thread_depth": 19,
       "body_length": 243
+     },
+     "model": {
+      "file": "models/smh142_5_24.stpz",
+      "turn": [
+       0,
+       -90,
+       0
+      ]
      }
     }
    ]
@@ -841,6 +1627,14 @@
       "shaft_thread": 8,
       "shaft_thread_depth": 19,
       "body_length": 243
+     },
+     "model": {
+      "file": "models/smh142_5_24.stpz",
+      "turn": [
+       0,
+       -90,
+       0
+      ]
      }
     }
    ]
@@ -873,6 +1667,14 @@
       "shaft_thread": 8,
       "shaft_thread_depth": 19,
       "body_length": 243
+     },
+     "model": {
+      "file": "models/smh142_5_24.stpz",
+      "turn": [
+       0,
+       -90,
+       0
+      ]
      }
     }
    ]
@@ -905,6 +1707,14 @@
       "shaft_thread": 8,
       "shaft_thread_depth": 19,
       "body_length": 243
+     },
+     "model": {
+      "file": "models/smh142_5_24.stpz",
+      "turn": [
+       0,
+       -90,
+       0
+      ]
      }
     }
    ]
@@ -938,6 +1748,14 @@
       "shaft_thread": 12,
       "shaft_thread_depth": 32,
       "body_length": 306
+     },
+     "model": {
+      "file": "models/smh170_35_5_38.stpz",
+      "turn": [
+       180,
+       0,
+       180
+      ]
      }
     }
    ]
@@ -971,6 +1789,14 @@
       "shaft_thread": 12,
       "shaft_thread_depth": 32,
       "body_length": 306
+     },
+     "model": {
+      "file": "models/smh170_35_5_38.stpz",
+      "turn": [
+       180,
+       0,
+       180
+      ]
      }
     }
    ]
@@ -1004,6 +1830,14 @@
       "shaft_thread": 12,
       "shaft_thread_depth": 32,
       "body_length": 306
+     },
+     "model": {
+      "file": "models/smh170_35_5_38.stpz",
+      "turn": [
+       180,
+       0,
+       180
+      ]
      }
     }
    ]
@@ -1036,6 +1870,14 @@
       "shaft_thread": 12,
       "shaft_thread_depth": 32,
       "body_length": 306
+     },
+     "model": {
+      "file": "models/smh170_35_5_38.stpz",
+      "turn": [
+       180,
+       0,
+       180
+      ]
      }
     }
    ]

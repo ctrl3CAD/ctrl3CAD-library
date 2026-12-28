@@ -1,0 +1,32 @@
+{
+ "id": "parker_nx",
+ "name": "NX servo motors",
+ "category": "drives",
+ "kind": "drives",
+ "maker": "Parker",
+ "version": "1.0.0",
+ "summary": "14 low-cogging servo motors NX3 to NX8, 400 V, resolver, no brake: torques, speeds, inertia, mass and currents, with Parker's own 3D models",
+ "facts": [
+  {
+   "name": "Motors",
+   "value": 14
+  },
+  {
+   "name": "Rated torque",
+   "value": "1.36 to 43.4",
+   "unit": "N·m"
+  },
+  {
+   "name": "Speed",
+   "value": "2000 to 7000",
+   "unit": "rpm"
+  },
+  {
+   "name": "3D models of the maker",
+   "value": 9
+  }
+ ],
+ "licence": "The 3D models in 'models' are Parker's, published here with its permission; all rights to them stay with Parker. The values are facts from the maker's published data. drives.json itself: CC0-1.0",
+ "source": "https://s3.amazonaws.com/www.motionusa.com/Compumotor/2025/2025_NX_Series.pdf",
+ "note": "Resolver, no brake, connectors, IP65, shaft with a key (R7011); NX860V is cooled by a fan and has a terminal box (R9001). The size is measured on Parker's 3D models and agrees with the catalogue, whose lengths are 0.5 to 1.6 mm more; keys to DIN 6885. The length is to the back of the motor: the connectors reach further. Check the values against the maker's current data before ordering."
+}
