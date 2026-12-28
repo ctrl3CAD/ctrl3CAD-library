@@ -15,7 +15,7 @@ import models
 
 FOLDER = Path(__file__).resolve().parent.parent / "packages" / "drives" / "nord_ie3"
 SOURCE = "https://media.nord.com/res/Document/253286.pdf"
-NOTE = ("Catalogue M7000, issue 1425; depths of the centre threads by DIN 332-2. The peak torque is the one at standstill (MA). "
+NOTE = ("Catalogue M7000, issue 1425; depths of the centre threads by DIN 332-2, the eight holes of the flange of 450 mm by IEC 60072-1. The peak torque is the one at standstill (MA). "
         "BRE: with the brake that is standard for the motor, its torque, mass and inertia counted in.")
 
 # Type, kW, rpm, N·m, A at 400 V, MA/MN, kg·m2, kg.
@@ -72,7 +72,7 @@ def sizes(motor, braked):
     b, bb = LONGER.get(motor, (b, bb))
     yield "B3", dict(same, shaft_height=h, foot_across=a, foot_along=b, foot_from_shaft=c, foot_hole=k, foot_width=ab, foot_pad=aa, foot_length=bb, foot_thickness=ha)
     la, m, n, p, s, t = B5[h]
-    yield "B5", dict(same, flange_round=p, flange_thickness=la, pilot=n, pilot_height=t, bolt_circle=m, hole=s)
+    yield "B5", dict(same, flange_round=p, flange_thickness=la, pilot=n, pilot_height=t, bolt_circle=m, hole=s, **({"hole_count": 8} if m >= 400 else {}))
     if h in B14:
         m, n, p, s, deep, t = B14[h]
         yield "B14", dict(same, flange_round=p, pilot=n, pilot_height=t, bolt_circle=m, thread=s, thread_depth=deep)

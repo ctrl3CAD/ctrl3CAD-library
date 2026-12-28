@@ -5,7 +5,7 @@ Robots, motors, gearboxes and aluminium profiles for [ctrl3CAD](https://github.c
 | Category | What it holds |
 | --- | --- |
 | `robots` | 70 robots with their kinematics, limits, speeds and shapes: KUKA, ABB, FANUC, Yaskawa, Stäubli, Kawasaki |
-| `drives` | Motors and gearboxes with their makers' values, for **Drive Sizing**: Siemens 1FK7, Parker SMH, NORD IE3 and geared motors NORDBLOC.1, WEG W22 IE3, Neugart PLE |
+| `drives` | Motors and gearboxes with their makers' values, for **Drive Sizing**: Siemens 1FK7, Parker SMH, NORD IE3 and geared motors NORDBLOC.1 and UNICASE, WEG W22 IE3, Neugart PLE |
 | `profiles` | Aluminium profiles with T-slots, for **Structural Member** and **Aluminium Frame**: item, Bosch Rexroth, MiniTec, OpenBuilds V-Slot |
 
 > Values are taken from published data and models of others. Check them against the maker's current data sheet before relying on them.
@@ -52,6 +52,7 @@ The program makes the model and the drawing of a motor or gearbox itself, from t
 | `housing`, `housing_length`, `body_length` | round housing of a gearbox: diameter and length; length without the shaft |
 | `pilot`, `pilot_height`, `bolt_circle` | centring diameter and height, circle of the holes |
 | `hole`, or `thread` and `thread_depth` | through holes of the flange, or threads in it |
+| `hole_count` | how many there are, when not four; none stands on the axes |
 | `shaft`, `shaft_length`, `shaft_thread`, `shaft_thread_depth` | the shaft and the thread in its end |
 | `collar`, `collar_length` | the thicker part of the shaft at the flange |
 | `key_width`, `key_height`, `key_length`, `key_end`, `key_over` | parallel key: section, length, distance from the shaft's end, height over the shaft |

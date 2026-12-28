@@ -4,7 +4,7 @@
  "category": "drives",
  "kind": "drives",
  "maker": "NORD",
- "version": "1.2.0",
+ "version": "1.3.0",
  "summary": "65 three-phase motors IE3, 2, 4 and 6 poles, 400 V 50 Hz, with feet (B3), a flange (B5) or a face (B14), with and without a brake: power, torque, speed, inertia, mass and current",
  "facts": [
   {
@@ -33,5 +33,5 @@
  ],
  "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
  "source": "https://media.nord.com/res/Document/253286.pdf",
- "note": "Catalogue M7000, issue 1425; depths of the centre threads by DIN 332-2. The peak torque is the one at standstill (MA). BRE: with the brake that is standard for the motor, its torque, mass and inertia counted in. Check the values against the maker's current data before ordering."
+ "note": "Catalogue M7000, issue 1425; depths of the centre threads by DIN 332-2, the eight holes of the flange of 450 mm by IEC 60072-1. The peak torque is the one at standstill (MA). BRE: with the brake that is standard for the motor, its torque, mass and inertia counted in. Check the values against the maker's current data before ordering."
 }

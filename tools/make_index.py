@@ -23,7 +23,7 @@ KINDS = {"robot": "robot.json", "drives": "drives.json", "profiles": "profiles.j
 NAME = re.compile(r"[a-z0-9_-]{1,80}")
 PATH = re.compile(r"[A-Za-z0-9_-][A-Za-z0-9._ -]*(/[A-Za-z0-9_-][A-Za-z0-9._ -]*)*")
 
-SIZES = ("flange_square", "flange_corners", "flange_thickness", "pilot", "pilot_height", "bolt_circle", "hole", "thread", "thread_depth", "shaft", "shaft_length", "collar", "collar_length",
+SIZES = ("flange_square", "flange_corners", "flange_thickness", "pilot", "pilot_height", "bolt_circle", "hole", "hole_count", "thread", "thread_depth", "shaft", "shaft_length", "collar", "collar_length",
          "shaft_thread", "shaft_thread_depth", "key_width", "key_height", "key_length", "key_end", "key_over", "housing", "housing_length", "body_length", "frame", "flange_round", "shaft_height", "foot_across", "foot_along", "foot_from_shaft", "foot_hole", "foot_width", "foot_length", "foot_pad",
          "foot_thickness", "box_height", "box_width", "box_length",
          "foot_end", "gear_length", "gear_width", "gear_top", "gear_bottom", "motor_drop", "box_from")

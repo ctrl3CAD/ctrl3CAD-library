@@ -3,7 +3,7 @@
  "maker": "NORD",
  "source": "https://media.nord.com/res/Document/253286.pdf",
  "size_source": "https://media.nord.com/res/Document/253286.pdf",
- "size_note": "Catalogue M7000, issue 1425; depths of the centre threads by DIN 332-2. The peak torque is the one at standstill (MA). BRE: with the brake that is standard for the motor, its torque, mass and inertia counted in.",
+ "size_note": "Catalogue M7000, issue 1425; depths of the centre threads by DIN 332-2, the eight holes of the flange of 450 mm by IEC 60072-1. The peak torque is the one at standstill (MA). BRE: with the brake that is standard for the motor, its torque, mass and inertia counted in.",
  "sizes": {
   "63 SP B3": {
    "shaft": 11,
@@ -1464,6 +1464,7 @@
    "pilot_height": 5,
    "bolt_circle": 400,
    "hole": 17.5,
+   "hole_count": 8,
    "model_kind": "generated"
   },
   "225 SP BRE B3": {
@@ -1515,6 +1516,7 @@
    "pilot_height": 5,
    "bolt_circle": 400,
    "hole": 17.5,
+   "hole_count": 8,
    "model_kind": "generated"
   },
   "225 MP B3": {
