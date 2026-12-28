@@ -1,0 +1,41 @@
+{
+ "id": "nord_smi",
+ "name": "UNIVERSAL worm geared motors SK 1SMI 31, 1SMI 40, 1SMI 50, 1SMI 63 and 1SMI 75",
+ "category": "drives",
+ "kind": "drives",
+ "maker": "NORD",
+ "version": "1.3.0",
+ "summary": "172 UNIVERSAL worm geared motors SK 1SMI 31, 1SMI 40, 1SMI 50, 1SMI 63 and 1SMI 75, IE3, 400 V 50 Hz, with a solid or a hollow shaft, with feet, threads in its side or a flange: power, torque, speed, ratio, inertia and mass",
+ "facts": [
+  {
+   "name": "Geared motors",
+   "value": 172
+  },
+  {
+   "name": "Rated power",
+   "value": "0.12 to 4",
+   "unit": "kW"
+  },
+  {
+   "name": "Rated torque",
+   "value": "8 to 240",
+   "unit": "N·m"
+  },
+  {
+   "name": "Speed",
+   "value": "13.7 to 194.7",
+   "unit": "rpm"
+  },
+  {
+   "name": "Ratio",
+   "value": "7.5 to 100"
+  },
+  {
+   "name": "Generated 3D models",
+   "value": 98
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://media.nord.com/res/Document/284171.pdf",
+ "note": "The values are those of the output shaft. The peak torque is the least of what the gears take at a service factor of 1 (M2max) and what the motor gives at standstill. The inertia is the rotor's times the ratio squared, from catalogue M7000, without the gears. VX, AX: solid and hollow shaft with feet, VZ, AZ: with threads in the side; VF160, AF160: with a flange of 160 mm. Choices with a service factor under 1 are left out; which factor a machine needs, the catalogue G1000 says. The housing is drawn simplified, the outside, the mounting and the shaft are to size; no brake. Check the values against the maker's current data before ordering."
+}

@@ -5,7 +5,7 @@ Robots, motors, gearboxes and aluminium profiles for [ctrl3CAD](https://github.c
 | Category | What it holds |
 | --- | --- |
 | `robots` | 70 robots with their kinematics, limits, speeds and shapes: KUKA, ABB, FANUC, Yaskawa, Stäubli, Kawasaki |
-| `drives` | Motors and gearboxes with their makers' values, for **Drive Sizing**: Siemens 1FK7, Parker SMH, NORD IE3 and geared motors NORDBLOC.1 and UNICASE, WEG W22 IE3, Neugart PLE |
+| `drives` | Motors and gearboxes with their makers' values, for **Drive Sizing**: Siemens 1FK7, Parker SMH, NORD IE3 and geared motors with helical, parallel shaft, helical bevel and worm gears, WEG W22 IE3, Neugart PLE |
 | `profiles` | Aluminium profiles with T-slots, for **Structural Member** and **Aluminium Frame**: item, Bosch Rexroth, MiniTec, OpenBuilds V-Slot |
 
 > Values are taken from published data and models of others. Check them against the maker's current data sheet before relying on them.
@@ -52,7 +52,8 @@ The program makes the model and the drawing of a motor or gearbox itself, from t
 | `housing`, `housing_length`, `body_length` | round housing of a gearbox: diameter and length; length without the shaft |
 | `pilot`, `pilot_height`, `bolt_circle` | centring diameter and height, circle of the holes |
 | `hole`, or `thread` and `thread_depth` | through holes of the flange, or threads in it |
-| `hole_count` | how many there are, when not four; none stands on the axes |
+| `hole_count` | how many there are, when not four; they are spread evenly, none on the axes, unless the next two say otherwise |
+| `hole_angle`, `hole_step` | where the first stands, degrees from X, and how far the next one is |
 | `shaft`, `shaft_length`, `shaft_thread`, `shaft_thread_depth` | the shaft and the thread in its end |
 | `collar`, `collar_length` | the thicker part of the shaft at the flange |
 | `key_width`, `key_height`, `key_length`, `key_end`, `key_over` | parallel key: section, length, distance from the shaft's end, height over the shaft |
@@ -63,12 +64,20 @@ The program makes the model and the drawing of a motor or gearbox itself, from t
 | `box_height`, `box_width`, `box_length` | terminal box: from the axis to its top (AD), its sides |
 | `gear_length`, `gear_width`, `gear_top`, `gear_bottom` | geared motor: the housing of its gears behind the mounting face, its height over and under the axis (with feet it stands on the floor); `frame` is then the motor behind it |
 | `motor_drop` | geared motor: how much lower the motor's axis lies |
+| `motor_rise` | parallel shafts: how much higher the motor's axis lies; also of bevel and worm gears |
+| `gear_from`, `gear_depth` | parallel, bevel and worm gears: from the mounting face to the housing, and its depth along the output |
+| `gear_front`, `gear_back` | bevel and worm gears: from the output's axis to the housing's end away from the motor, and to the motor's side |
+| `motor_length`, `motor_depth` | the same: the motor's length, and how far its axis lies behind the mounting face; `gear_length` is then from the output's axis to the motor |
+| `recess` | how far the shoulder of the shaft, or the end of the hollow one, lies behind the mounting face |
+| `bore`, `bore_length` | a hollow shaft; `shaft` is then its outside, `key_width` and `key_over` those of its keyway, `collar_length` how far it stands before the mounting face |
+| `arm_hole`, `arm_height`, `arm_from`, `arm_width` | the eye that holds a gearbox on the shaft: its hole, over the output's axis, behind the mounting face, its width |
+| `foot_front`, `foot_middle` | feet of bevel and worm gears: from the output's axis to the holes away from the motor; from these to a third pair between |
 | `box_from` | how far the terminal box is behind the mounting face; of a geared motor, whose box stands at the side, behind the gears |
 | `foot_end` | from the front edge of the feet to their first holes, where it differs from the other end |
 
 A motor made with several mountings has `forms` instead of `size`: a list of `{"name": "B3", "size": {…}}`. The program shows one product for each. A size that many products share can stand once in `sizes` beside the lists, `{"572.1 80 SP B3": {…}}`; `size` is then its name.
 
-`pilot`, `shaft`, `shaft_length` and `body_length` are needed, for a motor with feet its `frame`, height and holes; without them the product is listed with its values alone. `tools/add_sizes.py` writes the sizes of Siemens and Neugart, `tools/add_motors.py` the package of WEG, `tools/add_nord_ie3.py` that of the NORD motors, `tools/add_nord_geared.py` those of the geared motors.
+`pilot`, `shaft`, `shaft_length` and `body_length` are needed, for a motor with feet its `frame`, height and holes; without them the product is listed with its values alone. `tools/add_sizes.py` writes the sizes of Siemens and Neugart, `tools/add_motors.py` the package of WEG, `tools/add_nord_ie3.py` that of the NORD motors, `tools/add_nord_geared.py` those of the helical geared motors and `tools/add_nord_units.py` those with parallel shafts, bevel and worm gears.
 
 ### The maker's own model
 

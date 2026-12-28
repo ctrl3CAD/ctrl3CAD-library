@@ -1,0 +1,41 @@
+{
+ "id": "nord_sk9016",
+ "name": "UNICASE helical bevel geared motors SK 9016.1 and 9017.1",
+ "category": "drives",
+ "kind": "drives",
+ "maker": "NORD",
+ "version": "1.2.0",
+ "summary": "112 UNICASE helical bevel geared motors SK 9016.1 and 9017.1, IE3, 400 V 50 Hz, with a solid or a hollow shaft, with feet or a flange: power, torque, speed, ratio, inertia and mass",
+ "facts": [
+  {
+   "name": "Geared motors",
+   "value": 112
+  },
+  {
+   "name": "Rated power",
+   "value": "0.12 to 4",
+   "unit": "kW"
+  },
+  {
+   "name": "Rated torque",
+   "value": "112 to 620",
+   "unit": "N·m"
+  },
+  {
+   "name": "Speed",
+   "value": "2.2 to 117",
+   "unit": "rpm"
+  },
+  {
+   "name": "Ratio",
+   "value": "12.51 to 629.56"
+  },
+  {
+   "name": "Generated 3D models",
+   "value": 32
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://media.nord.com/res/Document/284171.pdf",
+ "note": "The values are those of the output shaft. The peak torque is the least of what the gears take at a service factor of 1 (M2max) and what the motor gives at standstill. The inertia is the rotor's times the ratio squared, from catalogue M7000, without the gears. V: solid shaft and feet, AX: hollow shaft and feet; VF250, AF250: with a flange of 250 mm. Choices with a service factor under 1 are left out; which factor a machine needs, the catalogue G1000 says. The housing is drawn simplified, the outside, the mounting and the shaft are to size; no brake. Check the values against the maker's current data before ordering."
+}

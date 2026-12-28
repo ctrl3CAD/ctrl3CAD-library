@@ -1,0 +1,41 @@
+{
+ "id": "nord_sk92772",
+ "name": "NORDBLOC.1 helical bevel geared motors SK 92772.1 and 93772.1",
+ "category": "drives",
+ "kind": "drives",
+ "maker": "NORD",
+ "version": "1.1.0",
+ "summary": "109 NORDBLOC.1 helical bevel geared motors SK 92772.1 and 93772.1, IE3, 400 V 50 Hz, with a solid or a hollow shaft, with threads in its side or a flange: power, torque, speed, ratio, inertia and mass",
+ "facts": [
+  {
+   "name": "Geared motors",
+   "value": 109
+  },
+  {
+   "name": "Rated power",
+   "value": "0.25 to 7.5",
+   "unit": "kW"
+  },
+  {
+   "name": "Rated torque",
+   "value": "101 to 688",
+   "unit": "N·m"
+  },
+  {
+   "name": "Speed",
+   "value": "21 to 352",
+   "unit": "rpm"
+  },
+  {
+   "name": "Ratio",
+   "value": "4.17 to 66.96"
+  },
+  {
+   "name": "Generated 3D models",
+   "value": 48
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://media.nord.com/res/Document/284171.pdf",
+ "note": "The values are those of the output shaft. The peak torque is the least of what the gears take at a service factor of 1 (M2max) and what the motor gives at standstill. The inertia is the rotor's times the ratio squared, from catalogue M7000, without the gears. V: solid shaft, A: hollow shaft; VF160, AF160: with a flange of 160 mm. Choices with a service factor under 1 are left out; which factor a machine needs, the catalogue G1000 says. The housing is drawn simplified, the outside, the mounting and the shaft are to size; no brake. Check the values against the maker's current data before ordering."
+}

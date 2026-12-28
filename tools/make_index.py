@@ -26,7 +26,9 @@ PATH = re.compile(r"[A-Za-z0-9_-][A-Za-z0-9._ -]*(/[A-Za-z0-9_-][A-Za-z0-9._ -]*
 SIZES = ("flange_square", "flange_corners", "flange_thickness", "pilot", "pilot_height", "bolt_circle", "hole", "hole_count", "thread", "thread_depth", "shaft", "shaft_length", "collar", "collar_length",
          "shaft_thread", "shaft_thread_depth", "key_width", "key_height", "key_length", "key_end", "key_over", "housing", "housing_length", "body_length", "frame", "flange_round", "shaft_height", "foot_across", "foot_along", "foot_from_shaft", "foot_hole", "foot_width", "foot_length", "foot_pad",
          "foot_thickness", "box_height", "box_width", "box_length",
-         "foot_end", "gear_length", "gear_width", "gear_top", "gear_bottom", "motor_drop", "box_from")
+         "foot_end", "gear_length", "gear_width", "gear_top", "gear_bottom", "motor_drop", "box_from",
+         "hole_angle", "hole_step", "motor_rise", "recess", "gear_from", "gear_depth", "gear_front", "gear_back", "motor_length", "motor_depth", "foot_front", "foot_middle", "bore", "bore_length",
+         "arm_hole", "arm_height", "arm_from", "arm_width")
 FOOT = ("frame", "shaft_height", "foot_across", "foot_along", "foot_from_shaft", "foot_hole", "shaft", "shaft_length", "body_length")
 
 
@@ -144,12 +146,14 @@ def drives(data, wrong):
                     continue
                 if key not in SIZES or not isinstance(value, (int, float)) or value <= 0:
                     wrong(f"{name}: size '{key}' is not known or not a number over 0")
-            needed = FOOT if "shaft_height" in size else ("pilot", "shaft", "shaft_length", "body_length")
+            unit = "gear_depth" in size  # its output beside or square to its motor
+            needed = [key for key in ("frame", "shaft", "body_length", "gear_depth", "gear_width", "gear_top", "shaft_height" if "shaft_height" in size else "gear_bottom") + (("bore", "bore_length") if "bore" in size else ("shaft_length",)) +
+                      (("gear_front", "gear_back", "motor_length", "motor_depth") if "gear_front" in size else ("gear_length", "motor_rise"))] if unit else FOOT if "shaft_height" in size else ("pilot", "shaft", "shaft_length", "body_length")
             if size and any(key not in size for key in needed):
                 wrong(f"{name}: its size lacks one of {', '.join(needed)}")
             if size.get("key_length") and not size.get("key_end"):
                 wrong(f"{name}: a key of a said length needs its 'key_end', from the shaft's end")
-            if one.get("type") == "geared" and any(key not in size for key in ("gear_length", "gear_width", "gear_top", "frame")):
+            if one.get("type") == "geared" and not unit and any(key not in size for key in ("gear_length", "gear_width", "gear_top", "frame")):
                 wrong(f"{name}: a geared motor has the sizes of its gears and its motor")
         for part in [one, *forms, *[data["sizes"][p["size"]] for p in forms or [one] if isinstance(p.get("size"), str) and p["size"] in data.get("sizes", {})]]:
             model = part.get("model")
