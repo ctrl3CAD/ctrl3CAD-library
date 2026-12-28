@@ -11,11 +11,11 @@ A file of a folder is named by its size, "572.1 80 SP B3" as 572-1_80_SP_B3.step
 words does not matter. One that does not fit is named with the reason and the others are added.
 
 The third one gives a size (or a product, or a product and its mounting) the maker's STEP file: packs it
-into models/, finds how it lies, compares it with the catalogue's size and marks it "original". Shared sizes with the
-same dimensions take the model too. Without --apply nothing is written, only said what would be. It fails, and leaves everything as it was, when the
-drive's axis is not found or the model is more than 2 mm off the catalogue; look at it then. --turn and
---shift give its place by hand. After it run tools/make_index.py. The maker has to allow passing its
-models on; say so in the package's "licence".
+into models/, finds how it lies, compares it with the catalogue's size and marks it "original". Shared
+sizes with the same dimensions take the model too. Without --apply nothing is written, only said what
+would be. It fails, and leaves everything as it was, when the drive's axis is not found or the model is
+more than 2 mm off the catalogue; look at it then. --turn and --shift give its place by hand. After it
+run tools/make_index.py. The maker has to allow passing its models on; say so in the "licence".
 """
 import argparse
 import gzip
