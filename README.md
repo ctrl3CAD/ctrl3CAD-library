@@ -54,6 +54,7 @@ The program makes the model and the drawing of a motor or gearbox itself, from t
 | `hole`, or `thread` and `thread_depth` | through holes of the flange, or threads in it |
 | `hole_count` | how many there are, when not four; they are spread evenly, none on the axes, unless the next two say otherwise |
 | `hole_angle`, `hole_step` | where the first stands, degrees from X, and how far the next one is |
+| `hole_angles` | or where each of them stands: a list of degrees |
 | `shaft`, `shaft_length`, `shaft_thread`, `shaft_thread_depth` | the shaft and the thread in its end |
 | `collar`, `collar_length` | the thicker part of the shaft at the flange |
 | `key_width`, `key_height`, `key_length`, `key_end`, `key_over` | parallel key: section, length, distance from the shaft's end, height over the shaft |
@@ -72,6 +73,11 @@ The program makes the model and the drawing of a motor or gearbox itself, from t
 | `bore`, `bore_length` | a hollow shaft; `shaft` is then its outside, `key_width` and `key_over` those of its keyway, `collar_length` how far it stands before the mounting face |
 | `arm_hole`, `arm_height`, `arm_from`, `arm_width` | the eye that holds a gearbox on the shaft: its hole, over the output's axis, behind the mounting face, its width |
 | `foot_front`, `foot_middle` | feet of bevel and worm gears: from the output's axis to the holes away from the motor; from these to a third pair between |
+| `cover`, `cover_length` | the cover of a shrink disc on the hollow shaft, behind the housing; the bore ends under it |
+| `flange_side`, `socket`, `socket_depth` | a flange with straight sides (`flange_round` is the same number) and slots over its corners; a centring let into it |
+| `side_along`, `side_up`, `side_hole`, `side_ahead`, `side_low`, `side_width`, `side_thickness`, `side_length`, `side_height` | feet at the sides, for a wall: their holes along the output and up, how far the front ones stand before the mounting face and the lower ones under the axis; over both sides; thickness, length and height of a foot |
+| `fore_length`, `fore_below`, `fore_above`, `fore_width`, `fore_drop` | gears before the gears: from the housing to the motor, below and over the axis they turn, their width, how much lower the motor stands |
+| `fore_side`, `fore_rise`, `fore_front`, `fore_depth` | when these are worm gears the motor lies along the output: from the housing to its axis, how much higher it is, and the fore housing before and behind the middle; `fore_length` is then from the middle to the motor |
 | `box_from` | how far the terminal box is behind the mounting face; of a geared motor, whose box stands at the side, behind the gears |
 | `foot_end` | from the front edge of the feet to their first holes, where it differs from the other end |
 

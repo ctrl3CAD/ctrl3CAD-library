@@ -1,0 +1,41 @@
+{
+ "id": "nord_si",
+ "name": "UNIVERSAL modular worm geared motors SK 1SI 31, 1SI 40, 1SI 50, 1SI 63 and 1SI 75",
+ "category": "drives",
+ "kind": "drives",
+ "maker": "NORD",
+ "version": "1.0.0",
+ "summary": "202 UNIVERSAL modular worm geared motors SK 1SI 31, 1SI 40, 1SI 50, 1SI 63 and 1SI 75, IE3, 400 V 50 Hz, with a hollow or a plug-in shaft, with threads in its side or a flange: power, torque, speed, ratio, inertia and mass",
+ "facts": [
+  {
+   "name": "Geared motors",
+   "value": 202
+  },
+  {
+   "name": "Rated power",
+   "value": "0.12 to 4",
+   "unit": "kW"
+  },
+  {
+   "name": "Rated torque",
+   "value": "5 to 240",
+   "unit": "N·m"
+  },
+  {
+   "name": "Speed",
+   "value": "13.7 to 292",
+   "unit": "rpm"
+  },
+  {
+   "name": "Ratio",
+   "value": "5 to 100"
+  },
+  {
+   "name": "Generated 3D models",
+   "value": 72
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://media.nord.com/res/Document/284171.pdf",
+ "note": "The values are those of the output shaft. The peak torque is the least of what the gears take at a service factor of 1 (M2max) and what the motor gives at standstill. The inertia is the rotor's times the ratio squared, from catalogue M7000, without the gears. A: hollow shaft, VA: with the plug-in shaft; VF160, AF160: with a flange of 160 mm. Choices with a service factor under 1 are left out; which factor a machine needs, the catalogue G1000 says. Speeds the catalogue rounds too far are worked out by the ratio. The housing is drawn simplified, the outside, the mounting and the shaft are to size; no brake. Check the values against the maker's current data before ordering."
+}

@@ -28,7 +28,9 @@ SIZES = ("flange_square", "flange_corners", "flange_thickness", "pilot", "pilot_
          "foot_thickness", "box_height", "box_width", "box_length",
          "foot_end", "gear_length", "gear_width", "gear_top", "gear_bottom", "motor_drop", "box_from",
          "hole_angle", "hole_step", "motor_rise", "recess", "gear_from", "gear_depth", "gear_front", "gear_back", "motor_length", "motor_depth", "foot_front", "foot_middle", "bore", "bore_length",
-         "arm_hole", "arm_height", "arm_from", "arm_width")
+         "arm_hole", "arm_height", "arm_from", "arm_width", "cover", "cover_length", "flange_side", "socket", "socket_depth",
+         "side_along", "side_up", "side_hole", "side_ahead", "side_low", "side_width", "side_thickness", "side_length", "side_height",
+         "fore_length", "fore_below", "fore_above", "fore_width", "fore_drop", "fore_side", "fore_rise", "fore_front", "fore_depth")
 FOOT = ("frame", "shaft_height", "foot_across", "foot_along", "foot_from_shaft", "foot_hole", "shaft", "shaft_length", "body_length")
 
 
@@ -143,6 +145,8 @@ def drives(data, wrong):
                 size = data["sizes"][size]
             for key, value in size.items():
                 if shared and key in ("model", "model_kind"):
+                    continue
+                if key == "hole_angles" and isinstance(value, list) and 0 < len(value) <= 24 and all(isinstance(x, (int, float)) for x in value):
                     continue
                 if key not in SIZES or not isinstance(value, (int, float)) or value <= 0:
                     wrong(f"{name}: size '{key}' is not known or not a number over 0")

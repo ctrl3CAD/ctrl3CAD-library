@@ -1,0 +1,41 @@
+{
+ "id": "nord_double_helical",
+ "name": "Double helical geared motors SK 12/02, 22/02, 32/12, 42/12, 52/12, 63/22, 73/22, 63/23, 73/23, 73/32, 83/32, 83/33N, 83/42, 93/42, 93/43, 93/52, 103/52 and 103/53",
+ "category": "drives",
+ "kind": "drives",
+ "maker": "NORD",
+ "version": "1.0.0",
+ "summary": "477 double helical geared motors SK 12/02, 22/02, 32/12, 42/12, 52/12, 63/22, 73/22, 63/23, 73/23, 73/32, 83/32, 83/33N, 83/42, 93/42, 93/43, 93/52, 103/52 and 103/53, IE3, 400 V 50 Hz, with feet or a flange: power, torque, speed, ratio, inertia and mass",
+ "facts": [
+  {
+   "name": "Geared motors",
+   "value": 477
+  },
+  {
+   "name": "Rated power",
+   "value": "0.12 to 22",
+   "unit": "kW"
+  },
+  {
+   "name": "Rated torque",
+   "value": "51.5 to 20386",
+   "unit": "N·m"
+  },
+  {
+   "name": "Speed",
+   "value": "0.107 to 17",
+   "unit": "rpm"
+  },
+  {
+   "name": "Ratio",
+   "value": "87.73 to 12783.24"
+  },
+  {
+   "name": "Generated 3D models",
+   "value": 149
+  }
+ ],
+ "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
+ "source": "https://media.nord.com/res/Document/284171.pdf",
+ "note": "The values are those of the output shaft. The peak torque is the least of what the gears take at a service factor of 1 (M2max) and what the motor gives at standstill. The inertia is the rotor's times the ratio squared, from catalogue M7000, without the gears. B3: with feet; F160: with a flange of 160 mm. Choices with a service factor under 1 are left out; which factor a machine needs, the catalogue G1000 says. Speeds the catalogue rounds too far are worked out by the ratio. The housing is drawn simplified, the outside, the mounting and the shaft are to size; no brake. Check the values against the maker's current data before ordering."
+}

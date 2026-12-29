@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes the packages of NORD's parallel shaft, helical bevel and worm geared motors.
+"""Writes the packages of NORD's parallel shaft, helical bevel and worm geared motors, and of those with gears before the gears.
 
     tools/add_nord_units.py G1000.pdf
 
@@ -8,8 +8,9 @@ are read from its selection tables, the sizes of the motors from the tables unde
 sizes of the gears are read off the drawings themselves and stand below. Every line is checked: the
 speed by the ratio, the torque by the power, the ratio by the tables of what each size is built with
 or by two other motors that have it too.
-A motor without a column under the drawing is left out and named; so are gears behind gears
-(SK 2282/02). Needs pdftotext (poppler).
+Gears before gears (SK 2282/02) are the main ones with the others before them: their length is read off
+their own drawings, their outline is that of the helical gears of their size, their motor stands as behind those.
+A motor without a column under the drawing is left out and named. Needs pdftotext (poppler).
 """
 import json
 import re
@@ -17,6 +18,7 @@ import subprocess
 import sys
 
 import models
+import add_nord_geared
 from add_nord_geared import DRIVES, ROTOR, SOURCE, VERSION, clean, number
 
 THREAD = {5: 12.5, 6: 16, 10: 22, 12: 28, 16: 36, 20: 42, 24: 50, 30: 60, 36: 74}  # depth, DIN 332-2 form D
@@ -50,6 +52,15 @@ def flange(of):
     return {"flange_round": a1, "flange_thickness": c1, "pilot": b1, "pilot_height": f1, "bolt_circle": e1, "hole": s1, **({"hole_count": count} if count != 4 else {})}
 
 
+def clamped(cover, long_, bore, length):
+    """With a shrink disc: no keyway, the hollow shaft longer, a cover behind the housing."""
+    return {"cover": cover, "cover_length": long_, "bore": bore, "bore_length": length}
+
+
+def smooth(size):
+    return {key: value for key, value in size.items() if key not in ("key_width", "key_over")}
+
+
 def motor(m, side):
     return dict(frame=m["g"], box_height=m["g1"], box_width=m["p"], box_length=m["n"], box_from=m["m"], **side)
 
@@ -60,9 +71,9 @@ def motor(m, side):
 # face; flanges.
 PARALLEL = {
     "0182": [("0182.1", 430, 2, (0, 100, 141, 74, 254, 100), (25, 140, 14, 10), D25, (25, 40, 104, 8, 28.3), {"bolt_circle": 86, "thread": 8, "thread_depth": 15, "hole_angle": 90}, [F160])],
-    "0282": [("0282.1", 431, 3, (9, 118, 160, 79, 256, 114), (43.5, 158, 14, 12), D25, (25, 45, 120, 8, 28.3), {"pilot": 80, "pilot_height": 3, "collar": 110}, [F160])],
-    "1282": [("1282.1", 434, 3, (8, 155, 168, 94, 300, 137), (45, 165, 11, 14), D30, (30, 50, 161, 8, 33.3), {"pilot": 80, "pilot_height": 3, "collar": 140}, [F200]),
-             ("1382.1", 438, 3, (8, 155, 168, 94, 300, 137), (45, 165, 11, 14), D30, (30, 50, 158, 8, 33.3), {"pilot": 80, "pilot_height": 3, "collar": 140}, [F200]),
+    "0282": [("0282.1", 431, 3, (9, 118, 160, 79, 256, 114), (43.5, 158, 14, 12), D25, (25, 45, 120, 8, 28.3), {"pilot": 80, "pilot_height": 3, "collar": 110, "bolt_circle": 94, "thread": 8, "thread_depth": 16, "hole_angles": [90, 168, 245, 295, 12]}, [F160])],
+    "1282": [("1282.1", 434, 3, (8, 155, 168, 94, 300, 137), (45, 165, 11, 14), D30, (30, 50, 161, 8, 33.3), {"pilot": 80, "pilot_height": 3, "collar": 140, "bolt_circle": 102, "thread": 8, "thread_depth": 13, "hole_angles": [45, 135, 215, 325]}, [F200]),
+             ("1382.1", 438, 3, (8, 155, 168, 94, 300, 137), (45, 165, 11, 14), D30, (30, 50, 158, 8, 33.3), {"pilot": 80, "pilot_height": 3, "collar": 140, "bolt_circle": 102, "thread": 8, "thread_depth": 13, "hole_angles": [45, 135, 215, 325]}, [F200]),
              ("1282", 441, 0, (4, 115, 157, 77, 260, 122), (34, 165, 11, 14), D30, (30, 45, 122, 8, 33.3), {}, [F200])],
     "2282": [(g, p, 0, (5, 126, 191, 90, 327, rise), (38, 211, 14, 16), D35, (35, 50, 139, 10, 38.3), {}, [(250, 180, 16, 215, 4, 13.5, 4)]) for g, p, rise in (("2282", 442, 147), ("2382", 443, 104.5))],
     "3282": [(g, p, 0, (6, 162, 226, 106, 384, rise), (39, 250, 14, 18), D45, (40, 55, 174, 12, 43.3), {}, [F250, (300, 230, 20, 265, 4, 13.5, 4)]) for g, p, rise in (("3282", 444, 178), ("3382", 445, 128))],
@@ -77,7 +88,25 @@ PARALLEL = {
 }
 
 
+# Threads in the face: its diameter, the centring, how thick it is with that, circle, height of the centring, thread, its depth (eight of them from size 6 on, else six).
+FACE = {"1282": (140, 95, 13, 115, 6, 8, 13), "22": (160, 110, 12, 130, 5, 8, 13), "32": (200, 130, 7, 165, 7, 10, 16), "42": (230, 160, 11, 194, 5, 12, 20), "52": (250, 180, 9, 215, 5, 12, 20),
+        "62": (300, 230, 11, 265, 4, 12, 20), "72": (350, 250, 11, 300, 5, 16, 25), "82": (400, 300, 13, 350, 5, 16, 25), "92": (450, 350, 14, 400, 7, 20, 30)}
+# Feet at the sides: holes along the shaft and up, thickness, length, height, hole, the lower holes under the axis, the front ones before the end of the hollow shaft, over both sides.
+WALL = {"1282": (142, 80, 16, 164, 30, 11, 43, 7, 170), "22": (165, 80, 20, 195, 36, 13, 49, 5.5, 200), "32": (195, 125, 25, 225, 40, 13, 62, 11, 236), "42": (220, 125, 28, 260, 45, 18, 73, 9.5, 280),
+        "52": (250, 175, 35, 290, 45, 18, 90, 12.5, 320), "62": (330, 195, 40, 390, 70, 26, 101, 26, 360), "72": (370, 215, 45, 440, 90, 33, 113, 30, 424), "82": (420, 240, 60, 500, 110, 33, 124, 26, 500),
+        "92": (470, 360, 70, 570, 100, 45, 180, 25, 640), "10382.1": (450, 420, 100, 530, 110, 39, 210, 13, 680), "11382.1": (500, 600, 170, 600, 120, 45, 300, 8, 820)}
+# With a shrink disc: its cover and how long that is behind the housing, the bore, the hollow shaft's length.
+DISC = {"1282.1": (99, 67, 30, 202), "1382.1": (99, 67, 30, 202), "1282": (86, 55, 30, 162), "22": (99, 78, 35, 195), "32": (136, 78, 40, 225), "42": (136, 88, 50, 261), "52": (182, 95, 60, 295),
+        "62": (194, 110, 70, 370), "72": (222, 109, 80, 395), "82": (306, 134, 100, 456), "92": (364, 160, 125, 535), "10382.1": (455, 185, 160, 619), "11382.1": (455, 255, 180, 729)}
+
+
+def by_size(table, gear):
+    """SK 3282 and SK 3382 have the same housing."""
+    return table.get(gear) or (table.get(gear[0] + "2") if re.fullmatch(r"[2-9][23]82", gear) else None)
+
+
 def parallel(build, m):
+    gear = build[0]
     _, _, ahead, (before, depth, width, bottom, whole, rise), (eye, over, hole, wide), shaft, bore, face, flanges = build
     start = m["k1"] - m["o"] - ahead  # from the mounting face to the motor
     housing = motor(m, dict(gear_depth=depth, gear_width=width, gear_bottom=bottom, gear_top=whole - bottom, motor_rise=rise, arm_height=over, arm_hole=hole, arm_width=wide))
@@ -89,12 +118,28 @@ def parallel(build, m):
            "A": {**housing, **hollow(*bore), **face, "gear_from": before, "gear_length": start, "arm_from": eye - ahead, **({"collar_length": end} if end > 0 else {"recess": -end})}}
     if ahead == 2:
         out["V"]["collar"], out["V"]["collar_length"] = 74, 2
+    disc, face_, wall = by_size(DISC, gear), by_size(FACE, gear), by_size(WALL, gear)
+    if disc:
+        out["ASH"] = {**smooth(out["A"]), **clamped(disc[0], disc[1], disc[2], disc[3])}
+    if face_:
+        a1, b1, c1, e1, f1, thread, deep = face_
+        threads = {"pilot": b1, "pilot_height": f1, "collar": a1, "bolt_circle": e1, "thread": thread, "thread_depth": deep, "gear_from": c1 - f1, "gear_depth": depth - c1, "gear_length": start - before - f1, "arm_from": eye - before - f1,
+                   **({"hole_count": 8} if gear[0] in "6789" else {"hole_count": 6, "hole_angle": 60, "hole_step": 60})}
+        out["VZ"] = {**out["V"], **threads, "shaft_length": length + before + f1}
+        out["AZ"] = {**out["A"], **threads, "collar_length": before + f1}
+        out["AZSH"] = {**smooth(out["AZ"]), **clamped(disc[0], disc[1], disc[2], disc[3])}
+    if wall:
+        a, b, c, e, n, s, low, front, across = wall
+        at_wall = dict(side_along=a, side_up=b, side_thickness=c, side_length=e, side_height=n, side_hole=s, side_low=low, side_ahead=front, side_width=across)
+        out["VX"], out["AX"] = {**out["V"], **at_wall}, {**out["A"], **at_wall}
     further = m["k2"] - m["k1"] + ahead  # the flange stands before the other mounting face
     beyond = m.get("k3", m["k"]) - m["k2"]
     for f in flanges:
         common = {**housing, **flange(f), "gear_from": before + further, "gear_length": start + further, "arm_from": eye - ahead + further}
         out[f"VF{f[0]}"] = {**common, **solid(shaft), "shaft_length": beyond, "recess": length - beyond}
         out[f"AF{f[0]}"] = {**common, **hollow(*bore), "recess": further - end}
+        if disc and not ahead:
+            out[f"AFSH{f[0]}"] = {**smooth(out[f"AF{f[0]}"]), **clamped(disc[0], disc[1], disc[2], disc[3])}
     for size in out.values():
         size["body_length"] = size["gear_length"] + m["o"]
     return out
@@ -141,16 +186,23 @@ BLOC = {
 }
 
 
+# Their shrink discs: cover, its length behind the housing, bore, the hollow shaft's length.
+BLOC_DISC = {20: (62, 26, 20, 118), 40: (77.4, 40, 25, 149), 50: (86, 51, 25, 157), 60: (99, 64, 30, 181), 75: (127, 64, 35, 210), 85: (119, 67, 40, 242)}
+
+
 def bloc(build, m):
     _, front, back, below, top, half, shoulder, rise, feet, (circle, thread, deep), (shaft, bore), further, flanges = build
     face = {"bolt_circle": circle, "thread": thread, "thread_depth": deep, "hole_angle": 90}
     side = angled(m, front, back, below, top - below, half, rise, m["k"], 0.0, feet)
     out = {"V": {**side, **solid(shaft), **face, "shaft_length": shaft[1] + shoulder, "collar": bore[1], "collar_length": shoulder},
            "A": {**side, **hollow(*bore), **face, "collar_length": bore[2] / 2 - half}}
+    disc = clamped(*BLOC_DISC[20 if bore[0] == 20 else bore[1]])
+    out["ASH"] = {**smooth(out["A"]), **disc}
     for f in flanges:
         side = angled(m, front, back, below, top - below, half, rise, m["k"], further)
         out[f"VF{f[0]}"] = {**side, **solid(shaft), **flange(f)}
         out[f"AF{f[0]}"] = {**side, **hollow(*bore), **flange(f), "recess": half + further - bore[2] / 2}
+        out[f"AFSH{f[0]}"] = {**smooth(out[f"AF{f[0]}"]), **disc}
     return out
 
 
@@ -169,6 +221,11 @@ U2 = {
     "9092": ((315, 590, 500, 815), 295, 305, (480, 200, 540, 33, 50, 270), (140, 250, 30, 36, 20, 220, 15, 148), (120, 160, 610, 32, 127.4), (311, 500, 815), 368, (150, 200, 610, 36, 158.4), [F660]),
     "9096": ((355, 605, 600, 966), 326.5, 337, (540, 215, 620, 39, 50, 310), (190, 320, 36, 45, 25, 300, 10, 200), (160, 200, 674, 40, 169.4), (350, 600, 966), 410, (160, 200, 674, 40, 169.4), [(660, 550, 35, 600, 8, 26, 8)]),
 }
+# With threads in the side: front, half, centring and its height, circle, thread, depth; the shrink disc: to its cover's end from the middle, the cover, the bore, the hollow shaft's length.
+SIDE = {"9012": ((85, 68, 95, 3, 115, 8, 13), (135, 99, 35, 188)), "9016": ((85, 68, 95, 3, 115, 8, 13), (146, 99, 40, 188)), "9022": ((102, 82, 110, 4, 130, 8, 13), (151, 120, 40, 226)),
+        "9032": ((126, 97, 130, 3, 165, 10, 16), (173, 136, 50, 260)), "9042": ((154, 108, 180, 7, 215, 12, 20), (203, 182, 60, 305)), "9052": ((184, 141, 230, 4, 265, 12, 20), (251, 237, 70, 380)),
+        "9072": ((218, 165, 250, 5, 300, 16, 25), (280, 258, 95, 430)), "9082": ((240, 195, 300, 7, 350, 16, 25), (329, 306, 110, 500)), "9086": ((265, 235, 350, 7, 400, 20, 30), (395, 364, 125, 602)),
+        "9092": ((311, 288, 350, 7, 400, 20, 30), (448, 364, 150, 710)), "9096": ((344, 320, 450, 6.5, 500, 24, 36), (505, 395, 160, 804))}
 BEVEL = {"9012.1": (590, "9012", 10), "9013.1": (592, "9012", 40), "9016.1": (594, "9016", 10), "9017.1": (596, "9016", 40), "9022.1": (598, "9022", 14), "9023.1": (600, "9022", 44), "9032.1": (602, "9032", 24), "9033.1": (604, "9032", 74),
          "9042.1": (606, "9042", 36), "9043.1": (608, "9042", 97), "9052.1": (610, "9052", 41), "9053.1": (612, "9052", 117), "9072.1": (614, "9072", 55.7), "9082.1": (616, "9082", 52), "9086.1": (618, "9086", 89), "9092.1": (620, "9092", 100), "9096.1": (622, "9096", 112)}
 
@@ -178,10 +235,17 @@ def bevel(build, m):
     (front, back, height, top), half, shoulder, feet, shaft, bore, (front_, below, top_), at, bore_, flanges = U2[size]
     out = {"V": {**angled(m, front, back, height, top - height, half, -lower, m["k"], shoulder - half, feet), **solid(shaft)},
            "AX": {**angled(m, front, back, height, top - height, half, -lower, m["k"], bore[2] / 2 - half, feet), **hollow(*bore)}}
+    (front_z, half_z, pilot, high, circle, thread, deep), (reach, cover, hole, long_) = SIDE[size]
+    side = {**angled(m, front_z, back, below, top_ - below, half_z, -lower, m["k1"] - front_ + front_z, 0.0), "pilot": pilot, "pilot_height": high, "bolt_circle": circle, "thread": thread, "thread_depth": deep,
+            "hole_count": 7, "hole_angle": 337.5 if front_z > 200 else 315, "hole_step": 45}
+    out["VZ"] = {**side, **solid(shaft), "shaft_length": shoulder + shaft[1] - half_z}
+    out["AZ"] = {**side, **hollow(*bore_), "collar_length": bore_[2] / 2 - half_z}
+    out["AZSH"] = {**smooth(out["AZ"]), **clamped(cover, reach - half_z, hole, long_)}
     side = angled(m, front_, back, below, top_ - below, half, -lower, m["k1"], at - half)
     for f in flanges:
         out[f"VF{f[0]}"] = {**side, **solid(shaft), **flange(f), "shaft_length": shoulder + shaft[1] - at, "recess": at - shoulder}
         out[f"AF{f[0]}"] = {**side, **hollow(*bore_), **flange(f), "recess": at - bore_[2] / 2}
+        out[f"AFSH{f[0]}"] = {**smooth(out[f"AF{f[0]}"]), **clamped(cover, reach - half, hole, long_)}
     return out
 
 
@@ -198,6 +262,9 @@ WORM = {"02040.1": (692, None, 8.5), "02050": (694, "050", 7.5), "13050": (696, 
         "32100": (706, "100", 24), "33100": (708, "100", 74), "42125": (710, "125", 39), "43125": (712, "125", 100)}
 
 
+WORM_DISC = {"050": (99, 67, 25, 170), "063": (99, 67, 30, 190), "080": (136, 76, 40, 220), "100": (189, 100, 50, 255), "125": (237, 110, 60, 315)}
+
+
 def worm(build, m):
     _, size, lower = build
     if size is None:  # SK 02040.1
@@ -212,6 +279,7 @@ def worm(build, m):
     out = {"V": {**angled(m, front, back, height, top - height, half, -lower, m["k"], shoulder - half, feet), **solid(shaft)},
            "AZ": {**angled(m, front_, back_, below, top_ - below, face, -lower, m["k1"], 0.0), **hollow(*bore), "pilot": pilot, "pilot_height": high, "collar_length": bore[2] / 2 - face,
                   "bolt_circle": circle, "thread": thread, "thread_depth": deep, "hole_count": 7, "hole_angle": 135, "hole_step": 45}}
+    out["AZSH"] = {**smooth(out["AZ"]), **clamped(*WORM_DISC[size])}
     for f in flanges:
         out[f"AF{f[0]}"] = {**angled(m, front_, back_, below, top_ - below, half_, -lower, m["k1"], at - half_), **hollow(*bore), **flange(f), "recess": at - bore[2] / 2}
     for f in flanges_:
@@ -226,8 +294,17 @@ SMI = {
     "40": (760, (48, 117, 53, 115), (50, 119, 50, 112), 39, 40, (18, 40, 5, 6, 6, 0, 0, 20.5), 84, (100, 40, 80, 9, 10, 120, 96), (18, 35, 83, 6, 20.8), (80, 8), (75, (120, 80, 10, 100, 3, 7, 4))),
     "50": (762, (60, 131, 63, 133), (60, 131, 60, 130), 46, 50, (25, 50, 10, 8, 7, 0, 0, 28), 101, (100, 40, 80, 9, 12, 120, 120), (25, 40, 97, 8, 28.3), (100, 8), (85, (160, 110, 12, 130, 3.5, 9, 4))),
     "63": (764, (72, 157, 75, 161), (72, 157, 72, 158), 56, 63, (25, 50, 10, 8, 7, 0, 0, 28), 111, (110, 50, 100, 11, 15, 135, 144), (25, 55, 117, 8, 28.3), (120, 10), (94, (200, 130, 15, 165, 3.5, 11, 4))),
-    "75": (766, (86, 200, 90, 202), (86, 200, 86, 198), 62.5, 75, (35, 70, 12, 10, 8, 0, 0, 38), 137.5, (140, 65, 130, 11, 16, 170, 172), (35, 65, 130, 10, 38.3), (145, 12), None),
+    "75": (766, (86, 200, 90, 202), (86, 200, 86, 198), 62.5, 75, (35, 70, 12, 10, 8, 0, 0, 38), 137.5, (140, 65, 130, 11, 16, 170, 172), (35, 65, 130, 10, 38.3), (145, 12), (107, (170, 0, 12, 200, 0, 14, 4))),
 }
+# SK 1SI, the modular ones: the whole length and the top over the axis; the rest is that of SK 1SMI without feet.
+SI = {"31": (97, 57), "40": (119, 71.5), "50": (131, 84), "63": (158, 102), "75": (200, 119)}
+
+
+def modular(build, m):
+    size, (whole, top) = build
+    page, with_feet, (front, _, below, _), *rest = SMI[size]
+    made = universal((page, with_feet, (front, whole, below, below + top), *rest), m)
+    return {"A" if form == "AZ" else "VA" if form == "VZ" else form: shape for form, shape in made.items() if form not in ("AX", "VX")}
 
 
 def universal(build, m):
@@ -243,12 +320,92 @@ def universal(build, m):
         at, f = its
         out[f"VF{f[0]}"] = {**without(at - half), **solid(shaft), **flange(f)}
         out[f"AF{f[0]}"] = {**without(at - half), **hollow(*bore), **flange(f), "recess": at - bore[2] / 2}
+        if not f[1]:  # SK 1SMI 75: straight sides, the centring let in, slots
+            for form in ("VF", "AF"):
+                shape = out[f"{form}{f[0]}"]
+                shape.update(flange_side=f[0], socket=130, socket_depth=6)
     return out
+
+
+# --- Gears before the gears. How long they are, from the main ones to the motor; the motors behind three stages stand 42,5 lower.
+BEFORE = {"helical": {"12/02": 142, "22/02": 158, "32/12": 171, "42/12": 175, "52/12": 175, "63/22": 180, "73/22": 180, "63/23": 240, "73/23": 239, "73/32": 219, "83/32": 219, "83/33N": 278, "83/42": 261, "93/42": 261, "93/43": 329, "93/52": 300, "103/52": 300, "103/53": 368},
+          "parallel": {"1282.1/02": 141, "1282/02": 141, "2282/02": 141, "3282/12": 154, "4282/12": 154, "5282/12": 154, "6382/22": 180, "7382/22": 180, "6382/32": 218, "7382/32": 218, "8382/32": 218, "8382/42": 260, "9382/42": 260, "9382/52": 300, "10382.1/52": 299, "11382.1/52": 299},
+          "bevel": {"9072.1/32": 219, "9072.1/42": 260, "9082.1/42": 260, "9082.1/52": 299, "9086.1/52": 299, "9092.1/52": 299, "9096.1/62": 400, "9096.1/63": 374}}
+PAGES = []
+
+
+def smaller(gear):
+    """The page of the helical gears of that size, and their outline: below and over the axis, width."""
+    size = gear.rstrip("N")
+    (_, at, _, _, _, (below, over, broad), _), = add_nord_geared.UNICASE[size[:-1] + "2"]
+    return at[size[-1] == "3"], (below, add_nord_geared.of(over, size[-1]), broad)
+
+
+def behind(m, first, long_):
+    """A motor 'long_' further behind than the first one under the drawing of the main gears."""
+    o = m["o"]
+    return {**first, **{key: m[key] for key in ("g", "g1", "m", "n", "p")}, "o": o, **{key: first[key] - first["o"] + long_ + o for key in ("k", "k1", "k2", "k3") if key in first}}
+
+
+def fore(shape, long_, below, over, width, drop):
+    shape = {**shape, "fore_length": long_, "fore_below": below, "fore_above": over, "fore_width": width, "fore_drop": drop}
+    start = shape.pop("gear_length") - long_
+    if "gear_back" not in shape or start > shape["gear_back"] + 0.05:
+        shape["gear_length"] = start
+    return shape
+
+
+def double(kind):
+    def make_(build, m):
+        gear, long_ = build
+        main_, first_ = gear.split("/")
+        _, outline = smaller(first_)
+        if kind == "helical":
+            size = main_.rstrip("N")
+            build_, = add_nord_geared.UNICASE[size[:-1] + "2"]
+            page = build_[1][size[-1] == "3"]
+            shapes = lambda column: add_nord_geared.shapes(main_, build_, size[-1], column)
+        elif kind == "parallel":
+            build_ = next(b for builds in PARALLEL.values() for b in builds if b[0] == main_)
+            page, shapes = build_[1], lambda column: parallel(build_, column)
+        else:
+            page, shapes = BEVEL[main_][0], lambda column: bevel(BEVEL[main_], column)
+        first = next(iter(motors(PAGES[page - 1]).values()))
+        first.setdefault("k1", first["k"])
+        drop = 42.5 if first_.rstrip("N")[-1] == "3" and kind == "helical" else 0
+        return {form: fore(shape, long_, *outline, drop) for form, shape in shapes(behind(m, first, long_)).items()}
+    make_.__name__ = "double_" + kind
+    return make_
+
+
+def double_universal(build, m):
+    main_, before = build[0].split(" ")[1].split("/")
+    modular_ = "SMI" not in build[0]
+    if before == "H10":  # a helical stage: 80 long, 90 of size 75, the motor 40 lower
+        long_ = 90 if main_ == "75" else 80
+        column = {**m, "o": 32.5 + long_}
+    else:
+        column = {**m, "o": 0.0}
+    made = modular((main_, SI[main_]), column) if modular_ else universal(SMI[main_], column)
+    if before == "H10":
+        for shape in made.values():
+            shape["gear_length"] -= long_
+            shape.update(fore_length=long_, fore_below=93, fore_above=57, fore_width=120, fore_drop=40)
+        return made
+    _, _, (front, whole, below, top), half, rise, *_ = SMI[before]
+    if modular_:
+        whole, top = SI[before][0], below + SI[before][1]
+    side = {"31": 66.5, "40": 77.5}[before]
+    for shape in made.values():
+        shape.pop("gear_length", None)
+        shape.update(fore_side=side, fore_rise=rise, fore_front=front, fore_depth=whole - front, fore_length=whole - front + (29.5 if before == "31" else 32.5), fore_below=below, fore_above=top - below, fore_width=2 * half)
+    return made
 
 
 class Kind:
     def __init__(self, title, words, selection, tables, gear, groups, make, page, efficiency):
         self.title, self.words, self.selection, self.tables, self.gear, self.groups, self.make, self.page, self.efficiency = title, words, selection, tables, gear, groups, make, page, efficiency
+        self.worm, self.double = "UNIVERSAL" in title, title.startswith("double")
 
 
 def pairs(table, order):
@@ -261,7 +418,34 @@ KINDS = [
     Kind("UNICASE helical bevel", "with a solid or a hollow shaft, with feet or a flange", (494, 545), (548, 564), r"90\d\d\.1", pairs(BEVEL, {g: tuple(k for k, b in BEVEL.items() if b[1] == g) for g in U2}), bevel, lambda b: b[0], (0.93, 1.07)),
     Kind("helical worm", "with a solid or a hollow shaft, with feet, threads in its side or a flange", (658, 681), (685, 690), r"\d{5}(?:\.1)?", pairs(WORM, {"02040": ("02040.1",), "02050": ("02050", "13050"), "12063": ("12063", "13063"), "12080": ("12080", "13080"), "32100": ("32100", "33100"), "42125": ("42125", "43125")}), worm, lambda b: b[0], (0.25, 1.05)),
     Kind("UNIVERSAL worm", "with a solid or a hollow shaft, with feet, threads in its side or a flange", (726, 738), (739, 743), r"1SMI ?\d\d", {"smi": {f"1SMI {g}": b for g, b in SMI.items()}}, universal, lambda b: b[0], (0.25, 1.05)),
+    Kind("UNIVERSAL modular worm", "with a hollow or a plug-in shaft, with threads in its side or a flange", (726, 738), (739, 743), r"1SI ?\d\d", {"si": {f"1SI {g}": (g, b) for g, b in SI.items()}}, modular, lambda b: SMI[b[0]][0], (0.25, 1.05)),
+    *(Kind(f"double {title}", words, pages_, pages_, regex, {name: {gear: (gear, long_) for gear, long_ in BEFORE[key].items()}}, double(key), lambda b: smaller(b[0].split("/")[1])[0], (0.6, 1.07))
+      for key, title, words, pages_, regex, name in (("helical", "helical", "with feet or a flange", (226, 274), r"\d+/\d+N?", "double_helical"),
+                                                     ("parallel", "parallel shaft", "with a solid or a hollow shaft, with or without a flange", (344, 404), r"\d{4,5}(?:\.1)?/\d+", "double_parallel"),
+                                                     ("bevel", "helical bevel", "with a solid or a hollow shaft, with feet, threads in its side or a flange", (494, 545), r"90\d\d\.1/\d+", "double_bevel"))),
+    Kind("double UNIVERSAL worm", "with a solid or a hollow shaft, with feet, threads in its side or a flange", (726, 738), (739, 743), r"1SM?I ?\d\d/(?:H10|\d\d)",
+         {"double_worm": {gear: (gear,) for base in ("1SMI", "1SI") for gear in (f"{base} 40/31", f"{base} 40/H10", f"{base} 50/31", f"{base} 50/H10", f"{base} 63/31", f"{base} 63/H10", f"{base} 75/40", f"{base} 75/H10")}},
+         double_universal, lambda b: 764, (0.05, 1.05)),
 ]
+
+
+# What the motors turn at, by the lines of the faster gears.
+TURNS = {"63 SP": 1370, "63 LP": 1385, "71 SP": 1415, "71 LP": 1405, "80 SP": 1420, "80 LP": 1415, "90 SP": 1430, "90 LP": 1415, "100 LP": 1465, "100 AP": 1460, "112 MP": 1440, "132 SP": 1465, "132 MP": 1460, "160 SP": 1470, "160 MP": 1465,
+         "160 LP": 1465, "180 MP": 1480, "180 LP": 1475, "225 RP": 1485, "225 SP": 1485, "225 MP": 1484, "250 WP": 1478}
+
+
+def exact(speed, motor_, ratio):
+    """The speeds under 10 are rounded in the catalogue, some to 0: those by the ratio, when they are off by more than 3 %."""
+    by_ratio = TURNS.get(motor_, 1450) / ratio
+    return speed if speed >= 10 or abs(speed / by_ratio - 1) <= 0.03 else float(f"{by_ratio:.3g}")
+
+
+POWERS = {0.12, 0.18, 0.25, 0.37, 0.55, 0.75, 1.1, 1.5, 2.2, 3, 4, 5.5, 7.5, 9.2, 11, 15, 18.5, 22, 30, 37, 45, 55, 75, 90, 110, 132, 160, 200}
+
+
+def same_gears(gear):
+    """SK 92172.1 and SK 93172.1, SK 1SI 40 and SK 1SMI 40: the same gears in two housings, named in one block."""
+    return re.sub(r"^9[23](?=\d*72)", "9x", gear.replace("SMI", "SI"))
 
 
 def lines(catalogue, kind):
@@ -269,7 +453,7 @@ def lines(catalogue, kind):
     words = subprocess.run(["pdftotext", "-bbox", "-f", str(kind.selection[0]), "-l", str(kind.selection[1]), catalogue, "-"], capture_output=True, text=True, check=True).stdout
     out, wrong, power = [], [], None
     for page in words.split("<page ")[1:]:
-        rows, block, named, last = {}, [], [], None
+        rows, block, named, named_as = {}, [], [], None
         for x, y, text in re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)"[^>]*>([^<]*)</word>', page):
             if 40 < float(x) and 115 < float(y) < 780:
                 rows.setdefault(round(float(y)), []).append((float(x), text))
@@ -282,25 +466,29 @@ def lines(catalogue, kind):
                 out.extend((gear, motor_, mass, *row) for row in block)
 
         for y in sorted(rows):
-            row = [re.sub(r"(?<=\d);(?=\d)", ",", text).rstrip(",") for _, text in sorted(rows[y]) if text != "*"]  # a star: the gears take less than the motor gives
+            row = [re.sub(r"(?<=\d);(?=\d)", ",", re.sub(r"^(\d),(\d{3}),(\d\d)$", r"\1\2,\3", text)).rstrip(",") for _, text in sorted(rows[y]) if text != "*"]  # a star: the gears take less than the motor gives
             whole = " ".join(row)
-            values = re.match(r"((?:(?:\d+(?:,\d*)?|-) ){%d,9})(.*)$" % (6 if kind.make is universal else 8), whole + " ")
-            names = re.search(r"SK (\S+(?: \d\d)?) - (?:IEC ?\d+ - )?(\d+ [A-Z]+)/4\S*((?: GJL)? [\d.,]+(?= |$))?", whole)
+            values = re.match(r"((?:(?:\d+(?:,\d*)?|-) ){%d,9})(.*)$" % (6 if kind.worm else 8), whole + " ")
+            names = re.search(r"SK (\S+(?: \d\d(?:/\S+)?)?) - (?:IEC ?\d+ - )?(\d+ [A-Z]+)/4\S*((?: GJL)? [\d.,]+(?= |$))?", whole)
             numbers = values.group(1).split() if values else []
-            if kind.make is universal:  # the loads of stronger bearings are said on some pages only
+            if kind.worm:  # the loads of stronger bearings are said on some pages only
                 numbers = [x for x in numbers if x != "-"]
                 numbers += ["-"] * (2 + len(numbers) - len(numbers) // 7 - 6 if len(numbers) in (6, 7) else 0)
             if names:
-                if values:
+                gear = re.sub(r"1(SM?I)(?=\d)", r"1\1 ", names.group(1))
+                twin = named_as and gear != named_as[0] and same_gears(gear) == same_gears(named_as[0]) and names.group(2) == named_as[1] and len(block) == 1
+                if values and not twin:  # its twin stands on the second line, with the values of that
                     close()
                     block, named = [], []
-                gear = re.sub(r"SMI(?=\d)", "SMI ", names.group(1))
+                named_as = (gear, names.group(2))
                 if re.fullmatch(kind.gear, gear):
                     mass = (names.group(3) or "0").replace("GJL", "").strip()
                     named.append((gear, names.group(2), number(mass)))
             if values:
-                if len(numbers) == 9:
+                if len(numbers) == 9 and number(numbers[0]) in POWERS:
                     power = numbers.pop(0)
+                elif len(numbers) == 9 and kind.worm:  # a mass has slipped in
+                    numbers.pop()
                 block.append((number(power), *(number(v) for v in numbers[:4])))
             elif re.match(r"[\d,]+ [\d,]+ [\d,]+ [\d,]+", whole):
                 wrong.append(whole)
@@ -325,17 +513,22 @@ def motors(page):
 
 
 NOTE = ("The values are those of the output shaft. The peak torque is the least of what the gears take at a service factor of 1 (M2max) and what the motor gives at standstill. "
-        "The inertia is the rotor's times the ratio squared, from catalogue M7000, without the gears. {forms} Choices with a service factor under 1 are left out; which factor a machine needs, the catalogue G1000 says. "
+        "The inertia is the rotor's times the ratio squared, from catalogue M7000, without the gears. {forms} Choices with a service factor under 1 are left out; which factor a machine needs, the catalogue G1000 says. Speeds the catalogue rounds too far are worked out by the ratio. "
         "The housing is drawn simplified, the outside, the mounting and the shaft are to size; no brake.")
-FORMS = {"parallel": "V: solid shaft, A: hollow shaft, both held by the eye of the housing; VF200, AF200: with a flange of 200 mm.",
-         "bloc": "V: solid shaft, A: hollow shaft; VF160, AF160: with a flange of 160 mm.", "bevel": "V: solid shaft and feet, AX: hollow shaft and feet; VF250, AF250: with a flange of 250 mm.",
-         "worm": "V: solid shaft and feet, AZ: hollow shaft and threads in the side; VF200, AF200: with a flange of 200 mm. SK 02040.1: V and A with threads in the side.",
-         "universal": "VX, AX: solid and hollow shaft with feet, VZ, AZ: with threads in the side; VF160, AF160: with a flange of 160 mm."}
+PARALLEL_FORMS = "V: solid shaft, A: hollow shaft, held by the eye of the housing; VX, AX: with feet at the sides, for a wall; VZ, AZ: with threads in the face; VF200, AF200: with a flange of 200 mm; SH: with a shrink disc under a cover, no keyway."
+BEVEL_FORMS = "V: solid shaft and feet, AX: hollow shaft and feet; VZ, AZ: with threads in the side, one place in eight left free; VF250, AF250: with a flange of 250 mm; SH: with a shrink disc under a cover, no keyway."
+UNIVERSAL_FORMS = "VX, AX: solid and hollow shaft with feet, VZ, AZ: with threads in the side; VF160, AF160: with a flange of 160 mm (SK 1SMI 75: straight sides and slots)."
+MODULAR_FORMS = "A: hollow shaft, VA: with the plug-in shaft; VF160, AF160: with a flange of 160 mm."
+FORMS = {"parallel": PARALLEL_FORMS, "double_parallel": PARALLEL_FORMS, "bevel": BEVEL_FORMS, "double_bevel": BEVEL_FORMS, "double_helical": "B3: with feet; F160: with a flange of 160 mm.",
+         "bloc": "V: solid shaft, A: hollow shaft; VF160, AF160: with a flange of 160 mm; SH: with a shrink disc under a cover, no keyway.",
+         "worm": "V: solid shaft and feet, AZ: hollow shaft and threads in the side; VF200, AF200: with a flange of 200 mm; SH: with a shrink disc under a cover, no keyway. SK 02040.1: V and A with threads in the side.",
+         "universal": UNIVERSAL_FORMS, "modular": MODULAR_FORMS, "double_universal": "SK 1SMI: " + UNIVERSAL_FORMS + " SK 1SI: " + MODULAR_FORMS + " The motor of the double worm gears lies along the output, behind."}
 
 
 def main():
     catalogue = sys.argv[1]
     pages = subprocess.run(["pdftotext", "-layout", catalogue, "-"], capture_output=True, text=True, check=True).stdout.split("\f")
+    PAGES[:] = pages
     boxes = {}  # where the terminal box of a motor stands, for the pages that do not say
     for kind in KINDS[1:4]:
         for builds in kind.groups.values():
@@ -354,14 +547,16 @@ def make(catalogue, kind, pages, boxes):
     for page in pages[kind.tables[0] - 1:kind.tables[1]]:
         for line in page.split("\n"):
             gear = (re.findall(rf"SK ({kind.gear})(?![\d/])", line) or [gear])[-1]
-            gear = gear and re.sub(r"SMI(?=\d)", "SMI ", gear)
-            two = re.findall(r"(?<![\d,.])\d+[.,]\d\d(?![\d,.])", line) if kind.make is not universal else re.findall(r"(?<![\d,])\d+(?:,\d)?(?= )", line)[:4]
+            gear = gear and re.sub(r"1(SM?I)(?=\d)", r"1\1 ", gear)
+            two = re.findall(r"(?<![\d,.])\d+[.,]\d\d(?![\d,.])", line) if not kind.worm else re.findall(r"(?<![\d,])\d+(?:,\d)?(?= )", line)[:4]
             ratios.setdefault(same.get(gear, gear), set()).update(number(x) for x in two)
     sold = {}
     for gear, motor_, *_, ratio in every:
         sold.setdefault((same.get(gear), ratio), set()).add(motor_)
 
     def known(gear, ratio):
+        if kind.double:  # not in those tables: the speed says it
+            return True
         its = ratios.get(same[gear], set())
         return ratio in its or (len(sold[same[gear], ratio]) > 2 and its and min(its) < ratio < max(its))
 
@@ -377,7 +572,7 @@ def make(catalogue, kind, pages, boxes):
             dropped += 1
         elif (gear, motor_, power, ratio) not in seen:
             seen.add((gear, motor_, power, ratio))
-            found.setdefault(gear, []).append((motor_, power, speed, torque, factor, ratio, mass))
+            found.setdefault(gear, []).append((motor_, power, exact(speed, motor_, ratio), torque, factor, ratio, mass))
     for name, builds in kind.groups.items():
         sizes, products = {}, []
         for gear, build in builds.items():
@@ -387,7 +582,7 @@ def make(catalogue, kind, pages, boxes):
                 if "m" not in m:
                     m.update(boxes.get((motor_, m["k"]), {"m": m["g"] * 0.15, "n": m["g"] * 0.65, "p": m["g"] * 0.65}))
                 for form, size in kind.make(build, m).items():
-                    sizes[f"SK {gear} {motor_} {form}"] = {key: clean(value) for key, value in size.items() if value > 0.001}
+                    sizes[f"SK {gear} {motor_} {form}"] = {key: value if isinstance(value, list) else clean(value) for key, value in size.items() if isinstance(value, list) or value > 0.001}
             for motor_, power, speed, torque, factor, ratio, mass in found.get(gear, []):
                 forms = [key for key in sizes if key.startswith(f"SK {gear} {motor_} ")]
                 if not forms:
@@ -409,7 +604,7 @@ def make(catalogue, kind, pages, boxes):
 def write(kind, name, builds, sizes, products):
     sold = [gear for gear in builds if any(one["name"].startswith(f"SK {gear} - ") for one in products)]
     both = "SK " + ", ".join(sold[:-1]) + " and " + sold[-1] if len(sold) > 1 else f"SK {sold[0]}"
-    folder = DRIVES / ("nord_smi" if name == "smi" else f"nord_sk{name}")
+    folder = DRIVES / (f"nord_sk{name}" if name[0].isdigit() else f"nord_{name}")
     folder.mkdir(parents=True, exist_ok=True)
     note = NOTE.format(forms=FORMS[kind.make.__name__])
     data = {"format": 1, "maker": "NORD", "source": SOURCE, "size_source": SOURCE, "size_note": note, "sizes": sizes, "motors": products}

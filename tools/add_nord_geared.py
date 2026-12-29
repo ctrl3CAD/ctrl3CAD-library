@@ -8,8 +8,8 @@ are read from its selection tables, the sizes of the motors from the tables unde
 sizes of the gears are read off the drawings themselves and stand below. Every line is checked: the
 speed by the ratio, the torque by the power, the ratio by the tables of what each size is built with
 or by two other motors that have it too.
-A motor without a column under the drawing is left out and named. Gears behind gears (SK 52/12) and
-the single stage are left out too: other outlines. Needs pdftotext (poppler).
+A motor without a column under the drawing is left out and named. Gears behind gears (SK 52/12) are
+written by add_nord_units.py. Needs pdftotext (poppler).
 """
 import json
 import re
@@ -35,7 +35,7 @@ D20 = (20, 40, 6, 6, 6, 32, 4, 22.5)
 D25 = (25, 50, 10, 8, 7, 40, 5, 28)
 D30 = (30, 60, 10, 8, 7, 50, 7, 33)
 D35 = (35, 70, 12, 10, 8, 60, 5, 38)
-THREAD = {6: 16, 10: 22, 12: 28, 16: 36, 20: 42, 24: 50}  # depth, DIN 332-2 form D
+THREAD = {5: 12.5, 6: 16, 10: 22, 12: 28, 16: 36, 20: 42, 24: 50}  # depth, DIN 332-2 form D
 F572 = [(200, 130, 12, 165, 3.5, 11), (250, 180, 15, 215, 4, 13.5), (300, 230, 15, 265, 4, 14)]
 SIZES = {
     "072": [("", (180, None), D20, (48, 95, 6.6, 41, 109, 26, 85, 104, 10), (65, 124, 104), (64.5, 59.5, 110), [(120, 80, 7, 100, 3, 6.6), (140, 95, 9, 115, 3, 9), (160, 110, 10, 130, 3.5, 9)])],
@@ -47,6 +47,20 @@ SIZES = {
     "772": [("", (190, 191), (40, 80, 16, 12, 8, 70, 5, 43), (115, 205, 17.5, 95, 245, 70, 170, 230, 25), (140, 240.5, 237), (139.5, 100, 237), [(200, 130, 12, 165, 4, 11), (250, 180, 15, 215, 4, 13.5), (300, 230, 18, 265, 4, 13.5)])],
     "872": [("", (192, 193), (50, 100, 16, 14, 9, 80, 10, 53.5), (140, 260, 17.5, 115, 310, 80, 215, 290, 35), (180, 308, 300), (180, 128.5, 300), [(250, 180, 16, 215, 4, 13.5), (300, 230, 20, 265, 4, 13.5), (350, 250, 20, 300, 5, 17.5)])],
     "972": [("", (194, 195), (60, 120, 20, 18, 11, 100, 10, 64), (160, 310, 22, 132.5, 365, 90, 250, 340, 50), (225, 372, 348), (225, 147, 348), [(300, 230, 20, 265, 4, 13.5), (350, 250, 20, 300, 5, 17.5), (450, 350, 20, 400, 5, 17.5)])],
+}
+# With a single stage; there the motor stands higher than the shaft. The key of SK 071.1 is 5 wide by its height over the shaft (17), not 6 as the drawing says;
+# the holes of the flange of 450 stand on 400, for its centring is 350 (the table says 340).
+S120, S140, S160, S200 = (120, 80, 8, 100, 3, 6.6), (140, 95, 8, 115, 3, 9), (160, 110, 10, 130, 3.5, 9), (200, 130, 12, 165, 3.5, 11)
+D40 = (40, 80, 16, 12, 8, 70, 5, 43)
+SINGLE = {
+    "071": [("", (169, None), (15, 30, 5, 5, 5, 25, 2.5, 17), (59, 80, 7, 51, 95, 28, 110, 136, 15), (50, 148.5, 136), (48.5, 98.5, 136), [S120, S140, S160])],
+    "171": [("", (170, None), D20, (68, 80, 9, 58.5, 98, 30, 110, 136, 13), (58, 164, 136), (56.5, 106, 136), [S120, S140, S160, S200])],
+    "371": [("", (171, None), D25, (78, 110, 9, 67.5, 130, 33, 110, 130, 14), (66, 174, 130), (65, 108, 130), [S120, S140, S160, S200])],
+    "571": [("", (172, None), (30, 60, 10, 8, 7, 50, 5, 33), (97, 110, 11, 85, 140, 40, 125, 162, 15), (80, 221, 162), (76.5, 141, 162), [S160, S200, (250, 180, 15, 215, 3.5, 13.5)])],
+    "771": [("", (173, None), D40, (120, 145, 13, 106, 173, 49, 145, 184, 20), (95, 255.5, 184), (93, 160.5, 184), [S160, S200, (250, 180, 15, 215, 3.5, 13.5)])],
+    "871": [("", (174, None), D35, (100, 160, 17.5, 81.5, 206, 76, 215, 266, 32), (100, 311, 250), (96, 211, 250), [(250, 180, 20, 215, 4, 14), (300, 230, 20, 265, 4, 14)])],
+    "971": [("", (176, None), D40, (120, 185, 22, 91.5, 240, 89.5, 250, 320, 36), (112, 343, 250), (110, 231, 250), [(300, 230, 20, 265, 4, 17.5), (350, 250, 20, 300, 5, 17.5)])],
+    "1071": [("", (178, None), (60, 120, 20, 18, 11, 100, 10, 64), (152, 210, 22, 127, 260, 100, 310, 360, 45), (140, 437, 350), (130, 302, 350), [(350, 250, 20, 300, 5, 17.5), (450, 350, 24, 400, 5, 17.5)])],
 }
 # The same for UNICASE. A second top, where the drawing with three stages has another; c1 with three stages likewise; 8: the holes of a flange drawn with eight.
 F03 = [(120, 80, 10, 100, 3, 7), (140, 95, 10, 115, 3, 9), (160, 110, 10, 130, 3, 9)]
@@ -78,9 +92,15 @@ class Series:
         return "33N" if name == "33" else name
 
 
+class Single(Series):
+    def stage(self, size, stage):
+        return size + ".1" if stage == "2" else "-"
+
+
 # The pages of the selection tables and of the tables with the ratios; how a size is written.
 SERIES = [Series("NORDBLOC.1", SIZES, (94, 147), (154, 167), r"\d+\.1", lambda gear: gear.endswith("1.1")),
-          Series("UNICASE", UNICASE, (226, 274), (276, 296), r"\d+(?:/\d+)?N?", lambda gear: "/" in gear)]
+          Series("UNICASE", UNICASE, (226, 274), (276, 296), r"\d+(?:/\d+)?N?", lambda gear: "/" in gear),
+          Single("NORDBLOC.1", SINGLE, (94, 147), (150, 153), r"\d+\.1", lambda gear: not gear.endswith("71.1"))]
 
 
 def of(value, stage):
@@ -127,11 +147,11 @@ def lines(catalogue, series):
 
 def motors(page):
     """The columns under a drawing: motor -> its sizes."""
-    table = page[page.index("A60"):].replace("SP / LP", "SP/LP").replace("MHP", "MP").replace("80 SP/SP", "80 SP/LP").replace("250 WP1)", "250 WP")  # as the other pages have it
-    head = re.findall(r"(\d+) ([A-Z]+(?:/[A-Z]+)?)(?=\s|$)", table.split("\n")[0])
+    table = page[re.search(r"A60|\uf02660", page).end():].replace("SP / LP", "SP/LP").replace("MHP", "MP").replace("80 SP/SP", "80 SP/LP").replace("250 WP1)", "250 WP")  # as the other pages have it
+    head = re.findall(r"(\d+) ([A-Z]+(?:/[A-Z]+)?)(?=\s|$)", table.split("\n")[0].replace("1)", ""))
     rows = {}
     for line in table.split("\n")[1:]:
-        found = re.match(r"\s*(?:[A-Z]\s+)?(g1|k1|g|k|o|m|n|p|i)(?: / \w+)?\s{2,}(.*)$", line)
+        found = re.match(r"\s*(?:[A-Z*]\s+)?(g1|k1|g|k|o|m|n|p|i)(?: / \w+)?\s{2,}(.*)$", line)
         if found:
             rows[found.group(1)] = [number(x) if x != "-" else 0.0 for x in re.findall(r"(-?\d+(?:,\d+)?|-)(?: / \d+(?:,\d+)?)?", found.group(2))][: len(head)]
     out = {}
@@ -150,6 +170,26 @@ def main():
     catalogue = sys.argv[1]
     for series in SERIES:
         make(catalogue, series)
+
+
+def shapes(gear, build, stage, m):
+    """The forms of a motor with its gears, by its column under the drawing."""
+    prefix, _, shaft, foot, (height, top, width), (bottom, over, broad), flanges = build
+    d, length, thread, b, h, key, end, whole = shaft
+    common = dict(shaft=d, shaft_length=length, shaft_thread=thread, shaft_thread_depth=THREAD[thread], key_width=b, key_height=h, key_length=key, key_end=end, key_over=whole)
+    gears = m["k"] - m["o"] - length
+    behind = dict(frame=m["g"], box_height=m["g1"], box_width=m["p"], box_length=m["n"], box_from=m["m"])
+    drop = height - (m["i"] + m["g"] / 2) if "i" in m else LOWER.get(gear, 0)
+    if abs(drop) > 0.3:
+        behind["motor_drop" if drop > 0 else "motor_rise"] = abs(drop)
+    first, along, hole, edge, long_, pad, across, wide, thick = foot
+    made = {f"{prefix}B3": {**common, **behind, "body_length": m["k"] - length, "gear_length": gears, "gear_width": width, "gear_top": of(top, stage) - height, "shaft_height": height, "foot_across": across, "foot_along": along,
+                            "foot_from_shaft": first - length, "foot_hole": hole, "foot_end": first - edge, "foot_width": wide, "foot_length": long_, "foot_pad": pad, "foot_thickness": of(thick, stage)}}
+    whole_ = m.get("k1", m["k"])
+    for a1, b1, c1, e1, f1, s1, *count in flanges:
+        made[f"{prefix}F{a1}"] = {**common, **behind, "body_length": whole_ - length, "gear_length": whole_ - m["o"] - length, "gear_width": broad, "gear_top": of(over, stage), "gear_bottom": bottom,
+                                  "flange_round": a1, "flange_thickness": of(c1, stage), "pilot": b1, "pilot_height": f1, "bolt_circle": e1, "hole": s1, **({"hole_count": count[0]} if count else {})}
+    return made
 
 
 def make(catalogue, series):
@@ -185,27 +225,13 @@ def make(catalogue, series):
             found.setdefault(gear, []).append((gear, motor, power, speed, torque, factor, ratio, mass))
     for name, builds in series.sizes.items():
         sizes, products = {}, {}
-        for prefix, at, shaft, foot, (height, top, width), (bottom, over, broad), flanges in builds:
-            d, length, thread, b, h, key, end, whole = shaft
-            common = dict(shaft=d, shaft_length=length, shaft_thread=thread, shaft_thread_depth=THREAD[thread], key_width=b, key_height=h, key_length=key, key_end=end, key_over=whole)
-            for stage, page in zip("23", at):
+        for build in builds:
+            for stage, page in zip("23", build[1]):
                 if page is None:
                     continue
                 gear = series.stage(name, stage)
                 for motor, m in motors(pages[page - 1]).items():
-                    gears = m["k"] - m["o"] - length
-                    behind = dict(frame=m["g"], box_height=m["g1"], box_width=m["p"], box_length=m["n"], box_from=m["m"])
-                    drop = height - (m["i"] + m["g"] / 2) if "i" in m else LOWER.get(gear, 0)
-                    if abs(drop) > 0.3:
-                        behind["motor_drop"] = drop
-                    first, along, hole, edge, long_, pad, across, wide, thick = foot
-                    made = {f"{prefix}B3": {**common, **behind, "body_length": m["k"] - length, "gear_length": gears, "gear_width": width, "gear_top": of(top, stage) - height, "shaft_height": height, "foot_across": across, "foot_along": along,
-                                            "foot_from_shaft": first - length, "foot_hole": hole, "foot_end": first - edge, "foot_width": wide, "foot_length": long_, "foot_pad": pad, "foot_thickness": of(thick, stage)}}
-                    whole_ = m.get("k1", m["k"])
-                    for a1, b1, c1, e1, f1, s1, *count in flanges:
-                        made[f"{prefix}F{a1}"] = {**common, **behind, "body_length": whole_ - length, "gear_length": whole_ - m["o"] - length, "gear_width": broad, "gear_top": of(over, stage), "gear_bottom": bottom,
-                                                  "flange_round": a1, "flange_thickness": of(c1, stage), "pilot": b1, "pilot_height": f1, "bolt_circle": e1, "hole": s1, **({"hole_count": count[0]} if count else {})}
-                    for form, size in made.items():
+                    for form, size in shapes(gear, build, stage, m).items():
                         sizes[f"{gear} {motor} {form}"] = {k: clean(v) for k, v in size.items()}
         for gear, motor, power, speed, torque, factor, ratio, mass in sorted(found.get(series.stage(name, "2"), []) + found.get(series.stage(name, "3"), []), key=order.get):
             forms = [key for key in sizes if key.startswith(f"{gear} {motor} ")]

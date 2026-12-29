@@ -4,7 +4,7 @@
  "category": "drives",
  "kind": "drives",
  "maker": "NORD",
- "version": "1.1.0",
+ "version": "1.2.0",
  "summary": "101 UNICASE helical bevel geared motors SK 9086.1, IE3, 400 V 50 Hz, with a solid or a hollow shaft, with feet or a flange: power, torque, speed, ratio, inertia and mass",
  "facts": [
   {
@@ -32,10 +32,10 @@
   },
   {
    "name": "Generated 3D models",
-   "value": 24
+   "value": 48
   }
  ],
  "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
  "source": "https://media.nord.com/res/Document/284171.pdf",
- "note": "The values are those of the output shaft. The peak torque is the least of what the gears take at a service factor of 1 (M2max) and what the motor gives at standstill. The inertia is the rotor's times the ratio squared, from catalogue M7000, without the gears. V: solid shaft and feet, AX: hollow shaft and feet; VF250, AF250: with a flange of 250 mm. Choices with a service factor under 1 are left out; which factor a machine needs, the catalogue G1000 says. The housing is drawn simplified, the outside, the mounting and the shaft are to size; no brake. Check the values against the maker's current data before ordering."
+ "note": "The values are those of the output shaft. The peak torque is the least of what the gears take at a service factor of 1 (M2max) and what the motor gives at standstill. The inertia is the rotor's times the ratio squared, from catalogue M7000, without the gears. V: solid shaft and feet, AX: hollow shaft and feet; VZ, AZ: with threads in the side, one place in eight left free; VF250, AF250: with a flange of 250 mm; SH: with a shrink disc under a cover, no keyway. Choices with a service factor under 1 are left out; which factor a machine needs, the catalogue G1000 says. Speeds the catalogue rounds too far are worked out by the ratio. The housing is drawn simplified, the outside, the mounting and the shaft are to size; no brake. Check the values against the maker's current data before ordering."
 }
