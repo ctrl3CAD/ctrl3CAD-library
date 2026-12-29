@@ -4,29 +4,29 @@
  "category": "drives",
  "kind": "drives",
  "maker": "WEG",
- "version": "1.1.0",
- "summary": "32 three-phase motors W22 Premium Efficiency IE3, 4 and 6 poles, 400 V 50 Hz, with feet (B3) or a flange (B5): power, torque, speed, inertia, mass and current",
+ "version": "1.3.0",
+ "summary": "106 three-phase motors W22 Premium Efficiency IE3, 2, 4 and 6 poles, 0.12 to 355 kW, 400 V 50 Hz, with feet (B3), a flange (B5) or, up to frame 132, a face (B14): power, torque, speed, inertia, mass and current",
  "facts": [
   {
    "name": "Motors",
-   "value": 32
+   "value": 106
   },
   {
    "name": "Rated torque",
-   "value": "0.81 to 214",
+   "value": "0.399 to 3029",
    "unit": "N·m"
   },
   {
    "name": "Speed",
-   "value": "925 to 1480",
+   "value": "910 to 2988",
    "unit": "rpm"
   },
   {
    "name": "Generated 3D models",
-   "value": 34
+   "value": 79
   }
  ],
  "licence": "Facts from the maker's published data; no drawings or texts of the maker. The file itself: CC0-1.0",
  "source": "https://static.weg.net/medias/downloadcenter/h6b/h66/WEG-w22-three-phase-induction-motors-european-market-50025712-brochure-english-web.pdf",
- "note": "Technical catalogue 50025712. Shaft ends, flanges and the feet's holes are those of IEC 60072-1. The peak torque is the one at standstill (Tl). Check the values against the maker's current data before ordering."
+ "note": "Technical catalogue 50025712. Shaft ends, flanges and the feet's holes are those of IEC 60072-1. The peak torque is the one at standstill (Tl). The body is drawn round and no lower than the feet, though its ribs are wider from frame 100 on; the depth of the threads in the face is 1.5 times their size. Motors of the frames S/M and M/L are drawn with the feet's holes of IEC 60072-1 for their power. Check the values against the maker's current data before ordering."
 }
