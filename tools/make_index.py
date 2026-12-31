@@ -66,6 +66,8 @@ def package(folder, problems):
             wrong(f"the name of {name} does not suit every system")
         data = path.read_bytes()
         files.append({"path": name, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()})
+        if words.get("models") == "on demand" and name.startswith("models/"):
+            files[-1]["later"] = True
     names = {f["path"] for f in files}
     if words.get("preview") and words["preview"] not in names:
         wrong("its preview is not there")
@@ -168,6 +170,10 @@ def drives(data, wrong):
             elif any(len(model.get(key, [0, 0, 0])) != 3 or not all(isinstance(x, (int, float)) for x in model.get(key, [])) for key in ("turn", "shift")):
                 wrong(f"{name}: 'turn' and 'shift' are three numbers each")
         for key, value in one.items():
+            if key == "options":
+                if not isinstance(value, dict) or not 0 < len(value) <= 16 or not all(isinstance(v, str) and v.strip() for v in value.values()):
+                    wrong(f"{name}: 'options' has a name and a value for each choice")
+                continue
             if key not in ("name", "type", "size", "forms", "model", "model_kind") and not (isinstance(value, (int, float)) and value > 0):
                 wrong(f"{name}: '{key}' is not a number over 0")
         needed = ("ratio", "torque", "efficiency") if one in data.get("gearboxes", []) else ("power", "ratio", "rated_torque", "rated_speed") if one.get("type") == "geared" else ("holding_torque",) if one.get("type") == "stepper" else ("rated_torque", "rated_speed", "inertia")

@@ -4,12 +4,12 @@
  "category": "drives",
  "kind": "drives",
  "maker": "Parker",
- "version": "1.1.0",
- "summary": "14 low-cogging servo motors NX3 to NX8, 400 V, resolver, no brake: torques, speeds, inertia, mass and currents, with Parker's own 3D models",
+ "version": "1.2.0",
+ "summary": "14 windings of the NX3 to NX8, 400 V, in 1056 variants: resolver, Hiperface, Hiperface DSL, incremental or no sensor, with and without a brake, connectors or cables, IP64 or IP65",
  "facts": [
   {
    "name": "Motors",
-   "value": 14
+   "value": 1056
   },
   {
    "name": "Rated torque",
@@ -24,9 +24,13 @@
   {
    "name": "Original 3D models",
    "value": 9
+  },
+  {
+   "name": "Generated 3D models",
+   "value": 99
   }
  ],
  "licence": "The 3D models in 'models' are Parker's, published here with its permission; all rights to them stay with Parker. The values are facts from the maker's published data. drives.json itself: CC0-1.0",
  "source": "https://s3.amazonaws.com/www.motionusa.com/Compumotor/2025/2025_NX_Series.pdf",
- "note": "Resolver, no brake, connectors, IP65, shaft with a key (R7011); NX860V is cooled by a fan and has a terminal box (R9001). The size is measured on Parker's 3D models and agrees with the catalogue, whose lengths are 0.5 to 1.6 mm more; keys to DIN 6885. The length is to the back of the motor: the connectors reach further. Check the values against the maker's current data before ordering."
+ "note": "By Parker's order code: NX620E, sensor, winding, R, connection, brake, protection, shaft. NX860V is cooled by a fan. The size is measured on Parker's 3D models and agrees with the catalogue, whose lengths are 0.5 to 1.6 mm more; keys to DIN 6885. The length is to the back of the motor: the connectors reach further. The motors with Parker's own 3D model are shown with their connectors, the others without. Check the values against the maker's current data before ordering."
 }

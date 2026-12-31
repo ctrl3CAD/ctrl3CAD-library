@@ -4,12 +4,12 @@
  "category": "drives",
  "kind": "drives",
  "maker": "Parker",
- "version": "1.2.0",
- "summary": "31 synchronous servo motors SMH 60 to 170, 400 V (0,55 N·m: 230 V), resolver, no brake: torques, speeds, inertia, mass and currents, with Parker's own 3D models",
+ "version": "1.3.0",
+ "summary": "31 servo motors SMH60 to SMH170 in 256 variants: flanges and shafts, with a key or smooth, with and without a brake",
  "facts": [
   {
    "name": "Motors",
-   "value": 31
+   "value": 256
   },
   {
    "name": "Rated torque",
@@ -27,10 +27,10 @@
   },
   {
    "name": "Generated 3D models",
-   "value": 8
+   "value": 52
   }
  ],
  "licence": "The 3D models in 'models' are Parker's, published here with its permission; all rights to them stay with Parker. The values are facts from the maker's published data. drives.json itself: CC0-1.0",
  "source": "https://www.parker.com/content/dam/Parker-com/Literature/Electromechanical-Europe/Literature/192_061013_SMB_SMH_Motoren.pdf",
- "note": "The type ends with the code of its flange and its shaft, as in Parker's order code: SMH60 60 1,4 5 11; S: a shaft without a key. The length is taken from the mounting face to the back with a resolver, the maker's LM; with the SMH60 1,4 N·m's connectors on its back it is 2 mm more. A mounting with Parker's own 3D model is shown with its connectors, the others are drawn without. The SMH170 60 N·m has no model here: Parker's is 440 mm long, its catalogue says 409. Check the values against the maker's current data before ordering."
+ "note": "By Parker's order code: SMH, A with a brake, size, speed, torque, flange, shaft, S for a shaft without a key. The length is taken from the mounting face to the back with a resolver, the maker's LM, and with a brake what the catalogue adds; for the SMH170 it says nothing and Parker's 3D models are equally long. With the SMH60 1,4 N·m's connectors on its back it is 2 mm more. A motor with Parker's own 3D model is shown with its connectors, the others without. The SMH170 60 N·m has no original model here: Parker's is 440 mm long, its catalogue says 409. Check the values against the maker's current data before ordering."
 }

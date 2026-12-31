@@ -42,6 +42,8 @@ Values in `drives.json` are in SI units, with speeds in rpm:
 - **Motors:** `name`, `type` (`servo`, `stepper`, `induction` or `geared`), `power` (kW), `rated_torque`, `stall_torque`, `peak_torque` (N·m), `rated_speed`, `max_speed` (rpm), `inertia` (kg·m²), `mass` (kg), `stall_current`, `rated_current` (A), `brake_torque` (N·m, of a motor with a brake). For an induction motor `peak_torque` is its torque at standstill. A stepper motor has `holding_torque`. The values of a `geared` motor are those of its output shaft, with the `ratio` of its own gears.
 - **Gearboxes:** `name`, `ratio`, `stages`, `torque` and `peak_torque` at the output (N·m), `efficiency`, `inertia` at the input (kg·m²), `input_speed`, `max_input_speed` (rpm), `backlash` (arcmin), `mass` (kg).
 
+A motor or gearbox can have `options`, what its maker offers it with: `{"Feedback": "Resolver", "Brake": "with"}`. The program makes a box to choose from out of each name; power, torque, speed, ratio, mounting and brake it takes from the values.
+
 ### Sizes of drives
 
 The program makes the model and the drawing of a motor or gearbox itself, from the main dimensions in its `size`. All are in mm, and only what the maker's dimension sheet or a standard (IEC 60072-1) says is written. `size_source` and `size_note` beside the lists say where they come from.
@@ -83,7 +85,7 @@ The program makes the model and the drawing of a motor or gearbox itself, from t
 
 A motor made with several mountings has `forms` instead of `size`: a list of `{"name": "B3", "size": {…}}`. The program shows one product for each. A size that many products share can stand once in `sizes` beside the lists, `{"572.1 80 SP B3": {…}}`; `size` is then its name.
 
-`pilot`, `shaft`, `shaft_length` and `body_length` are needed, for a motor with feet its `frame`, height and holes; without them the product is listed with its values alone. `tools/add_sizes.py` writes the sizes of Siemens and Neugart, `tools/add_motors.py` the package of WEG, `tools/add_nord_ie3.py` that of the NORD motors, `tools/add_nord_geared.py` those of the helical geared motors and `tools/add_nord_units.py` those with parallel shafts, bevel and worm gears.
+`pilot`, `shaft`, `shaft_length` and `body_length` are needed, for a motor with feet its `frame`, height and holes; without them the product is listed with its values alone. `tools/add_sizes.py` writes the sizes of Siemens and Neugart, `tools/add_motors.py` the package of WEG, `tools/add_parker.py` the variants of the Parker motors, `tools/add_nord_ie3.py` that of the NORD motors, `tools/add_nord_geared.py` those of the helical geared motors and `tools/add_nord_units.py` those with parallel shafts, bevel and worm gears.
 
 ### The maker's own model
 
@@ -108,6 +110,8 @@ tools/make_index.py
 ```
 
 To add a model it finds how the drive lies in the STEP file (`tools/place_model.py`), compares its lengths with the catalogue and refuses a model that is more than 2 mm off. Sizes in `sizes` with the same dimensions take the model too. The maker has to allow passing its models on; say so in `licence`.
+
+With `"models": "on demand"` in `package.json` the models do not come with the package. The program fetches one when it is looked at. Use it for a package with many of them.
 
 ### Profiles
 
