@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ctrl3CAD library</title>
+<!--
+ The library in a web page. It reads index.json and the packages as they lie on GitHub; nothing runs on a
+ server. Put this file anywhere, or open another library with ?library=https://…/ and a package with #its_id.
+-->
+<style>
+ :root { color-scheme: light dark; --line: #8884; --quiet: #8a8f98; --mark: #e8730c; }
+ * { box-sizing: border-box; }
+ body { margin: 0; font: 14px/1.45 system-ui, sans-serif; display: grid; grid-template-columns: 300px 1fr 320px; height: 100vh; }
+ #list, #values { overflow: auto; padding: 12px; }
+ #list { border-right: 1px solid var(--line); }
+ #values { border-left: 1px solid var(--line); }
+ input, select { font: inherit; width: 100%; padding: 6px; border: 1px solid var(--line); border-radius: 4px; background: transparent; color: inherit; }
+ select option { color: #000; }
+ #packages button { display: block; width: 100%; text-align: left; font: inherit; color: inherit; background: none; border: 0; border-bottom: 1px solid var(--line); padding: 8px 4px; cursor: pointer; }
+ #packages button[aria-current="true"] { border-left: 3px solid var(--mark); padding-left: 8px; }
+ small, .quiet { color: var(--quiet); }
+ main { display: flex; flex-direction: column; min-width: 0; }
+ #axes { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 6px 10px; padding: 12px; }
+ #axes label { font-size: 12px; color: var(--quiet); }
+ #pick { display: flex; gap: 10px; align-items: center; padding: 0 12px 12px; }
+ #pick span { white-space: nowrap; }
+ #view { flex: 1; min-height: 260px; position: relative; }
+ #view p { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: 20px; text-align: center; pointer-events: none; }
+ td { padding: 2px 8px 2px 0; vertical-align: top; }
+ td:first-child { color: var(--quiet); }
+ @media (max-width: 900px) { body { display: block; height: auto; } #list { max-height: 40vh; } #view { height: 60vh; } #list, #values { border: 0; } }
+</style>
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<nav id="list"><input id="words" type="search" placeholder="Search: a name, a maker, a type" aria-label="Search"><p id="count" class="quiet"></p><div id="packages"></div></nav>
+<main><div id="axes"></div><div id="pick" hidden><select id="product" aria-label="Product"></select><span id="fits" class="quiet"></span></div><div id="view"><p id="note">Choose a package.</p></div></main>
+<aside id="values"></aside>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const $ = id => document.getElementById(id);
+const library = new URL(new URLSearchParams(location.search).get('library') ?? 'https://raw.githubusercontent.com/ctrl3CAD/ctrl3CAD-library/main/', location.href).href;
+const say = text => { $('note').textContent = text; };
+const number = v => typeof v === 'number' ? v.toLocaleString(undefined, { maximumSignificantDigits: 6 }) : v;
+let index, now, products = [], axes = [], picked = [], asked = 0;
+
+// ---- the model
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(30, 1, 0.001, 100);
+const turn = new OrbitControls(camera, renderer.domElement);
+$('view').prepend(renderer.domElement);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x777788, 2.2));
+const sun = new THREE.DirectionalLight(0xffffff, 2.5);
+sun.position.set(2, 3, 4), camera.add(sun), scene.add(camera);
+let shown = null;
+const draw = () => renderer.render(scene, camera);
+const fit = () => { const { clientWidth: w, clientHeight: h } = $('view'); renderer.setSize(w, h, false); renderer.domElement.style.cssText = 'width:100%;height:100%;position:absolute'; renderer.setPixelRatio(devicePixelRatio); camera.aspect = w / h; camera.updateProjectionMatrix(); draw(); };
+new ResizeObserver(fit).observe($('view'));
+turn.addEventListener('change', draw);
+
+function clear() { if (shown) scene.remove(shown); shown = null; draw(); }
+async function show(address) {
+  const mine = ++asked;
+  if (!address) { clear(); return say('This one has no 3D view yet. The program makes its model from the dimensions.'); }
+  say('Fetching the model…');
+  try {
+    const { scene: model } = await new GLTFLoader().loadAsync(address);
+    if (mine !== asked) return;
+    clear();
+    scene.add(shown = model);
+    const box = new THREE.Box3().setFromObject(model), middle = box.getCenter(new THREE.Vector3()), size = box.getSize(new THREE.Vector3()).length();
+    turn.target.copy(middle);
+    camera.position.copy(middle).add(new THREE.Vector3(1, 0.7, 1.3).normalize().multiplyScalar(size * 2.1));
+    camera.near = size / 100, camera.far = size * 20, camera.updateProjectionMatrix();
+    turn.update(), draw(), say('');
+    document.body.dataset.ready = address;
+  } catch (why) { if (mine === asked) clear(), say('The model could not be fetched: ' + why.message); }
+}
+
+// ---- the library
+const folder = p => `${library}packages/${p.category}/${p.id}/`;
+// Where a file of a package is: beside the index, or in the store it names.
+const address = (p, f) => f.store ? new URL(`${p.id}/${f.path.replace(/^models\//, '')}`, new URL(index.stores[f.store], library)).href : folder(p) + f.path;
+
+function list() {
+  const words = $('words').value.toLowerCase().split(/\s+/).filter(Boolean);
+  const all = index.packages.filter(p => { const text = [p.name, p.maker, p.summary, p.category, ...(p.products ?? [])].join(' ').toLowerCase(); return words.every(w => text.includes(w)); });
+  $('count').textContent = `${all.length} of ${index.packages.length} packages`;
+  $('packages').replaceChildren(...all.map(p => {
+    const b = document.createElement('button');
+    b.append(`${p.maker} ${p.name}`, document.createElement('br'), Object.assign(document.createElement('small'), { textContent: p.summary }));
+    b.setAttribute('aria-current', p === now);
+    b.onclick = () => { location.hash = p.id; };
+    return b;
+  }));
+}
+
+// One product for each mounting, as in the program.
+const flat = d => [...(d.motors ?? []), ...(d.gearboxes ?? [])].flatMap(one => (one.forms ?? [null]).map(form => {
+  const size = (form ?? one).size, shared = typeof size === 'string' ? d.sizes?.[size] : size;
+  return { ...one, name: form ? `${one.name} ${form.name}` : one.name, mounting: form?.name, size: shared, model: (form ?? one).model ?? shared?.model };
+}));
+const KNOWN = [['Rated power [kW]', p => p.power], ['Rated torque [N·m]', p => p.rated_torque ?? p.torque], ['Rated speed [rpm]', p => p.rated_speed], ['Ratio', p => p.ratio]];
+function axesOf() {
+  const out = [], add = (name, of) => { const values = [...new Set(products.map(of))].filter(v => v !== undefined); if (values.length > 1) out.push({ name, of, values: typeof values[0] === 'number' ? values.sort((a, b) => a - b) : values }); };
+  for (const [name, of] of KNOWN) add(name, of);
+  for (const name of new Set(products.flatMap(p => Object.keys(p.options ?? {})))) add(name, p => p.options?.[name]);
+  add('Mounting', p => p.mounting);
+  if (!out.some(a => a.name === 'Brake') && products.some(p => p.brake_torque)) add('Brake', p => p.brake_torque ? 'with' : 'without');
+  add('3D model', p => p.model ? 'original' : 'generated');
+  return out.sort((a, b) => (b.name === 'Size') - (a.name === 'Size'));
+}
+const those = without => products.filter(p => axes.every((a, i) => i === without || picked[i] === undefined || a.of(p) === picked[i]));
+
+function choose() {
+  $('axes').replaceChildren(...axes.map((a, i) => {
+    const label = document.createElement('label'), box = document.createElement('select'), there = new Set(those(i).map(a.of));
+    const left = a.values.filter(v => there.has(v));
+    box.append(new Option('any', ''), ...left.map((v, k) => new Option(number(v), k)));
+    box.value = picked[i] === undefined ? '' : left.indexOf(picked[i]);
+    box.onchange = () => { picked[i] = box.value === '' ? undefined : left[box.value]; choose(); };
+    label.append(a.name, box);
+    return label;
+  }));
+  const fit = those(-1), was = $('product').value;
+  $('product').replaceChildren(...fit.slice(0, 2000).map(p => new Option(p.name, p.name)));
+  $('product').value = fit.some(p => p.name === was) ? was : (fit.find(p => p.model) ?? fit[0])?.name;
+  $('fits').textContent = `${fit.length} of ${products.length} fit`;
+  $('pick').hidden = false;
+  product();
+}
+
+function product() {
+  const p = products.find(x => x.name === $('product').value);
+  if (!p) return;
+  const rows = [['Rated power', p.power, 'kW'], ['Rated torque', p.rated_torque ?? p.torque, 'N·m'], ['Peak torque', p.peak_torque, 'N·m'], ['Ratio', p.ratio, ': 1'], ['Rated speed', p.rated_speed, 'rpm'], ['Inertia', p.inertia && p.inertia * 1e4, 'kg·cm²'],
+                ['Mass', p.mass, 'kg'], ['Brake torque', p.brake_torque, 'N·m'], ['Rated current', p.rated_current, 'A'], ['Length', p.size?.body_length, 'mm'], ['Shaft', p.size?.shaft, 'mm'], ['Centring', p.size?.pilot, 'mm'], ['Bolt circle', p.size?.bolt_circle, 'mm'],
+                ...Object.entries(p.options ?? {}), ['3D model', p.model ? 'original, of the maker' : 'generated by the dimensions']];
+  values(`${now.maker} ${p.name}`, rows);
+  const file = p.model && now.files.find(f => f.path === p.model.file);
+  if (file) links([['STEP, packed by gzip', address(now, file)]]);
+  // A store keeps a small *.glb beside every model.
+  const view = file?.store ? address(now, file).replace(/\.stpz$/, '.glb') : null;
+  if (document.body.dataset.asked !== view || !view) document.body.dataset.asked = view ?? '', show(view);
+}
+
+function values(title, rows) {
+  const table = document.createElement('table');
+  for (const [name, value, unit] of rows) if (value !== undefined && value !== '') { const r = table.insertRow(); r.insertCell().textContent = name; r.insertCell().textContent = `${number(value)} ${unit ?? ''}`; }
+  $('values').replaceChildren(Object.assign(document.createElement('h3'), { textContent: title }), table, Object.assign(document.createElement('p'), { className: 'quiet', textContent: now.note ?? '' }), Object.assign(document.createElement('p'), { className: 'quiet', textContent: now.licence }));
+}
+function links(all) { for (const [text, href] of all) $('values').append(Object.assign(document.createElement('a'), { textContent: text, href, download: '' })); }
+
+async function open() {
+  now = index.packages.find(p => p.id === location.hash.slice(1)) ?? null;
+  list();
+  if (!now) return;
+  axes = [], products = [], picked = [], $('axes').replaceChildren(), $('pick').hidden = true, delete document.body.dataset.asked;
+  values(`${now.maker} ${now.name}`, (now.facts ?? []).map(f => [f.name, f.value, f.unit]));
+  if (now.kind !== 'drives') return show(null), say('This page shows drives. Robots and profiles are shown by the program.');
+  say('Reading the package…');
+  const mine = now, data = await (await fetch(folder(now) + 'drives.json')).json();
+  if (mine !== now) return;
+  products = flat(data), axes = axesOf(), choose();
+}
+
+$('words').oninput = list;
+$('product').onchange = product;
+addEventListener('hashchange', open);
+try {
+  index = await (await fetch(library + 'index.json')).json();
+  await open();
+} catch (why) { say('The library cannot be read: ' + why.message); }
+</script>
+</body>
+</html>

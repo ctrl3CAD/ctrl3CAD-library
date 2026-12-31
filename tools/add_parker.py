@@ -95,7 +95,7 @@ def smh(data):
     flat = []
     for m in data["motors"]:
         if "forms" not in m:
-            if m["options"]["Brake"] == "without":
+            if m["options"]["Brake"] == "without" and "Connection" not in m["options"]:
                 flat.append(m)
             continue
         for form in m["forms"]:
@@ -150,7 +150,7 @@ def main():
             continue
         words = json.loads((folder / "package.json").read_text(encoding="utf-8"))
         words["summary"] = summary
-        words["note"] = data["size_note"] + (" The SMH170 60 N·m has no original model here: Parker's is 440 mm long, its catalogue says 409." if package == "parker_smh" else "") + " Check the values against the maker's current data before ordering."
+        words["note"] = data["size_note"] + (" The SMH170 60 N·m is 409 mm long in the catalogue and 440 mm in Parker's 3D models: the names with a connector (2I, IZ) have the models and their length, ask Parker which one holds." if package == "parker_smh" else "") + " Check the values against the maker's current data before ordering."
         for fact in words["facts"]:
             if fact["name"] == "Motors":
                 fact["value"] = len(names)

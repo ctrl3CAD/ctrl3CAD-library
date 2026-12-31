@@ -10,6 +10,7 @@ changed needs a higher version: the program offers an update by the version alon
 import datetime
 import hashlib
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -18,6 +19,8 @@ from models import FACTS, counts, holders
 
 ROOT = Path(__file__).resolve().parent.parent
 FORMAT = 1
+STORES = json.loads((ROOT / "stores.json").read_text(encoding="utf-8"))
+CLONES = Path(os.environ.get("CTRL3D_STORES", ROOT.parent))
 NEEDED = ("id", "name", "category", "kind", "maker", "version", "summary", "licence", "source")
 KINDS = {"robot": "robot.json", "drives": "drives.json", "profiles": "profiles.json", "parts": None}
 NAME = re.compile(r"[a-z0-9_-]{1,80}")
@@ -34,7 +37,27 @@ SIZES = ("flange_square", "flange_corners", "flange_thickness", "pilot", "pilot_
 FOOT = ("frame", "shaft_height", "foot_across", "foot_along", "foot_from_shaft", "foot_hole", "shaft", "shaft_length", "body_length")
 
 
-def package(folder, problems):
+def stored(folder, store, before, wrong):
+    """The models a package keeps in a store: from its clone beside this library, else as the index has them."""
+    used = sorted({part["model"]["file"] for part in holders(json.loads((folder / "drives.json").read_text(encoding="utf-8"))).values() if isinstance(part.get("model"), dict)})
+    known = {f["path"]: f for f in before.get(folder.name, {}).get("files", []) if f.get("store") == store}
+    if store not in STORES:
+        wrong(f"stores.json does not say where the store '{store}' is")
+        return []
+    clone, out = CLONES / STORES[store].rstrip("/").split("/")[-2], []
+    for name in used:
+        path = clone / folder.name / name.removeprefix("models/")
+        if path.is_file():
+            data = path.read_bytes()
+            out.append({"path": name, "size": len(data), "sha256": hashlib.sha256(data).hexdigest(), "later": True, "store": store})
+        elif name in known:
+            out.append(known[name])
+        else:
+            wrong(f"{name} is neither in {clone} nor in the index before")
+    return out
+
+
+def package(folder, problems, before):
     where = folder.relative_to(ROOT).as_posix()
 
     def wrong(what):
@@ -68,6 +91,8 @@ def package(folder, problems):
         files.append({"path": name, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()})
         if words.get("models") == "on demand" and name.startswith("models/"):
             files[-1]["later"] = True
+    if words.get("store"):
+        files += stored(folder, words["store"], before, wrong)
     names = {f["path"] for f in files}
     if words.get("preview") and words["preview"] not in names:
         wrong("its preview is not there")
@@ -187,15 +212,15 @@ def drives(data, wrong):
 def main():
     check = "--check" in sys.argv[1:]
     problems, packages = [], []
+    target = ROOT / "index.json"
+    old = json.loads(target.read_text(encoding="utf-8")) if target.is_file() else {"packages": []}
+    before = {p["id"]: p for p in old["packages"]}
     for folder in sorted(p for p in (ROOT / "packages").glob("*/*") if p.is_dir()):
-        one = package(folder, problems)
+        one = package(folder, problems, before)
         if one:
             packages.append(one)
     ids = [p["id"] for p in packages]
     problems += [f"{i} is there twice" for i in sorted({i for i in ids if ids.count(i) > 1})]
-    target = ROOT / "index.json"
-    old = json.loads(target.read_text(encoding="utf-8")) if target.is_file() else {"packages": []}
-    before = {p["id"]: p for p in old["packages"]}
     for p in packages:
         was = before.get(p["id"])
         if was and was["files"] != p["files"] and was["version"] == p["version"]:
@@ -204,16 +229,16 @@ def main():
         print(each, file=sys.stderr)
     if problems:
         return 1
-    if old["packages"] == packages and old.get("format") == FORMAT:
+    if old["packages"] == packages and old.get("format") == FORMAT and old.get("stores") == STORES:
         print(f"{len(packages)} packages, the index is up to date")
         return 0
     if check:
         print("index.json is out of date: run tools/make_index.py", file=sys.stderr)
         return 1
-    words = {"format": FORMAT, "updated": datetime.date.today().isoformat(), "packages": packages}
+    words = {"format": FORMAT, "updated": datetime.date.today().isoformat(), "stores": STORES, "packages": packages}
     target.write_text(json.dumps(words, ensure_ascii=False, separators=(",", ":")).replace('{"id"', '\n{"id"') + "\n", encoding="utf-8")
-    size = sum(f["size"] for p in packages for f in p["files"])
-    print(f"{len(packages)} packages, {size / 1e6:.1f} MB")
+    here, there = (sum(f["size"] for p in packages for f in p["files"] if ("store" in f) == away) for away in (False, True))
+    print(f"{len(packages)} packages, {here / 1e6:.1f} MB here and {there / 1e6:.1f} MB of models in {len(STORES)} stores")
     return 0
 
 
